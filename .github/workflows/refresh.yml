@@ -32,6 +32,8 @@ jobs:
       - name: Embedding model
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
+          # On some machines the installer cannot start it as a service.
+          curl -fs http://localhost:11434/api/version || (nohup ollama serve > /tmp/ollama.log 2>&1 &)
           timeout 60 sh -c 'until curl -fs http://localhost:11434/api/version; do sleep 1; done'
           ollama pull mxbai-embed-large
       - uses: actions/setup-node@v4
