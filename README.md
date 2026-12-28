@@ -10,7 +10,7 @@ People's doubts change, and so does [TensorPass](https://tensorpass.app). This i
 
 | Step | In a sentence | Where |
 | --- | --- | --- |
-| 1. Listen | We start from what people write. | [Research](1-research/README.md) |
+| 1. Listen | What people write, what we try ourselves, and what was fixed in only one language. | [Research](1-research/README.md) · [Bugs](1-research/bugs/README.md) |
 | 2. Group | We put the same doubts together, even when the words are different. | [Search](2-search/README.md) |
 | 3. Choose | It happens a lot, and it really hurts: both at once. | [Priority](3-priority/README.md) |
 | 4. Who is missing | Some people never write. They count too. | [Priority](3-priority/README.md#people-who-never-write-count-too) |
@@ -21,7 +21,7 @@ Every page starts in plain words. The numbers, the formula and the chart are fol
 
 ## How it keeps turning
 
-A program looks for new messages and for changes on the Help page. It suggests where each message goes, counts again and rebuilds every page. A person, with the help of AI, decides how much a new doubt hurts, writes and approves each answer, and tries and reports each bug.
+A program looks for new messages and for changes on the Help page. It suggests where each message goes, counts again and rebuilds every page. It also asks the chat's filter again about the questions it used to refuse. A person, with the help of AI, decides how much a new doubt hurts, writes and approves each answer, and tries and reports each bug.
 
 <details><summary><b>Under the hood</b></summary>
 
@@ -64,7 +64,7 @@ Data up to message [#1885](https://github.com/tensorpass/aiconnect/issues/1885) 
 
 Daniel Martín ([epifaneia](https://epifaneia.dev)) designed the four steps, the score and the automatic update. Two models helped:
 
-- Claude Opus 5.6, in Claude Code: wrote the code, sorted the messages, rated the questions and drafted the entries.
+- Claude Opus 5.6, in Claude Code: wrote the code, sorted the messages, rated the questions, drafted the entries, and wrote and translated the questions for the filter.
 - mxbai-embed-large, on a local computer: compares the meaning of the messages.
 
 This repository keeps the number, title, date and link of each message. It keeps no names and no text of the messages. The code is under the [Apache 2.0 licence](LICENSE).

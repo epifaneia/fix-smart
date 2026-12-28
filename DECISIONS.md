@@ -7,6 +7,9 @@ What was decided, why, and what it improves. The numbers behind them are in [ste
 | Look for the gaps before writing any answer. | An answer nobody needs is one more page to maintain. | Every entry starts from people who asked. |
 | Aim at the Help page, and not at the product's screens. | The team keeps the connect window short on purpose ([#772](https://github.com/tensorpass/aiconnect/issues/772)). | The answers fit where the team already sends visitors. |
 | Find messages by meaning, and not only by words. | People word the same doubt in many ways. | The count misses fewer people. |
+| We also try the product, and what was fixed in one language we try in the others. | Some problems never reach a message, and a fix can miss a language. | Bugs come out before a customer meets them. |
+| Nothing counts as found until a person has seen it on the site. | A program can say that something fails, and be wrong about what a customer sees. | Every bug report is something a person has really seen. |
+| What the team left on purpose has its own list. | Five of the refusals looked like bugs, and the team had explained why they stay. | Nobody reports a decision as a bug. |
 | Count people, and not messages. | One person can write five times. | Nobody weighs more for writing more. |
 | We choose what happens a lot and really hurts, both at once. | Counting alone forgets the problems that do real damage. | What never happens stays out, and so does what costs nobody anything. |
 | The worst thing that can really happen decides how much it hurts. | When small harms were added up, losing a wallet for good stayed halfway. | The worst problems are never hidden by many small ones. |

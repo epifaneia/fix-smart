@@ -15,7 +15,7 @@ import search  # noqa: E402
 import update  # noqa: E402
 
 QUESTIONS, EVIDENCE, RATINGS = rank.load()
-PAGES = [p for p in ROOT.rglob('*.md') if 'cache' not in p.parts and '.venv' not in p.parts]
+PAGES = [p for p in ROOT.rglob('*.md') if not {'cache', '.venv', 'node_modules'} & set(p.parts)]
 
 
 class Reading(unittest.TestCase):
@@ -100,6 +100,15 @@ class Data(unittest.TestCase):
         came = {'entries': [{'answer': one['help_says'] + ' You also get 3 free answers.'}]}
         self.assertIn('no longer', update.to_check([one], gone)[0][1])
         self.assertIn('seems to answer', update.to_check([one], came)[0][1])
+
+    def test_a_bug_is_found_only_when_a_person_has_seen_it(self):
+        lists, tried = update.bugs(), c.read_json(ROOT / '1-research/bugs/checks.json')
+        known = {q['id']: q['text'] for q in c.read_json(ROOT / '1-research/bugs/questions.json')}
+        self.assertEqual({(q['id'], x) for q, x, *_ in lists['found']}, {(t['id'], t['language']) for t in tried if t['refused']})
+        self.assertFalse({(q['id'], x) for q, x in lists['to check']} & {(t['id'], t['language']) for t in tried})
+        for t in tried:
+            self.assertIn(t['language'], known[t['id']])
+            self.assertRegex(t['on'], r'^\d{4}-\d\d-\d\d$')
 
     def test_nobody_is_named(self):
         self.assertNotIn('author', (ROOT / '1-research/evidence.json').read_text(encoding='utf-8'))

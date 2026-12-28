@@ -2,7 +2,13 @@
 
 [Guide](../README.md) · Next: [2. Search](../2-search/README.md)
 
-An answer nobody needs is one more thing to look after. So first we read what people wrote, and compared it with what the Help page already says.
+An answer nobody needs is one more thing to look after. So first we look at three places:
+
+1. **What people write.** We read it, and compared it with what the Help page already says.
+2. **What we try ourselves,** as any customer would.
+3. **What was fixed in one language.** We try it in the others.
+
+This page is about the first one. The other two have [their own page](bugs/README.md), with a list to check and a list of what was found.
 
 <!-- BEGIN numbers -->
 896 messages from 648 people were collected. 20 questions came out of them. The Help page answers 1, answers a part of 11 and says nothing about 8.

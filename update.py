@@ -3,7 +3,8 @@
     python update.py            rebuilds every table, number and chart from the data in the repository (no network)
     python update.py --fetch    first brings the new messages and the current Help page, then rebuilds
 
-What a person edits: 1-research/questions.json, 3-priority/ratings.json, and the text of 4-answers/*.md and of the guides.
+What a person edits: 1-research/questions.json, 1-research/bugs/questions.json and checks.json, 3-priority/ratings.json, and the
+text of 4-answers/*.md and of the guides.
 What this file writes: the parts between BEGIN and END marks, the chart, the lists and the data of docs/index.html. A change by hand there is overwritten.
 """
 import json
@@ -20,6 +21,7 @@ import rank  # noqa: E402
 
 ISSUE = f'https://github.com/{c.REPO}/issues/'
 HELP_WORD = {'no': 'No', 'partly': 'In part', 'yes': 'Yes'}
+LANGUAGES = {'en': 'English', 'fr': 'French', 'he': 'Hebrew', 'ar': 'Arabic', 'zh': 'Chinese'}
 
 
 def link(number):
@@ -106,6 +108,63 @@ def reasons(ratings, question_id):
     return step, worst['why'], found
 
 
+def bugs():
+    """The questions the filter refuses, sorted: a question is found only when a person has seen it happen on the site.
+
+    questions.json holds the questions, filter.json what the filter refuses today and checks.json what a person tried."""
+    folder = c.ROOT / '1-research/bugs'
+    today, tried = c.read_json(folder / 'filter.json'), c.read_json(folder / 'checks.json')
+    seen = {(t['id'], t['language']): t for t in tried}
+    out = {'version': today['version'], 'to check': [], 'found': [], 'not seen': [], 'on purpose': [], 'next version': []}
+    for q in c.read_json(folder / 'questions.json'):
+        refused = today['refused'].get(q['id'], [])
+        for language in q['text']:
+            check = seen.get((q['id'], language))
+            if check:
+                out['found' if check['refused'] else 'not seen'].append((q, language, check, language in refused))
+            elif language not in refused:
+                continue
+            elif 'on_purpose' in q:
+                out['on purpose'].append((q, language))
+            elif q.get('fixed_after') == today['version'] and language in q['fixed_in']:
+                out['next version'].append((q, language))
+            else:
+                out['to check'].append((q, language))
+    return out
+
+
+def by_question(pairs):
+    """[(question, [language, ...]), ...] in the order of the list."""
+    out = {}
+    for q, language, *_ in pairs:
+        out.setdefault(q['id'], (q, []))[1].append(language)
+    return list(out.values())
+
+
+def bug_page(b):
+    """The parts of 1-research/bugs/README.md that come from the data."""
+    names = lambda ls: ', '.join(LANGUAGES[x] for x in ls)  # noqa: E731
+    origin = lambda q: (f'Fixed in {names(q["fixed_in"])} in {link(q["issue"])}' if q['issue'] else 'Our own try')  # noqa: E731
+    waiting = by_question(b['next version'])
+    return {
+        'found': table(['Question', 'Language', 'Seen on', 'Report', 'Today'],
+                       [[q['text'][x], LANGUAGES[x], check['on'], check['report'] or 'Not sent yet',
+                         'Still refused' if still else 'Goes through'] for q, x, check, still in b['found']])
+        if b['found'] else 'None yet.',
+        'check': table(['Question', 'Refused in', 'Why we look at it'],
+                       [[q['text']['en'], names(ls), origin(q) + (f'. {q["note"]}' if 'note' in q else '')] for q, ls in by_question(b['to check'])])
+        if b['to check'] else 'None today.',
+        'words': table(['Language', 'Question', 'In English'],
+                       [[LANGUAGES[x], q['text'][x], '' if x == 'en' else q['text']['en']] for q, x in b['to check']])
+        if b['to check'] else 'None today.',
+        'purpose': table(['Question', 'Refused in', 'Where the team explains it'],
+                         [[q['text']['en'], names(ls), link(q['on_purpose'])] for q, ls in by_question(b['on purpose'])]),
+        'state': f'Version {b["version"]} of the filter, tried with {len(c.read_json(c.ROOT / "1-research/bugs/questions.json"))} questions.'
+                 + (f' {len(waiting)} more are already fixed ({", ".join(sorted({link(q["issue"]) for q, _ in waiting}))}) '
+                    'and arrive with the next version.' if waiting else '')
+                 + (f' {len(b["not seen"])} were tried on the site and got an answer.' if b['not seen'] else '')}
+
+
 def examples(rows):
     """Three questions for the first view: one that happens a lot and really hurts, one that only happens, one that only hurts.
 
@@ -174,6 +233,8 @@ def build():
                            [[q['question'], evidence['questions'][q['id']]['people'], HELP_WORD[q['help']],
                              linked(q['missing'] or 'Nothing.')]
                             for q in sorted(questions, key=lambda q: -evidence['questions'][q['id']]['people'])])})
+    found = bugs()
+    fill(c.ROOT / '1-research/bugs/README.md', bug_page(found))
     s_words, s_meaning, filing = quality['words'], quality['meaning'], quality['filing']
     fill(c.ROOT / '2-search/README.md', {
         'quality': table(['', 'Search by words', 'Search by meaning'],
@@ -235,7 +296,7 @@ def build():
                  f'- Mensajes nuevos por revisar: {fresh}.\n- Cambios de la página de ayuda por comprobar: {len(changed)}.\n'
                  f'- Preguntas elegidas que aún no tienen respuesta: {len(missing)}.'})
     fill(c.ROOT / 'docs/index.html', {'data': '<script type="application/json" id="data">'
-                                      + page_data(rows, chosen, questions, evidence, ratings, quality) + '</script>'})
+                                      + page_data(rows, chosen, questions, evidence, ratings, quality, found) + '</script>'})
     return {'questions': len(questions), 'chosen': len(chosen), 'without entry': missing, 'to check': len(changed), 'new': fresh}
 
 
@@ -256,7 +317,7 @@ def entry_text(question_id):
     return re.search(r'## Entry for the Help page\n+(.*?)\n+(?:<!--|## )', text, re.S).group(1)
 
 
-def page_data(rows, chosen, questions, evidence, ratings, quality):
+def page_data(rows, chosen, questions, evidence, ratings, quality, found):
     """Everything the page draws. The page itself holds only the words that explain it."""
     source = {q['id']: q for q in questions}
     short = lambda q: {'en': q['in_short'], 'es': q['in_short_es']} if 'in_short' in q else None  # noqa: E731
@@ -271,6 +332,7 @@ def page_data(rows, chosen, questions, evidence, ratings, quality):
                        'pain': r['pain'], 'told': round(r['told'], 2), 'often': round(r['frequency'], 2),
                        'score': round(r['score'], 1), 'chosen': r['answer_it']} for r in rows],
         'examples': [r['id'] for r in examples(rows)],
+        'check': len(found['to check']), 'found': len(found['found']), 'purpose': len(found['on purpose']),
         'entries': [{'id': r['id'], 'title': title(r['id']), 'html': html(entry_text(r['id']))} for r in chosen]}
     return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 

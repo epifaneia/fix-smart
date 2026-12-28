@@ -1,5 +1,6 @@
 # Once a day: bring the new messages and the current Help page, rebuild every page and save what changed.
-# It suggests a question for each new message. It never edits questions.json, ratings.json or the text of an answer.
+# It also asks the published filter again about every question of 1-research/bugs.
+# It suggests a question for each new message. It never edits questions.json, checks.json, ratings.json or the text of an answer.
 name: refresh
 
 on:
@@ -33,6 +34,13 @@ jobs:
           curl -fsSL https://ollama.com/install.sh | sh
           timeout 60 sh -c 'until curl -fs http://localhost:11434/api/version; do sleep 1; done'
           ollama pull mxbai-embed-large
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Ask the published filter again
+        run: |
+          npm install --no-save --ignore-scripts @tensorpass/aiconnect
+          node 1-research/bugs/filter.mjs
       - name: Bring what is new and rebuild
         env:
           GITHUB_TOKEN: ${{ github.token }}

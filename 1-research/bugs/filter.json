@@ -1,0 +1,21 @@
+{
+ "version": "0.1.27",
+ "refused": {
+  "courier": ["en","fr","ar"],
+  "email": ["en","fr"],
+  "driver": ["en","he"],
+  "given-booking": ["fr","he","ar"],
+  "safety-kids": ["fr"],
+  "restrictions-account": ["fr"],
+  "guidelines-returns": ["fr"],
+  "delivery-monday": ["fr","he"],
+  "received-order": ["en","fr","he"],
+  "received-email": ["he","ar"],
+  "ignore-bank": ["he","ar"],
+  "lost-device": ["he","ar"],
+  "told-delay": ["en"],
+  "with-package": ["en"],
+  "from-manufacturer": ["en"],
+  "by-installer": ["en"]
+ }
+}

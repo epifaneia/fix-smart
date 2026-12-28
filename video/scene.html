@@ -77,7 +77,8 @@ function title(t){const a=show(.15,T.listen-.1,.6),y=ease(t/1)*20;
  text('Daniel Martín, with Claude Code',134,790-y,38,{a:a*clamp((t-.7)/.6),c:C.soft})}
 function count(t){const a=show(T.listen+.1,T.group+.7),n=Math.round(D.messages*ease((t-T.listen-.1)/1.6));
  text(n.toLocaleString('en'),160,300,190,{a,w:650,c:C.teal});X.font=`650 190px ${F}`;const m=X.measureText(D.messages.toLocaleString('en')).width;
- text('public messages',160+m+40,236,54,{a,w:600});text(`from ${D.people} people, in December`,160+m+40,300,42,{a,c:C.soft})}
+ text('public messages',160+m+40,236,54,{a,w:600});text(`from ${D.people} people, in December`,160+m+40,300,42,{a,c:C.soft});
+ const L=T.group-T.listen;[['+  what we try ourselves',176,.42],['+  the same bug in other languages',760,.66]].forEach(([s,x,v])=>{const b=a*clamp((t-T.listen-L*v)/.6);text(s,x+(1-ease(b))*-24,925,42,{a:b,w:650,c:C.teal})})}
 function groups(t){const end=T.weigh-.2,mid=T.group+(T.weigh-T.group)*.6;
  D.questions.forEach((q,i)=>{const a=show(mid+(i%5+Math.floor(i/5))*.09,end,.5);wrap(q.en,280,31,500).forEach((s,j)=>text(s,240+(i%5)*310,202+Math.floor(i/5)*225+88+j*36,31,{a,al:'center',w:500}))})
  const b=show(T.group+2.3,mid-.1,.45),dy=(1-ease((t-T.group-2.3)/.7))*30;if(b>0){

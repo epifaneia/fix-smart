@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .venv/
 video/draft.mp4
+node_modules/

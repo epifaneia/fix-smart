@@ -10,7 +10,7 @@ Las dudas de la gente cambian, y [TensorPass](https://tensorpass.app) también. 
 
 | Paso | En una frase | Dónde |
 | --- | --- | --- |
-| 1. Escuchar | Partimos de lo que la gente escribe. | [Investigación](1-research/README.md) |
+| 1. Escuchar | Lo que la gente escribe, lo que probamos nosotros y lo que se arregló en un solo idioma. | [Investigación](1-research/README.md) · [Fallos](1-research/bugs/README.md) |
 | 2. Agrupar | Juntamos las dudas que son la misma, aunque las palabras sean distintas. | [Buscador](2-search/README.md) |
 | 3. Elegir | Pasa mucho y además duele: las dos cosas a la vez. | [Prioridad](3-priority/README.md) |
 | 4. Quién falta | Hay gente que nunca escribe. También cuenta. | [Prioridad](3-priority/README.md#people-who-never-write-count-too) |
@@ -21,7 +21,7 @@ Cada página empieza con palabras sencillas. Los números, la fórmula y el grá
 
 ## Cómo sigue girando
 
-Un programa busca mensajes nuevos y cambios en la página de ayuda. Sugiere dónde va cada mensaje, vuelve a contar y rehace todas las páginas. Una persona, con ayuda de la IA, decide cuánto duele una duda nueva, escribe y aprueba cada respuesta, y prueba y reporta cada fallo.
+Un programa busca mensajes nuevos y cambios en la página de ayuda. Sugiere dónde va cada mensaje, vuelve a contar y rehace todas las páginas. También vuelve a pasar por el filtro del chat las preguntas que antes rechazaba. Una persona, con ayuda de la IA, decide cuánto duele una duda nueva, escribe y aprueba cada respuesta, y prueba y reporta cada fallo.
 
 <details><summary><b>Por dentro</b></summary>
 
