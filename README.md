@@ -1,8 +1,8 @@
-# Which fixes need attention first?
+# Fix Smart: which fixes need attention first?
 
 People's questions change, and so does [TensorPass](https://tensorpass.app). This is a way to keep finding the answer. It can be a text its [Help page](https://tensorpass.app/help) is missing, or a bug to report.
 
-**[See it on one page](https://epifaneia.dev/help-gaps/)**, and get as close as you like.
+**[See it on one page](https://epifaneia.dev/fix-smart/)**, and get as close as you like.
 
 [Guía en español](README.es.md) · [Every decision, why, and what it improves](DECISIONS.md)
 

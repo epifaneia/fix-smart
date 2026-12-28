@@ -1,5 +1,5 @@
 [
- {"id": "title", "en": "Hi, how's it going? I'm Daniel, and this is Help Gaps.", "es": "Hola, ¿qué tal? Soy Daniel, y esto es Help Gaps."},
+ {"id": "title", "en": "Hi, how's it going? I'm Daniel, and this is Fix Smart.", "es": "Hola, ¿qué tal? Soy Daniel, y esto es Fix Smart."},
  {"id": "idea", "en": "The idea is to automate, as much as we can, how we find the fixes that need our attention first.", "es": "La idea es automatizar, todo lo que podamos, el proceso para detectar qué arreglos merecen nuestra atención más urgente."},
  {"id": "sources", "en": "Step one: we collect the candidates. They come from three places.", "es": "El primer paso es extraer los candidatos. Hay tres fuentes."},
  {"id": "users", "en": "The most valuable one is what users have already told us. If someone took the time to complain or leave a comment, that's worth a lot.", "es": "La más valiosa es lo que ya nos han dicho los usuarios. Si alguien se ha tomado la molestia de quejarse o dejar un comentario, eso vale mucho."},

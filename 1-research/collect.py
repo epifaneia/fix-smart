@@ -18,7 +18,7 @@ APPLICANT = re.compile(r'shortlist|applicant|\bappl(?:ied|ying) (?:for|to)\b.{0,
 
 
 def get(url, headers=None):
-    request = urllib.request.Request(url, headers={'User-Agent': 'help-gaps', **(headers or {})})
+    request = urllib.request.Request(url, headers={'User-Agent': 'fix-smart', **(headers or {})})
     with urllib.request.urlopen(request, timeout=60) as answer:
         return answer.read().decode('utf-8'), answer.headers
 

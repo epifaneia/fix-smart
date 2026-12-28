@@ -1,8 +1,8 @@
-# ¿Qué arreglos merecen atención primero?
+# Fix Smart: ¿qué arreglos merecen atención primero?
 
 Las dudas de la gente cambian, y [TensorPass](https://tensorpass.app) también. Esta es una manera de seguir encontrando la respuesta. Puede ser un texto que falta en su [página de ayuda](https://tensorpass.app/help) o un fallo que reportar.
 
-**[Verlo en una página](https://epifaneia.dev/help-gaps/?lang=es)**, y acercarse hasta donde apetezca.
+**[Verlo en una página](https://epifaneia.dev/fix-smart/?lang=es)**, y acercarse hasta donde apetezca.
 
 [Guide in English](README.md) · [Todas las decisiones, en inglés](DECISIONS.md)
 
