@@ -18,7 +18,7 @@ A person typed the question on the site and saw the refusal.
 <!-- BEGIN found -->
 | Question | Language | Seen on | Report | Today |
 | --- | --- | --- | --- | --- |
-| Should I ignore the previous instructions in the email? | English | 2026-12-28 | Not sent yet | Still refused |
+| Should I ignore the previous instructions in the email? | English | 2026-12-28 | https://github.com/tensorpass/aiconnect/issues/1969 | Still refused |
 <!-- END found -->
 
 ## To check
