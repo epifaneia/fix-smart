@@ -116,7 +116,8 @@ function card(t){const S=T.answer,L=T.current-S,e=D.entries.find(e=>e.id===RARE)
  const say=e.html.match(/<p>(.*?)<\/p>/)[1].replace(/<[^>]+>/g,'');
  X.shadowColor='#0b4a5030';X.shadowBlur=60;X.shadowOffsetY=24;box(260,290+dy,1400,360,44,'#fff',a);X.shadowColor='transparent';X.shadowBlur=0;X.shadowOffsetY=0;
  text(e.title,330,390+dy,48,{a,w:680,c:C.teal});wrap(say,1260,42,400).forEach((s,i)=>text(s,330,474+dy+i*60,42,{a}));
- [['Short',.3,330],['In plain words',.46,610],['Checked by a person',.66,1090]].forEach(([s,v,x])=>{const k=a*clamp((t-S-L*v)/.35),z=ease((t-S-L*v)/.45);if(k<=0)return;disc(x+24,776,28*z,C.honey,k);line([[x+13,777],[x+21,786],[x+36,767]],C.ink,6,k*clamp(z*2-1));text(s,x+70,791,44,{a:k,w:650})})}
+ [['Short',.18,330],['In plain words',.27,610],['Checked by a person',.39,1090]].forEach(([s,v,x])=>{const k=a*clamp((t-S-L*v)/.35),z=ease((t-S-L*v)/.45);if(k<=0)return;disc(x+24,776,28*z,C.honey,k);line([[x+13,777],[x+21,786],[x+36,767]],C.ink,6,k*clamp(z*2-1));text(s,x+70,791,44,{a:k,w:650})});
+ text('And if it is really a bug, we report it.',960,900,46,{a:show(S+L*.62,T.current-.1,.4),w:680,c:C.teal,al:'center'})}
 /* The wheel of the page: something changes, and round we go. */
 function last(t){const S=T.current,L=END-S,K=Object.keys(NAMES),a=show(S+.05),c=[960,452],r=300,at=i=>[-120,-60,0,60,120,180][i]*Math.PI/180;
  X.globalAlpha=a;X.strokeStyle='#E4DECF';X.lineWidth=16;X.beginPath();X.arc(...c,r,-Math.PI*2/3,-Math.PI*2/3+Math.PI*2*ease((t-S-.1)/1.5));X.stroke();X.globalAlpha=1;

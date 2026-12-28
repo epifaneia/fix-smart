@@ -14,14 +14,14 @@ People's doubts change, and so does [TensorPass](https://tensorpass.app). This i
 | 2. Group | We put the same doubts together, even when the words are different. | [Search](2-search/README.md) |
 | 3. Choose | It happens a lot, and it really hurts: both at once. | [Priority](3-priority/README.md) |
 | 4. Who is missing | Some people never write. They count too. | [Priority](3-priority/README.md#people-who-never-write-count-too) |
-| 5. Answer | Short, in plain words, and checked by a person. | [Answers](4-answers/README.md) |
+| 5. Answer | Short, in plain words, and checked by a person. If it is really a bug, we report it. | [Answers](4-answers/README.md) |
 | 6. Start again | Something changes, and round we go. | [Below](#how-it-keeps-turning) |
 
 Every page starts in plain words. The numbers, the formula and the chart are folded at the end, for whoever wants them.
 
 ## How it keeps turning
 
-A program looks for new messages and for changes on the Help page. It suggests where each message goes, counts again and rebuilds every page. A person, with the help of AI, decides how much a new doubt hurts, and writes and approves each answer.
+A program looks for new messages and for changes on the Help page. It suggests where each message goes, counts again and rebuilds every page. A person, with the help of AI, decides how much a new doubt hurts, writes and approves each answer, and tries and reports each bug.
 
 <details><summary><b>Under the hood</b></summary>
 

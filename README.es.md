@@ -14,14 +14,14 @@ Las dudas de la gente cambian, y [TensorPass](https://tensorpass.app) también. 
 | 2. Agrupar | Juntamos las dudas que son la misma, aunque las palabras sean distintas. | [Buscador](2-search/README.md) |
 | 3. Elegir | Pasa mucho y además duele: las dos cosas a la vez. | [Prioridad](3-priority/README.md) |
 | 4. Quién falta | Hay gente que nunca escribe. También cuenta. | [Prioridad](3-priority/README.md#people-who-never-write-count-too) |
-| 5. Responder | Corto, con palabras sencillas y revisado por una persona. | [Respuestas](4-answers/README.md) |
+| 5. Responder | Corto, con palabras sencillas y revisado por una persona. Si en realidad es un fallo, hacemos un reporte de bug. | [Respuestas](4-answers/README.md) |
 | 6. Volver a empezar | Algo cambia, y damos otra vuelta. | [Más abajo](#cómo-sigue-girando) |
 
 Cada página empieza con palabras sencillas. Los números, la fórmula y el gráfico están plegados al final, para quien los quiera.
 
 ## Cómo sigue girando
 
-Un programa busca mensajes nuevos y cambios en la página de ayuda. Sugiere dónde va cada mensaje, vuelve a contar y rehace todas las páginas. Una persona, con ayuda de la IA, decide cuánto duele una duda nueva, y escribe y aprueba cada respuesta.
+Un programa busca mensajes nuevos y cambios en la página de ayuda. Sugiere dónde va cada mensaje, vuelve a contar y rehace todas las páginas. Una persona, con ayuda de la IA, decide cuánto duele una duda nueva, escribe y aprueba cada respuesta, y prueba y reporta cada fallo.
 
 <details><summary><b>Por dentro</b></summary>
 

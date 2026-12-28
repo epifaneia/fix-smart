@@ -4,6 +4,8 @@
 
 Each answer is short, in plain words, and ready to paste into the Help page. These are the ones of the first round.
 
+When a doubt is really a bug, it does not go here. A person tries it, and it becomes a bug report with the steps to see it again.
+
 <!-- BEGIN entries -->
 | Answer | Why it is here |
 | --- | --- |

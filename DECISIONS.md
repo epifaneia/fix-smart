@@ -14,6 +14,7 @@ What was decided, why, and what it improves. The numbers behind them are in [ste
 | For them, we ask only one thing: how easy is it to end up there? | A list of every possible bias would never end. | One question, the same for everyone. |
 | Two separate reviewers, who do not see how many people ask. | Whoever knows the ranking leans towards it. | The points do not depend on the answers already written. |
 | Silence counts as much as an ordinary question, and never more. | At first it counted as much as the most asked one, and that hid what people say. | What people write still leads. |
+| A doubt that is really a bug gets a bug report, and not a help text. | No text can fix a bug. | The team gets the steps to see it again, and people stop meeting it. |
 | Five answers in the first round. | After the fifth comes the widest gap in the scores. | Five solid answers in place of eleven. |
 | One page for everybody, and the repository at the end of it. | Most readers want to know what was decided and why, and not how it was programmed. | Each button answers three things: the decision, the reason and what it improves. |
 | The way to find the answers comes first, and the answers come last. | Answers get old, and the way to find them does not. | It is still useful when the product and the Help page have changed. |
