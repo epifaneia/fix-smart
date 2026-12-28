@@ -64,7 +64,7 @@ Datos hasta el mensaje [#1967](https://github.com/tensorpass/aiconnect/issues/19
 
 ## Cómo está hecho
 
-Daniel Martín ([epifaneia](https://epifaneia.dev)) diseñó los cuatro pasos, la nota y la actualización automática. Ayudaron dos modelos:
+Daniel Martín ([epifaneia](https://epifaneia.dev)) diseñó el método, la nota y la actualización automática. Ayudaron dos modelos:
 
 - Claude Opus 5.6, en Claude Code: escribió el código, clasificó los mensajes, puntuó las preguntas y redactó las respuestas.
 - mxbai-embed-large, en un ordenador local: compara el significado de los mensajes.

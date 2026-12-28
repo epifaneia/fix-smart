@@ -62,7 +62,7 @@ Data up to message [#1967](https://github.com/tensorpass/aiconnect/issues/1967) 
 
 ## How it was made
 
-Daniel Martín ([epifaneia](https://epifaneia.dev)) designed the four steps, the score and the automatic update. Two models helped:
+Daniel Martín ([epifaneia](https://epifaneia.dev)) designed the method, the score and the automatic update. Two models helped:
 
 - Claude Opus 5.6, in Claude Code: wrote the code, sorted the messages, rated the questions, drafted the entries, and wrote and translated the questions for the filter.
 - mxbai-embed-large, on a local computer: compares the meaning of the messages.
