@@ -124,10 +124,16 @@ def build():
 
     c.write_text(c.ROOT / '3-priority/priority.svg', chart.svg(rows, harm['threshold']))
 
-    person = (f'Reviewed by {review["reviewed_by"]} on {review["reviewed_on"]}.' if review['reviewed_by']
-              else 'Review by a person: pending.')
-    persona = (f'Revisado por {review["reviewed_by"]} el {review["reviewed_on"]}.' if review['reviewed_by']
-               else 'Revisión por una persona: pendiente.')
+    signed = lambda part, yes, no: (yes if review[part]['by'] else no).format(**review[part])  # noqa: E731
+    person = ' '.join([
+        'Claude Opus 5.6 sorted the messages, and each one is linked so that anyone can check it.',
+        signed('entries', '{by} approved the entries on {on}.', 'The entries wait for a person to approve them.'),
+        signed('harm', '{by} approved the harm points on {on}.', 'The harm points wait for a person to approve them.')])
+    persona = ' '.join([
+        'Claude Opus 5.6 clasificó los mensajes, y cada uno está enlazado para que cualquiera lo compruebe.',
+        signed('entries', '{by} aprobó las respuestas el {on}.', 'Las respuestas esperan la aprobación de una persona.'),
+        signed('harm', '{by} aprobó los puntos de daño el {on}.',
+               'Los puntos de daño esperan la aprobación de una persona.')])
     notes = [f'- **{by_id[i["id"]]["label"]}.** {i["reason"]}' for i in changed]
     notes += [f'- **{by_id[i]["label"]}** has no entry in step 4 yet.' for i in missing]
     fresh = len(new['messages'])

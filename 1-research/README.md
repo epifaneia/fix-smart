@@ -7,7 +7,7 @@
 <!-- BEGIN numbers -->
 896 messages from 648 people were collected. 20 questions came out of them. The Help page answers 1, answers a part of 11 and says nothing about 8.
 
-Data up to message [#1885](https://github.com/tensorpass/aiconnect/issues/1885) of 2026-12-28, and the [Help page](https://tensorpass.app/help) as updated on 17 December 2026. Review by a person: pending.
+Data up to message [#1885](https://github.com/tensorpass/aiconnect/issues/1885) of 2026-12-28, and the [Help page](https://tensorpass.app/help) as updated on 17 December 2026. Claude Opus 5.6 sorted the messages, and each one is linked so that anyone can check it. Daniel Martín approved the entries on 2026-12-28. The harm points wait for a person to approve them.
 <!-- END numbers -->
 
 ## The questions

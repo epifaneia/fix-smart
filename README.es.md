@@ -43,7 +43,7 @@ python update.py --fetch    antes trae los mensajes nuevos y la página de ayuda
 - Si la página de ayuda empieza a contestar una pregunta, o quita una frase citada aquí, sale en esta lista:
 
 <!-- BEGIN state -->
-Datos hasta el mensaje [#1885](https://github.com/tensorpass/aiconnect/issues/1885), del 2026-12-28. Revisión por una persona: pendiente.
+Datos hasta el mensaje [#1885](https://github.com/tensorpass/aiconnect/issues/1885), del 2026-12-28. Claude Opus 5.6 clasificó los mensajes, y cada uno está enlazado para que cualquiera lo compruebe. Daniel Martín aprobó las respuestas el 2026-12-28. Los puntos de daño esperan la aprobación de una persona.
 
 - Mensajes nuevos por revisar: 4.
 - Cambios de la página de ayuda por comprobar: 0.
