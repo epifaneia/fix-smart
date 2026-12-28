@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>What should the Help page say next?</title>
-<meta name="description" content="A way to keep finding what the TensorPass Help page is missing, starting from what people write. Simple at first sight, and as deep as you like.">
+<title>Which fixes need attention first?</title>
+<meta name="description" content="A way to keep finding which fixes TensorPass needs first, starting from what people write. Simple at first sight, and as deep as you like.">
 <link rel="canonical" href="https://epifaneia.dev/help-gaps/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%230F5C63'/%3E%3C/svg%3E">
-<meta property="og:title" content="What should the Help page say next?">
-<meta property="og:description" content="A way to keep finding what the TensorPass Help page is missing, starting from what people write.">
+<meta property="og:title" content="Which fixes need attention first?">
+<meta property="og:description" content="A way to keep finding which fixes TensorPass needs first, starting from what people write.">
 <style>
 :root{
   --paper:#F7F5F0; --oat:#EFEBE3; --ink:#1F2328; --soft:#5B6470; --line:#D8D3C8; --sand:#CFC8B9;
@@ -241,8 +241,8 @@ const month=l=>new Date(D.on+'T12:00').toLocaleDateString(l,{month:'long',year:'
 const T={
 en:{
  other:'Español',play:'Watch it in 90 seconds',close:'Close',
- title:'What should the Help page say next?',
- lead:"People's questions change, and so does TensorPass. This is a way to keep finding which fixes need attention first.",
+ title:'Which fixes need attention first?',
+ lead:"People's questions change, and so does TensorPass. This is a way to keep finding the answer.",
  hint:'That is the whole idea. Open any step, and get as close as you like.',
  found:'What it found the first time',foundNote:`These are the ${num(chosen.length,'en')} answers of the first round, in ${month('en')}. The next round may bring others.`,
  why:'Why',better:'What it improves',next:'Next',closer:'Look closer',deep:'All the way in',back:'Back to the simple view',source:'See it in the repository',
@@ -304,8 +304,8 @@ en:{
  people:n=>`${n} ${n===1?'person writes':'people write'} about it.`,help:{no:'The Help page says nothing about it today.',partly:'The Help page answers a part today.',yes:''},from:'Where each part comes from',note:''},
 es:{
  other:'English',play:'Verlo en minuto y medio',close:'Cerrar',
- title:'¿Qué debería explicar ahora la ayuda?',
- lead:"Las dudas de la gente cambian, y TensorPass también. Esta es una manera de seguir encontrando qué arreglos merecen atención primero.",
+ title:'¿Qué arreglos merecen atención primero?',
+ lead:"Las dudas de la gente cambian, y TensorPass también. Esta es una manera de seguir encontrando la respuesta.",
  hint:'Esa es toda la idea. Abre cualquier paso y acércate hasta donde te apetezca.',
  found:'Lo que encontró la primera vez',foundNote:`Estas son las ${num(chosen.length,'es')} respuestas de la primera vuelta, en ${month('es')}. La próxima puede traer otras. Están en inglés, como irían en la ayuda.`,
  why:'Por qué',better:'Qué mejora',next:'Siguiente',closer:'Acercar',deep:'Hasta el fondo',back:'Volver a lo sencillo',source:'Verlo en el repositorio',

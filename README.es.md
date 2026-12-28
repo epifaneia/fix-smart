@@ -1,6 +1,6 @@
-# ¿Qué debería explicar ahora la ayuda?
+# ¿Qué arreglos merecen atención primero?
 
-Las dudas de la gente cambian, y [TensorPass](https://tensorpass.app) también. Esta es una manera de seguir encontrando qué arreglos merecen atención primero: una respuesta que falta en su [página de ayuda](https://tensorpass.app/help) o un fallo que reportar.
+Las dudas de la gente cambian, y [TensorPass](https://tensorpass.app) también. Esta es una manera de seguir encontrando la respuesta. Puede ser un texto que falta en su [página de ayuda](https://tensorpass.app/help) o un fallo que reportar.
 
 **[Verlo en una página](https://epifaneia.dev/help-gaps/?lang=es)**, y acercarse hasta donde apetezca.
 

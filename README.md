@@ -1,6 +1,6 @@
-# What should the Help page say next?
+# Which fixes need attention first?
 
-People's questions change, and so does [TensorPass](https://tensorpass.app). This is a way to keep finding which fixes need attention first: an answer its [Help page](https://tensorpass.app/help) is missing, or a bug to report.
+People's questions change, and so does [TensorPass](https://tensorpass.app). This is a way to keep finding the answer. It can be a text its [Help page](https://tensorpass.app/help) is missing, or a bug to report.
 
 **[See it on one page](https://epifaneia.dev/help-gaps/)**, and get as close as you like.
 
