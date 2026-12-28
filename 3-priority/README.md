@@ -2,7 +2,7 @@
 
 [Guide](../README.md) · Before: [2. Search](../2-search/README.md) · Next: [4. Answers](../4-answers/README.md)
 
-We look for doubts that **happen a lot and really hurt**, both at once.
+We look for problems that **happen a lot and really hurt**, both at once.
 
 <!-- BEGIN examples -->
 | Question | What can happen | Does it happen a lot? | Does it really hurt? |  |
@@ -45,7 +45,7 @@ Start at the top and stop at the first step that is true.
 | 6 | Money | They pay, or use up a plan or credit they pay for, without needing to. One more answer does not count: it has to be an amount they would notice. |
 | 4 | Stuck | They cannot get what they came for, and cannot get out of it without another person's help. |
 | 2 | Setback | They lose time or have to do something again, and can go on by themselves. |
-| 0 | Nothing | They only stay with a doubt. Nothing changes for them. |
+| 0 | Nothing | They only stay with a question. Nothing changes for them. |
 <!-- END pain -->
 
 </details>

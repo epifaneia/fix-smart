@@ -1,6 +1,6 @@
 # ¿Qué debería explicar ahora la ayuda?
 
-Las dudas de la gente cambian, y [TensorPass](https://tensorpass.app) también. Esta es una manera de seguir encontrando lo que le falta a su [página de ayuda](https://tensorpass.app/help).
+Las dudas de la gente cambian, y [TensorPass](https://tensorpass.app) también. Esta es una manera de seguir encontrando qué arreglos merecen atención primero: una respuesta que falta en su [página de ayuda](https://tensorpass.app/help) o un fallo que reportar.
 
 **[Verlo en una página](https://epifaneia.dev/help-gaps/?lang=es)**, y acercarse hasta donde apetezca.
 

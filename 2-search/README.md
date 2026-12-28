@@ -1,8 +1,8 @@
-# 2. Search: who else has the same doubt?
+# 2. Search: who else has the same question?
 
 [Guide](../README.md) · Before: [1. Research](../1-research/README.md) · Next: [3. Priority](../3-priority/README.md)
 
-One person asks whether their keys are safe. Another titles their message "Improve user confidence when connecting AI accounts" ([#1221](https://github.com/tensorpass/aiconnect/issues/1221)). It is the same doubt, and they hardly share a word.
+One person asks whether their keys are safe. Another titles their message "Improve user confidence when connecting AI accounts" ([#1221](https://github.com/tensorpass/aiconnect/issues/1221)). It is the same question, and they hardly share a word.
 
 So we look for messages by what they mean, and not only by the words they use. That way, fewer people are left out.
 

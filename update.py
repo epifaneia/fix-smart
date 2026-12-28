@@ -133,6 +133,13 @@ def bugs():
     return out
 
 
+def one_bug(b):
+    """The bug that was fixed in one language and still happens in most of the others, to draw it."""
+    still = [x for x in by_question(b['found'] + b['to check']) if x[0]['issue']]
+    q, fails = max(still, key=lambda x: len(x[1])) if still else (None, [])
+    return q and {'text': q['text'][q['fixed_in'][0]], 'all': [[LANGUAGES[x], x in fails] for x in q['text']]}
+
+
 def by_question(pairs):
     """[(question, [language, ...]), ...] in the order of the list."""
     out = {}
@@ -331,7 +338,7 @@ def page_data(rows, chosen, questions, evidence, ratings, quality, found):
                        'short': short(source[r['id']]), 'help': r['help'], 'people': r['people'],
                        'pain': r['pain'], 'told': round(r['told'], 2), 'often': round(r['frequency'], 2),
                        'score': round(r['score'], 1), 'chosen': r['answer_it']} for r in rows],
-        'examples': [r['id'] for r in examples(rows)],
+        'examples': [r['id'] for r in examples(rows)], 'languages': one_bug(found),
         'check': len(found['to check']), 'found': len(found['found']), 'purpose': len(found['on purpose']),
         'entries': [{'id': r['id'], 'title': title(r['id']), 'html': html(entry_text(r['id']))} for r in chosen]}
     return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')

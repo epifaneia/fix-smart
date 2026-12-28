@@ -1,6 +1,6 @@
 # What should the Help page say next?
 
-People's doubts change, and so does [TensorPass](https://tensorpass.app). This is a way to keep finding what its [Help page](https://tensorpass.app/help) is missing.
+People's questions change, and so does [TensorPass](https://tensorpass.app). This is a way to keep finding which fixes need attention first: an answer its [Help page](https://tensorpass.app/help) is missing, or a bug to report.
 
 **[See it on one page](https://epifaneia.dev/help-gaps/)**, and get as close as you like.
 
@@ -11,7 +11,7 @@ People's doubts change, and so does [TensorPass](https://tensorpass.app). This i
 | Step | In a sentence | Where |
 | --- | --- | --- |
 | 1. Listen | What people write, what we try ourselves, and what was fixed in only one language. | [Research](1-research/README.md) · [Bugs](1-research/bugs/README.md) |
-| 2. Group | We put the same doubts together, even when the words are different. | [Search](2-search/README.md) |
+| 2. Group | We put the same questions together, even when the words are different. | [Search](2-search/README.md) |
 | 3. Choose | It happens a lot, and it really hurts: both at once. | [Priority](3-priority/README.md) |
 | 4. Who is missing | Some people never write. They count too. | [Priority](3-priority/README.md#people-who-never-write-count-too) |
 | 5. Answer | Short, in plain words, and checked by a person. If it is really a bug, we report it. | [Answers](4-answers/README.md) |
@@ -21,7 +21,7 @@ Every page starts in plain words. The numbers, the formula and the chart are fol
 
 ## How it keeps turning
 
-A program looks for new messages and for changes on the Help page. It suggests where each message goes, counts again and rebuilds every page. It also asks the chat's filter again about the questions it used to refuse. A person, with the help of AI, decides how much a new doubt hurts, writes and approves each answer, and tries and reports each bug.
+A program looks for new messages and for changes on the Help page. It suggests where each message goes, counts again and rebuilds every page. It also asks the chat's filter again about the questions it used to refuse. A person, with the help of AI, decides how much a new problem hurts, writes and approves each answer, and tries and reports each bug.
 
 <details><summary><b>Under the hood</b></summary>
 
