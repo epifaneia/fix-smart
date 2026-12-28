@@ -35,9 +35,9 @@ python update.py --fetch    first brings the new messages and the current Help p
 - When the Help page starts to answer a question, or drops a sentence quoted here, it appears in this list:
 
 <!-- BEGIN state -->
-Data up to message [#1967](https://github.com/tensorpass/aiconnect/issues/1967) of 2026-12-28, and the [Help page](https://tensorpass.app/help) as updated on 17 December 2026. Claude Opus 5.6 sorted the messages, and each one is linked so that anyone can check it. Daniel Martín designed the score and approved the entries on 2026-12-28.
+Data up to message [#1972](https://github.com/tensorpass/aiconnect/issues/1972) of 2026-12-28, and the [Help page](https://tensorpass.app/help) as updated on 17 December 2026. Claude Opus 5.6 sorted the messages, and each one is linked so that anyone can check it. Daniel Martín designed the score and approved the entries on 2026-12-28.
 
-- 57 messages newer than #1878 wait in the [list to review](2-search/new.md).
+- 61 messages newer than #1878 wait in the [list to review](2-search/new.md).
 <!-- END state -->
 
 </details>

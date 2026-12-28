@@ -362,7 +362,7 @@
    "title": "Modules: a slash after bold text, closing punctuation or a spaced unit turns into a \"this page\" link",
    "date": "2026-12-28",
    "suggested": null,
-   "score": 0.7
+   "score": 0.71
   },
   {
    "number": 1961,
@@ -398,6 +398,34 @@
    "date": "2026-12-28",
    "suggested": null,
    "score": 0.73
+  },
+  {
+   "number": 1969,
+   "title": "A question blocked for security gets the off-topic notice, so the visitor cannot know why",
+   "date": "2026-12-28",
+   "suggested": "question-refused",
+   "score": 0.85
+  },
+  {
+   "number": 1970,
+   "title": "Help page: five entries to add first, ready to paste, and a way to choose the next ones",
+   "date": "2026-12-28",
+   "suggested": "remove-account",
+   "score": 0.85
+  },
+  {
+   "number": 1971,
+   "title": "`aiconnect-toggle` stays silent when the page opens the chat with `show()`, so a site with its own button hears each close and no open",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 1972,
+   "title": "`pentest.mjs --model` stops on its first request with GPT-6 Luna and GPT-6.1 Terra on OpenAI's API, which refuse tools without `reasoning_effort: none`",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.74
   }
  ]
 }
