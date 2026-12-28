@@ -14,11 +14,17 @@
 ## Why this one
 
 <!-- BEGIN why -->
+You can lose your wallet for good.
+
+<details><summary>The numbers</summary>
+
 **Score 5.7 out of 10**, number 4 of 5.
 
 - **Pain 10** (10, no way back). Without the password and the 12 words, nobody can open the wallet again, not even TensorPass (help.txt).
 - **Complaints 3.3.** 4 people raise it, which alone would be 1.5. Its floor lifts it: it is easy to end up here.
 - **In the way:** Two things: the password is forgotten and the 12 words were not saved (terms.txt).
+
+</details>
 
 <details><summary>The 4 messages</summary>
 

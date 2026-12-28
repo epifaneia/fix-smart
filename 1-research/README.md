@@ -2,7 +2,7 @@
 
 [Guide](../README.md) · Next: [2. Search](../2-search/README.md)
 
-**Why this step.** An answer nobody needs is one more page to maintain. So the first thing is to read what people write and compare it with what the Help page already says.
+An answer nobody needs is one more thing to look after. So first we read what people wrote, and compared it with what the Help page already says.
 
 <!-- BEGIN numbers -->
 896 messages from 648 people were collected. 20 questions came out of them. The Help page answers 1, answers a part of 11 and says nothing about 8.
@@ -10,7 +10,9 @@
 Data up to message [#1885](https://github.com/tensorpass/aiconnect/issues/1885) of 2026-12-28, and the [Help page](https://tensorpass.app/help) as updated on 17 December 2026. Claude Opus 5.6 sorted the messages, and each one is linked so that anyone can check it. Daniel Martín designed the score and approved the entries on 2026-12-28.
 <!-- END numbers -->
 
-## The questions
+## All the way in
+
+<details><summary><b>The 20 questions, and what is missing for each</b></summary>
 
 <!-- BEGIN questions -->
 | Question | People | On the Help page? | What is missing |
@@ -37,11 +39,15 @@ Data up to message [#1885](https://github.com/tensorpass/aiconnect/issues/1885) 
 | If I sign in on the site instead of using AI Wallet, who can read my sign in? | 3 | No | The page says that a site cannot read a key, which holds for AI Wallet. A sign in made on the site is kept where its scripts can read it. |
 <!-- END questions -->
 
-## How a message counts
+</details>
+
+<details><summary><b>How a message counts</b></summary>
 
 A message counts for a question when the person asks it, says that they could not find the answer, or describes someone stuck or misled by it. A fault found by reading the code does not count. One message can raise several questions, and one person counts once for each question.
 
 Every message that either search of [step 2](../2-search/README.md) places among the first 20 for a question was judged against it. A message outside both lists may be missing. The messages are the issues of the repository, without the ones of the team. Its forum, with 9 threads, and the emails to TensorPass are not here.
+
+</details>
 
 ## Files
 

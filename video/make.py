@@ -156,8 +156,7 @@ if __name__ == '__main__':
         make(order, ROOT / 'docs/flow.mp4', sys.argv[2], cut)
         for language in ('en', 'es'):
             (ROOT / f'docs/flow.{language}.vtt').write_text(subtitles(script, spans, language), encoding='utf-8', newline='\n')
-        at = order['starts']
-        picture(order, at['lift'] + (at['answer'] - at['lift']) * 0.85, ROOT / 'docs/flow.jpg')
+        picture(order, order['starts']['group'] + 2.25, ROOT / 'docs/flow.jpg')
         print('docs/flow.mp4', order['end'], 's')
     else:
         raise SystemExit(__doc__)

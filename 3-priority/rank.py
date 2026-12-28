@@ -46,6 +46,7 @@ def ranking(questions, evidence, ratings, people='people', with_floor=True, rate
     for q in questions:
         answers = ratings['answers'][q['id']]
         r = {'id': q['id'], 'label': q['label'], 'who': q['who'], 'question': q['question'], 'help': q['help'],
+             'in_short': q.get('in_short', ''), 'in_short_es': q.get('in_short_es', ''),
              'people': evidence['questions'][q['id']][people], 'pain': pain(answers, raters),
              'floor': floor(ratings, answers, usual, raters)}
         r['told'] = 10 * r['people'] / most

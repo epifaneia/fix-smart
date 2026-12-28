@@ -1,18 +1,10 @@
 [
- {"id": "title", "en": "Hi, I'm Daniel. With the help of Claude Code, I looked for the answers that the TensorPass Help page needs most. This is how we chose them.",
-  "es": "Hola, soy Daniel. Con la ayuda de Claude Code, he buscado las respuestas que más falta le hacen a la página de ayuda de TensorPass. Así las elegimos."},
- {"id": "listen", "en": "First, we listen. In December, people left almost nine hundred public messages.",
-  "es": "Primero, escuchamos. En diciembre, la gente dejó casi novecientos mensajes públicos."},
- {"id": "group", "en": "Around two hundred of them bring the same doubts, in different words. So we group them by meaning, and twenty questions come out.",
-  "es": "Unos doscientos traen las mismas dudas, con palabras distintas. Así que los agrupamos por su significado, y salen veinte preguntas."},
- {"id": "weigh", "en": "Which ones go first? We look at two things: how much it hurts not to know, and how often it happens.",
-  "es": "¿Cuáles van primero? Miramos dos cosas: cuánto duele no saberlo y cuántas veces pasa."},
- {"id": "silent", "en": "But some people never write. To leave a message here, you need a GitHub account, the right form, and for a bug, even the version of the package. If you only wanted to ask a shop a question, you may just close the page.",
-  "es": "Pero hay gente que nunca escribe. Para dejar un mensaje aquí necesitas una cuenta de GitHub, el formulario correcto y, para un fallo, hasta la versión del paquete. Si solo querías preguntarle algo a una tienda, puede que cierres la página y ya está."},
- {"id": "lift", "en": "So we also ask how easy it is to end up there. That is how the forgotten password gets in. Only four people wrote about it, and it can cost you your wallet for good.",
-  "es": "Por eso también preguntamos si es fácil acabar ahí. Así es como entra la contraseña perdida. Solo cuatro personas escribieron sobre ella, y te puede costar la cartera para siempre."},
- {"id": "answer", "en": "Five questions pass the line. Each one has a short answer, taken from the TensorPass docs and code.",
-  "es": "Cinco preguntas pasan la línea. Cada una tiene una respuesta corta, sacada de los documentos y el código de TensorPass."},
- {"id": "current", "en": "And when something changes, every page is built again from one place. Open any step below to see why we did it this way. And please, tell me what you would change.",
-  "es": "Y cuando algo cambia, todas las páginas se vuelven a construir desde un solo sitio. Abre cualquier paso de abajo para ver por qué lo hicimos así. Y, por favor, dime qué cambiarías."}
+ {"id": "title", "en": "Hi, I'm Daniel. With the help of Claude Code, I looked for the answers that the TensorPass Help page needs most. This is how we chose them.", "es": "Hola, soy Daniel. Con la ayuda de Claude Code, he buscado las respuestas que más falta le hacen a la página de ayuda de TensorPass. Así las elegimos."},
+ {"id": "listen", "en": "First, we listen. In December, people left almost nine hundred public messages.", "es": "Primero, escuchamos. En diciembre, la gente dejó casi novecientos mensajes públicos."},
+ {"id": "group", "en": "Around two hundred of them bring the same doubts, in different words. So we group them by meaning, and twenty questions come out.", "es": "Unos doscientos traen las mismas dudas, con palabras distintas. Así que los agrupamos por su significado, y salen veinte preguntas."},
+ {"id": "weigh", "en": "Which ones go first? We look at two things: how much it hurts not to know, and how often it happens.", "es": "¿Cuáles van primero? Miramos dos cosas: cuánto duele no saberlo y cuántas veces pasa."},
+ {"id": "silent", "en": "But some people never write. To leave a message here, you need a GitHub account, the right form, and for a bug, even the version of the package. If you only wanted to ask a shop a question, you may just close the page.", "es": "Pero hay gente que nunca escribe. Para dejar un mensaje aquí necesitas una cuenta de GitHub, el formulario correcto y, para un fallo, hasta la versión del paquete. Si solo querías preguntarle algo a una tienda, puede que cierres la página y ya está."},
+ {"id": "them", "en": "So we also think of them. Take the forgotten password: only four people wrote about it, and it can cost you your wallet for good. That is why it gets an answer.", "es": "Por eso también pensamos en esa gente. Mira la contraseña perdida: solo cuatro personas escribieron sobre ella, y te puede costar la cartera para siempre. Por eso tiene respuesta."},
+ {"id": "answer", "en": "In the end, five questions get a short answer, taken from the TensorPass docs and code.", "es": "Al final, cinco preguntas tienen una respuesta corta, sacada de los documentos y el código de TensorPass."},
+ {"id": "current", "en": "And when something changes, the page changes too. That is the whole story. If you want more, open any step below, and get as close as you like. And please, tell me what you would change.", "es": "Y cuando algo cambia, la página también cambia. Esa es toda la historia. Si quieres más, abre cualquier paso de abajo y acércate hasta donde te apetezca. Y, por favor, dime qué cambiarías."}
 ]

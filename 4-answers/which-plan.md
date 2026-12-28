@@ -15,11 +15,17 @@ If you have none of these, you can pick a TensorPass plan, from US$5 a month. AI
 ## Why this one
 
 <!-- BEGIN why -->
+You may pay for a plan you do not need.
+
+<details><summary>The numbers</summary>
+
 **Score 5.5 out of 10**, number 5 of 5.
 
 - **Pain 6** (6, money). They may buy a monthly plan although free ChatGPT works (help.txt); the screen speaks of "the AI plan you already pay for" (pickerMessages.ts).
 - **Complaints 5.0.** 13 people raise it.
 - **In the way:** "Continue with TensorPass" comes first and needs no AI plan for 5 answers a week (README.txt, webAccountMessages.ts).
+
+</details>
 
 <details><summary>The 13 messages</summary>
 

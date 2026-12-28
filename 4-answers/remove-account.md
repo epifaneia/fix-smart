@@ -11,6 +11,10 @@ To take everything back, do both: switch the site off, then remove the account.
 ## Why this one
 
 <!-- BEGIN why -->
+The site can go on using another of your accounts.
+
+<details><summary>The numbers</summary>
+
 **Score 6.6 out of 10**, number 1 of 5.
 
 - **Pain 8** (8, someone else gets in). After an account is removed, its sites go on with the remaining default account, and no message says so (docs_security.txt, failures_en.ts).
@@ -18,6 +22,8 @@ To take everything back, do both: switch the site off, then remove the account.
 - **In the way:** Asking questions never needs it; they must open the wallet and remove something (help.txt).
 - **In the way:** Switching the site off, which the connect window and the Help page both name (pickerMessages.ts, help.txt).
 - **In the way:** Two things: they remove an account, and the wallet holds another one that the site moves to (docs_security.txt).
+
+</details>
 
 <details><summary>The 14 messages</summary>
 

@@ -11,10 +11,16 @@ With AI Wallet, your accounts stay in the wallet, and no site can read them.
 ## Why this one
 
 <!-- BEGIN why -->
+The site you visit can read your sign in.
+
+<details><summary>The numbers</summary>
+
 **Score 6.1 out of 10**, number 3 of 5.
 
 - **Pain 8** (8, someone else gets in). The site's scripts can read the sign in, and an OpenRouter key works from anywhere until deleted (docs_security.txt).
 - **Complaints 4.6.** 3 people raise it, which alone would be 1.2. Its floor lifts it: it is easy to end up here.
+
+</details>
 
 <details><summary>The 3 messages</summary>
 

@@ -2,30 +2,21 @@
 
 [Guide](../README.md) · Before: [2. Search](../2-search/README.md) · Next: [4. Answers](../4-answers/README.md)
 
-**Why this step.** A count alone would leave the forgotten password near the end: few people write about it, and those who do can lose their wallet. So each question gets two numbers from 0 to 10, and one score with both:
+We ask two things about every question: **how much does it hurt not to know, and how often does it happen?** What hurts most and happens most goes first.
 
-**score = √(pain × complaints)**
+<!-- BEGIN examples -->
+| Question | What can happen | How much it hurts | How many people ask |  |
+| --- | --- | --- | --- | --- |
+| Forgot the password | You can lose your wallet for good. | A lot | Few | Goes first |
+| Free answers | It is what people ask most. | It hurts | Many | Goes first |
+| Question typed too early | At worst, you write it again. | A little | Few | Can wait |
+<!-- END examples -->
 
-That is the geometric mean. A pain that never happens scores 0, and so does something frequent that costs nothing.
+**Why.** If we only counted, we would forget the rare problem that does the most damage. If we only looked at the damage, we would chase things that never happen.
 
-## Pain: the worst thing that can really happen
+## People who never write count too
 
-A ladder. Start at the top and stop at the first step that is true.
-
-<!-- BEGIN pain -->
-| Pain | Step | When it applies |
-| --- | --- | --- |
-| 10 | No way back | They are locked out of something of theirs for good, and nobody can open it again, not even TensorPass. |
-| 8 | Someone else gets in | Another party can use their account, or gets something private that they did not mean to share, and they do not know it. Writing in a chat of the site and the site being able to read it does not count. |
-| 6 | Money | They pay, or use up a plan or credit they pay for, without needing to. One more answer does not count: it has to be an amount they would notice. |
-| 4 | Stuck | They cannot get what they came for, and cannot get out of it without another person's help. |
-| 2 | Setback | They lose time or have to do something again, and can go on by themselves. |
-| 0 | Nothing | They only stay with a doubt. Nothing changes for them. |
-<!-- END pain -->
-
-## Complaints: what people write, with a floor
-
-The number comes from the people who raise the question. The most asked one is worth 10. But most people who get stuck never write, and the ones who do are not like the rest. This is what it takes to leave a message in the public repository:
+If it is easy to end up in a problem, it counts, even when almost nobody writes about it. Leaving a message here is not easy:
 
 | What it takes | Who may stay behind |
 | --- | --- |
@@ -38,7 +29,30 @@ The number comes from the people who raise the question. The most asked one is w
 
 Two more things are out of sight. Every message is from December 2026, so nobody has had months to forget a password. And TensorPass also takes questions by email, where only the team can count them.
 
-So the number never goes below a floor, which asks only one thing: how likely is it to end up here, whoever you are? These obstacles make it less likely:
+## All the way in
+
+The rest is for whoever wants to check it. Open only what you need.
+
+<details><summary><b>How much it hurts: the scale</b></summary>
+
+Start at the top and stop at the first step that is true.
+
+<!-- BEGIN pain -->
+| Pain | Step | When it applies |
+| --- | --- | --- |
+| 10 | No way back | They are locked out of something of theirs for good, and nobody can open it again, not even TensorPass. |
+| 8 | Someone else gets in | Another party can use their account, or gets something private that they did not mean to share, and they do not know it. Writing in a chat of the site and the site being able to read it does not count. |
+| 6 | Money | They pay, or use up a plan or credit they pay for, without needing to. One more answer does not count: it has to be an amount they would notice. |
+| 4 | Stuck | They cannot get what they came for, and cannot get out of it without another person's help. |
+| 2 | Setback | They lose time or have to do something again, and can go on by themselves. |
+| 0 | Nothing | They only stay with a doubt. Nothing changes for them. |
+<!-- END pain -->
+
+</details>
+
+<details><summary><b>How we count people who never write</b></summary>
+
+The number comes from the people who raise the question, and the most asked one is worth 10. It never goes below a floor, which asks only one thing: how likely is it to end up here, whoever you are? These obstacles make it less likely:
 
 <!-- BEGIN obstacles -->
 - Do they have to leave the normal way of using it, or choose something unusual?
@@ -53,7 +67,11 @@ So the number never goes below a floor, which asks only one thing: how likely is
 With nothing in the way, a question counts at least as much as the middle one of the list, which 12 people raise. Every obstacle halves that.
 <!-- END usual -->
 
-## The result
+</details>
+
+<details><summary><b>The formula, the chart and the 20 scores</b></summary>
+
+**score = √(pain × complaints)**, from 0 to 10. That is the geometric mean: a pain that never happens scores 0, and so does something frequent that costs nothing.
 
 ![Every question by its complaints and its pain](priority.svg)
 
@@ -86,7 +104,9 @@ A question goes to [step 4](../4-answers/README.md) with a score of 5 or more, w
 | I typed a question before connecting. Will it be sent, or do I write it again? | **2.6** | 2 | 3.3 | 8 | 3.3 | No |  |
 <!-- END ranking -->
 
-## Who gave the points
+</details>
+
+<details><summary><b>Who gave the points</b></summary>
 
 Two separate runs of Claude Opus 5.6 rated the 20 questions with the ladder and the obstacles. Neither saw the other's work, nor how many people ask each thing. When they differ, the average counts. Every reason is in [`ratings.json`](ratings.json).
 
@@ -96,7 +116,9 @@ They gave the same pain to 16 of the 20 questions, and the same yes or no to 96 
 
 Two choices were made after seeing the scores. The floor first started at 10, which hid the complaints. The cut was first 4, and it moved to 5, where the scores have their widest gap.
 
-## Would another choice change the entries?
+</details>
+
+<details><summary><b>Would another choice change the answers?</b></summary>
 
 <!-- BEGIN checks -->
 | If instead… | Entries that stay | Out | In |
@@ -108,6 +130,8 @@ Two choices were made after seeing the scores. The floor first started at 10, wh
 | Only the first reviewer counts | 5 of 5 | none | nothing to install |
 | Only the second reviewer counts | 3 of 5 | free answers, forgot the password | none |
 <!-- END checks -->
+
+</details>
 
 ## Files
 

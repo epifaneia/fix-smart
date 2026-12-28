@@ -1,37 +1,37 @@
 # Help gaps
 
-What do the visitors of a site with AI Connect ask that the [Help page](https://tensorpass.app/help) does not answer yet?
-
-**[See the whole path on one page](https://epifaneia.dev/help-gaps/)**, with the reason for every step and no technical words. This repository holds the data and the code behind it.
-
-This small study reads the public messages of [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect/issues) and ends in entries ready to paste into that page. The result first:
+People keep asking TensorPass the same things. These are the answers that its [Help page](https://tensorpass.app/help) needs most.
 
 <!-- BEGIN result -->
-|  | Entry for the Help page | Score | Pain | People who ask | On the Help page today? |
-| --- | --- | --- | --- | --- | --- |
-| 1 | [I removed an account. Can a site still use my AI?](4-answers/remove-account.md) | 6.6 | 8 | 14 | In part |
-| 2 | [Can I ask without an AI account? How many free answers do I get?](4-answers/free-answers.md) | 6.3 | 4 | 26 | No |
-| 3 | [I signed in on the site, without AI Wallet. Who can read my sign in?](4-answers/direct-sign-in.md) | 6.1 | 8 | 3 | No |
-| 4 | [I forgot my password, or I lost my recovery words](4-answers/forgot-password.md) | 5.7 | 10 | 4 | In part |
-| 5 | [Does a free account work, or do I need a paid plan?](4-answers/which-plan.md) | 5.5 | 6 | 13 | In part |
+| Answer | Why it is here |
+| --- | --- |
+| [I removed an account. Can a site still use my AI?](4-answers/remove-account.md) | The site can go on using another of your accounts. |
+| [Can I ask without an AI account? How many free answers do I get?](4-answers/free-answers.md) | It is what people ask most. |
+| [I signed in on the site, without AI Wallet. Who can read my sign in?](4-answers/direct-sign-in.md) | The site you visit can read your sign in. |
+| [I forgot my password, or I lost my recovery words](4-answers/forgot-password.md) | You can lose your wallet for good. |
+| [Does a free account work, or do I need a paid plan?](4-answers/which-plan.md) | You may pay for a plan you do not need. |
 <!-- END result -->
+
+**[See the whole story on one page](https://epifaneia.dev/help-gaps/).** It starts with six sentences, and you can get as close as you like.
 
 [Guía en español](README.es.md) · [Every decision, why, and what it improves](DECISIONS.md)
 
-## The guide: four steps, and why each one
+## How we got there
 
-| Step | What you find there | Why it is needed |
-| --- | --- | --- |
-| [1. Research](1-research/README.md) | The questions people raise, and what the Help page says about each one today. | A gap has to be real before anyone writes an answer. |
-| [2. Search](2-search/README.md) | A small tool that finds the messages with the same doubt, by meaning. | People ask the same thing in different words, and a count by words misses some of them. |
-| [3. Priority](3-priority/README.md) | One score per question: how much it hurts not to know, and how often it happens, also to people who never write. | The most repeated question is not always the one that costs people the most. |
-| [4. Answers](4-answers/README.md) | One entry per chosen question, with its sources, what to confirm, and who asked for it first. | Only now is it clear what is worth writing. |
+| Step | In a sentence |
+| --- | --- |
+| [1. Research](1-research/README.md) | We start from what people already wrote. |
+| [2. Search](2-search/README.md) | We put together the people with the same doubt, even when they use other words. |
+| [3. Priority](3-priority/README.md) | First, what hurts most and happens most. People who never write count too. |
+| [4. Answers](4-answers/README.md) | We answer the ones that matter most, and no more. |
 
-![Every question by its complaints and its pain](3-priority/priority.svg)
+Every step starts in plain words. The numbers, the formula and the chart are folded at the end, for whoever wants them.
 
 ## How it stays up to date
 
-Each fact lives in one place, and one command rewrites the tables, the numbers and the chart from it:
+Each fact lives in one place, and every page takes it from there. A program looks for new messages and for changes on the Help page. It suggests, and a person decides.
+
+<details><summary><b>Under the hood</b></summary>
 
 ```
 python update.py            rebuilds everything from the data in this repository
@@ -48,9 +48,11 @@ Data up to message [#1885](https://github.com/tensorpass/aiconnect/issues/1885) 
 - 4 messages newer than #1878 wait in the [list to review](2-search/new.md).
 <!-- END state -->
 
+</details>
+
 ## What it cannot tell you
 
-- **Who writes on GitHub is not who visits a site.** Many of these messages come from people trying the product, some of them for a job application. They show what confuses a newcomer, and not how many visitors get stuck. The floor of step 3 corrects a part of that.
+- **Who writes on GitHub is not who visits a site.** Many of these messages come from people trying the product, some of them for a job application. They show what confuses a newcomer, and not how many visitors get stuck. Step 3 corrects a part of that.
 - **Pain is a judgement.** Each point has its reason in [one file](3-priority/ratings.json), so it can be discussed and changed.
 - **The entries come from TensorPass's public docs.** The steps were not tried one by one in the wallet. What the docs leave open is listed in each entry, under "To confirm before publishing".
 

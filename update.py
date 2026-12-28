@@ -20,7 +20,6 @@ import rank  # noqa: E402
 
 ISSUE = f'https://github.com/{c.REPO}/issues/'
 HELP_WORD = {'no': 'No', 'partly': 'In part', 'yes': 'Yes'}
-HELP_ES = {'no': 'No', 'partly': 'En parte', 'yes': 'Sí'}
 
 
 def link(number):
@@ -107,18 +106,38 @@ def reasons(ratings, question_id):
     return step, worst['why'], found
 
 
+def hurts(row):
+    """The pain in words: 0 a little, 1 it hurts, 2 a lot. The first view shows words, and the numbers stay one click away."""
+    return 2 if row['pain'] >= 8 else 1 if row['pain'] >= 4 else 0
+
+
+def asked(row):
+    """How many people ask, in words: 0 few, 1 some, 2 many."""
+    return 2 if row['people'] >= 20 else 1 if row['people'] >= 10 else 0
+
+
+def examples(rows):
+    """Three questions that show how the choice works: what hurts most, what people ask most, and one that can wait."""
+    told = [r for r in rows if r.get('in_short')]
+    chosen = [r for r in told if r['answer_it']]
+    return [max(chosen, key=lambda r: r['pain']), max(chosen, key=lambda r: r['people']),
+            min((r for r in told if not r['answer_it']), key=lambda r: r['score'])]
+
+
 def why(row, position, total, ratings, evidence, covers):
     step, reason, found = reasons(ratings, row['id'])
     lifted = row['floor'] > row['told']
-    lines = [f'**Score {row["score"]:.1f} out of 10**, number {position} of {total}.', '',
+    lines = [row.get('in_short', '')]
+    if covers:
+        lines += ['', 'It also answers: ' + ' '.join(q['question'] for q in covers)]
+    lines += ['', '<details><summary>The numbers</summary>', '', f'**Score {row["score"]:.1f} out of 10**, number {position} of {total}.', '',
              f'- **Pain {row["pain"]:.0f}** ({step}). {linked(reason)}',
              f'- **Complaints {row["frequency"]:.1f}.** {row["people"]} people raise it'
              + (f', which alone would be {row["told"]:.1f}. Its floor lifts it: it is easy to end up here.' if lifted else '.')]
     lines += [f'- **In the way:** {linked(text)}' for _, text in found]
-    if covers:
-        lines += ['', 'It also answers: ' + ' '.join(q['question'] for q in covers)]
+    lines += ['', '</details>', '']
     shown = evidence['questions'][row['id']]['messages']
-    lines += ['', f'<details><summary>The {len(shown)} messages</summary>', '',
+    lines += [f'<details><summary>The {len(shown)} messages</summary>', '',
               '\n'.join(f'- {link(m["number"])} {m["title"]}' for m in shown), '', '</details>']
     return '\n'.join(lines)
 
@@ -184,6 +203,10 @@ def build():
     names = lambda ids: ', '.join(by_id[i]['label'].lower() for i in ids) or 'none'  # noqa: E731
     middle = sorted(r['people'] for r in rows)[len(rows) // 2]
     fill(c.ROOT / '3-priority/README.md', {
+        'examples': table(['Question', 'What can happen', 'How much it hurts', 'How many people ask', ''],
+                          [[r['label'], r['in_short'], ('A little', 'It hurts', 'A lot')[hurts(r)],
+                            ('Few', 'Some', 'Many')[asked(r)], 'Goes first' if r['answer_it'] else 'Can wait']
+                           for r in examples(rows)]),
         'pain': table(['Pain', 'Step', 'When it applies'],
                       [[x['level'], x['name'], x['true_when']] for x in ratings['pain']['steps']]),
         'obstacles': '\n'.join(f'- {q["ask"]}' for q in ratings['obstacles']),
@@ -206,18 +229,15 @@ def build():
             fill(c.ROOT / f'4-answers/{r["id"]}.md',
                  {'why': why(r, position, len(chosen), ratings, evidence, covers)})
 
-    def result(words, base='4-answers/'):
-        return [[k, f'[{title(r["id"])}]({base}{r["id"]}.md)', f'{r["score"]:.1f}', f'{r["pain"]:.0f}', r['people'],
-                 words[r['help']]] for k, r in enumerate(chosen, 1) if r['id'] not in missing]
+    def result(reason='in_short', base='4-answers/'):
+        return [[f'[{title(r["id"])}]({base}{r["id"]}.md)', r.get(reason, '')] for r in chosen if r['id'] not in missing]
     fill(c.ROOT / '4-answers/README.md', {'entries': table(
-        ['', 'Entry', 'Score', 'Pain', 'People', 'On the Help page today?'], result(HELP_WORD, ''))})
+        ['Answer', 'Why it is here'], result(base=''))})
     fill(c.ROOT / 'README.md', {
-        'result': table(['', 'Entry for the Help page', 'Score', 'Pain', 'People who ask', 'On the Help page today?'],
-                        result(HELP_WORD)),
+        'result': table(['Answer', 'Why it is here'], result()),
         'state': '\n'.join([state, ''] + notes)})
     fill(c.ROOT / 'README.es.md', {
-        'result': table(['', 'Respuesta (en inglés)', 'Nota', 'Dolor', 'Personas que lo preguntan', '¿Está hoy en la ayuda?'],
-                        result(HELP_ES)),
+        'result': table(['Respuesta (en inglés)', 'Por qué está aquí'], result('in_short_es')),
         'state': f'Datos hasta el mensaje {link(evidence["latest"]["number"])}, del {evidence["latest"]["date"]}. {persona}\n\n'
                  f'- Mensajes nuevos por revisar: {fresh}.\n- Cambios de la página de ayuda por comprobar: {len(changed)}.\n'
                  f'- Preguntas elegidas que aún no tienen respuesta: {len(missing)}.'})
@@ -245,15 +265,19 @@ def entry_text(question_id):
 
 def page_data(rows, chosen, questions, evidence, ratings, quality):
     """Everything the page draws. The page itself holds only the words that explain it."""
-    spanish = {q['id']: q['label_es'] for q in questions}
+    source = {q['id']: q for q in questions}
+    short = lambda q: {'en': q['in_short'], 'es': q['in_short_es']} if 'in_short' in q else None  # noqa: E731
     data = {
         'messages': evidence['messages'], 'people': evidence['people'], 'marks': evidence['marks'],
         'words': round(100 * quality['words']['right_in_10']), 'meaning': round(100 * quality['meaning']['right_in_10']),
         'video': (c.ROOT / 'docs/flow.mp4').exists(),
+        'same': rank.agreement(ratings)['pain_same'], 'middle': sorted(r['people'] for r in rows)[len(rows) // 2],
         'cut': ratings['cut'], 'steps': [[s['level'], s['name'], s['name_es']] for s in ratings['pain']['steps']],
-        'questions': [{'id': r['id'], 'en': r['label'], 'es': spanish[r['id']], 'help': r['help'], 'people': r['people'],
+        'questions': [{'id': r['id'], 'en': r['label'], 'es': source[r['id']]['label_es'],
+                       'short': short(source[r['id']]), 'help': r['help'], 'people': r['people'],
                        'pain': r['pain'], 'told': round(r['told'], 2), 'often': round(r['frequency'], 2),
-                       'score': round(r['score'], 1), 'chosen': r['answer_it']} for r in rows],
+                       'hurts': hurts(r), 'asked': asked(r), 'score': round(r['score'], 1), 'chosen': r['answer_it']} for r in rows],
+        'examples': [r['id'] for r in examples(rows)],
         'entries': [{'id': r['id'], 'title': title(r['id']), 'html': html(entry_text(r['id']))} for r in chosen]}
     return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 

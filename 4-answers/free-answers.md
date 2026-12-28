@@ -14,13 +14,19 @@ If the chat says "Free answers are not available here", the site may not offer t
 ## Why this one
 
 <!-- BEGIN why -->
+It is what people ask most.
+
+It also answers: Who reads my question when the answer is free, and can it be used to train an AI? Do I have to install something, or can I sign in on the site?
+
+<details><summary>The numbers</summary>
+
 **Score 6.3 out of 10**, number 2 of 5.
 
 - **Pain 4** (6, money or 2, setback). After the week's answers the chat offers only monthly plans, although a free ChatGPT account in the wallet works (README.txt, help.txt).
 - **Complaints 10.0.** 26 people raise it.
 - **In the way:** "1 free answer left on this site" shows before they run out (webAccountMessages.ts).
 
-It also answers: Who reads my question when the answer is free, and can it be used to train an AI? Do I have to install something, or can I sign in on the site?
+</details>
 
 <details><summary>The 26 messages</summary>
 

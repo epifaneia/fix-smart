@@ -4,6 +4,8 @@
   "who": "visitor",
   "label": "Free answers",
   "label_es": "Respuestas gratis",
+  "in_short": "It is what people ask most.",
+  "in_short_es": "Es lo que más pregunta la gente.",
   "question": "How many free answers do I get, and what happens when they run out?",
   "messages": [
    870,
@@ -89,6 +91,8 @@
   "who": "visitor",
   "label": "Which account or plan",
   "label_es": "Qué cuenta o plan",
+  "in_short": "You may pay for a plan you do not need.",
+  "in_short_es": "Puede que pagues un plan que no necesitas.",
   "question": "Does a free ChatGPT, Claude or Gemini account work, or do I need a paid plan?",
   "messages": [
    230,
@@ -241,6 +245,8 @@
   "who": "visitor",
   "label": "Question typed too early",
   "label_es": "Pregunta antes de tiempo",
+  "in_short": "At worst, you write it again.",
+  "in_short_es": "En el peor caso, la escribes otra vez.",
   "question": "I typed a question before connecting. Will it be sent, or do I write it again?",
   "messages": [
    156,
@@ -317,6 +323,8 @@
   "who": "visitor",
   "label": "Remove an account",
   "label_es": "Quitar una cuenta",
+  "in_short": "The site can go on using another of your accounts.",
+  "in_short_es": "La web puede seguir usando otra de tus cuentas.",
   "question": "If I remove an account or disconnect a site, can the site still use my AI?",
   "messages": [
    230,
@@ -344,6 +352,8 @@
   "who": "visitor",
   "label": "Forgot the password",
   "label_es": "Contraseña perdida",
+  "in_short": "You can lose your wallet for good.",
+  "in_short_es": "Puedes perder tu cartera para siempre.",
   "question": "I forgot my password or lost my recovery words. How do I get back in?",
   "messages": [
    247,
@@ -387,6 +397,8 @@
   "who": "visitor",
   "label": "Sign in without AI Wallet",
   "label_es": "Entrar sin AI Wallet",
+  "in_short": "The site you visit can read your sign in.",
+  "in_short_es": "La web que visitas puede leer tu acceso.",
   "question": "If I sign in on the site instead of using AI Wallet, who can read my sign in?",
   "messages": [
    16,

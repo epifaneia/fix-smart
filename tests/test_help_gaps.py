@@ -119,6 +119,15 @@ class Pages(unittest.TestCase):
                              '## To confirm before publishing', '## Who asked for it first'):
                     self.assertIn(part, text, r['id'])
 
+    def test_the_first_view_is_plain(self):
+        hard = r'√|geometric|geométrica|\bfloor\b|\bsuelo\b|\.svg|\bembedding'
+        for page in PAGES:
+            seen = re.sub(r'<details>.*?</details>', '', page.read_text(encoding='utf-8'), flags=re.S)
+            self.assertNotRegex(seen, hard, page.name)
+        words = (ROOT / 'docs/index.html').read_text(encoding='utf-8')
+        for steps in re.findall(r"\n steps:\{.*?\]\},", words, re.S):
+            self.assertNotRegex(steps, hard + r'|\d')
+
     def test_rebuilding_changes_nothing(self):
         files = PAGES + [ROOT / '3-priority/priority.svg', ROOT / 'docs/index.html']
         before = {p: p.read_bytes() for p in files}
