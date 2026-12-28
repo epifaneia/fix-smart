@@ -1,0 +1,84 @@
+WEBVTT
+
+00:00.400 --> 00:04.320
+Hola, ¿qué tal? Soy Daniel, y esto es Fix
+Smart.
+
+00:04.920 --> 00:08.096
+La idea es automatizar, todo lo que
+podamos, el proceso para
+
+00:08.096 --> 00:11.220
+detectar qué arreglos merecen nuestra
+atención más urgente.
+
+00:11.880 --> 00:16.120
+El primer paso es extraer los candidatos.
+Hay tres fuentes.
+
+00:17.120 --> 00:20.381
+La más valiosa es lo que ya nos han dicho
+los usuarios.
+
+00:20.381 --> 00:23.286
+Si alguien se ha tomado la molestia de
+quejarse o
+
+00:23.286 --> 00:25.420
+dejar un comentario, eso vale mucho.
+
+00:26.020 --> 00:28.426
+También tenemos en cuenta lo que
+encontramos
+
+00:28.426 --> 00:30.340
+nosotros mismos al seguir probando.
+
+00:30.340 --> 00:32.965
+Y si un fallo se reporta en un idioma,
+revisamos
+
+00:32.965 --> 00:34.660
+si ocurre también en los demás.
+
+00:35.560 --> 00:40.078
+Una vez que tenemos la piscina de
+candidatos, he hecho una pequeña fórmula
+
+00:40.078 --> 00:43.680
+que los ordena por lo frecuente y lo grave
+que es cada uno.
+
+00:44.400 --> 00:47.617
+Si te da curiosidad, puedes echar un
+vistazo a la fórmula y a
+
+00:47.617 --> 00:50.360
+cómo la hemos ajustado para que nada se
+quede atrás.
+
+00:51.400 --> 00:55.945
+Una vez que tenemos lo más repetido y
+urgente, lo podemos separar en dos.
+
+00:55.945 --> 00:59.058
+Hay dudas que se arreglan con una guía más
+clara o
+
+00:59.058 --> 01:01.362
+un enlace a las preguntas frecuentes.
+
+01:01.362 --> 01:05.720
+Y hay bugs, que necesitan la mirada atenta
+del equipo correspondiente.
+
+01:06.700 --> 01:10.159
+Ya he encontrado algunas preguntas que
+parecen muy relevantes.
+
+01:10.159 --> 01:12.948
+Pero lo que se pretende es tener esta
+herramienta,
+
+01:12.948 --> 01:14.900
+para buscar siempre lo más urgente.

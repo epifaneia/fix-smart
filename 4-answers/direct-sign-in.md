@@ -2,7 +2,7 @@
 
 ## Entry for the Help page
 
-When you choose Sign in with OpenRouter or Sign in with TensorPass, the site keeps that sign in in your browser, and the site's own scripts can read it. The site never sees your password. Use this option only on a site you trust.
+When you choose Continue with OpenRouter or Continue with TensorPass, the site keeps that sign in in your browser, and the site's own scripts can read it. The site never sees your password. Use this option only on a site you trust.
 
 To end it, open the account menu of the chat and choose Sign out. OpenRouter's key keeps working after that, until you delete it on [your OpenRouter keys page](https://openrouter.ai/settings/keys) or 30 days pass.
 

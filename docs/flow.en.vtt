@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00.400 --> 00:04.320
+Hello, how is it going? I'm Daniel, and
+this is Fix Smart.
+
+00:04.920 --> 00:08.567
+The idea is to automate, as much as we
+can, how we find
+
+00:08.567 --> 00:11.220
+the fixes that need our attention first.
+
+00:11.880 --> 00:14.265
+Step one: we collect the candidates.
+
+00:14.265 --> 00:16.120
+They come from three places.
+
+00:17.120 --> 00:20.816
+The most valuable one is what the users
+have already told us.
+
+00:20.816 --> 00:25.420
+If someone took the time to complain or
+leave a comment, that's worth a lot.
+
+00:26.020 --> 00:29.401
+We also add what we find ourselves as we
+keep testing.
+
+00:29.401 --> 00:32.281
+And when a bug is reported in one
+language, we
+
+00:32.281 --> 00:34.660
+check if it happens in the others too.
+
+00:35.560 --> 00:39.984
+Once we have our pool of candidates, I
+came up with a little formula that
+
+00:39.984 --> 00:43.680
+sorts them by how often they happen and
+how serious they are.
+
+00:44.400 --> 00:47.797
+If you're curious, take a look at the
+formula, and at how
+
+00:47.797 --> 00:50.360
+we adjusted it so nothing gets left
+behind.
+
+00:51.400 --> 00:56.130
+Once we know what's most common and most
+urgent, we can split it in two.
+
+00:56.130 --> 00:59.217
+Some are just questions, and a clearer
+guide or
+
+00:59.217 --> 01:01.385
+a link to the FAQ can solve them.
+
+01:01.385 --> 01:05.720
+Others are bugs, and they need a careful
+look from the right team.
+
+01:06.700 --> 01:10.351
+I've already found a few questions that
+look really relevant.
+
+01:10.351 --> 01:13.045
+But the point is to have this tool, so we
+can
+
+01:13.045 --> 01:14.900
+always find what's most urgent.

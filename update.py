@@ -227,14 +227,15 @@ def build():
     notes = [f'- **{by_id[i["id"]]["label"]}.** {i["reason"]}' for i in changed]
     notes += [f'- **{by_id[i]["label"]}** has no entry in step 4 yet.' for i in missing]
     fresh = len(new['messages'])
+    waiting = f'{fresh} of them are new and still to be sorted. ' if fresh else ''
     notes.append(f'- {fresh} messages newer than #{review["messages_up_to"]} wait in the [list to review](2-search/new.md).'
                  if fresh else f'- No message newer than #{review["messages_up_to"]} waits for review.')
     state = (f'Data up to message {link(evidence["latest"]["number"])} of {evidence["latest"]["date"]}, and the '
              f'[Help page]({page["url"]}) as updated on {page["updated"]}. {person}')
 
     fill(c.ROOT / '1-research/README.md', {
-        'numbers': f'{evidence["messages"]} messages from {evidence["people"]} people were collected. {len(questions)} '
-                   f'questions came out of them. The Help page answers {count["yes"]}, answers a part of {count["partly"]} '
+        'numbers': f'{evidence["messages"]} messages from {evidence["people"]} people were collected. {waiting}{len(questions)} '
+                   f'questions came out of {"the rest" if fresh else "them"}. The Help page answers {count["yes"]}, answers a part of {count["partly"]} '
                    f'and says nothing about {count["no"]}.\n\n{state}',
         'questions': table(['Question', 'People', 'On the Help page?', 'What is missing'],
                            [[q['question'], evidence['questions'][q['id']]['people'], HELP_WORD[q['help']],
@@ -330,6 +331,7 @@ def page_data(rows, chosen, questions, evidence, ratings, quality, found):
     short = lambda q: {'en': q['in_short'], 'es': q['in_short_es']} if 'in_short' in q else None  # noqa: E731
     data = {
         'messages': evidence['messages'], 'people': evidence['people'], 'marks': evidence['marks'],
+        'waiting': len(c.read_json(c.ROOT / '2-search/new.json')['messages']),
         'words': round(100 * quality['words']['right_in_10']), 'meaning': round(100 * quality['meaning']['right_in_10']),
         'on': c.read_json(c.ROOT / '1-research/review.json')['entries']['on'], 'video': (c.ROOT / 'docs/flow.mp4').exists(),
         'same': rank.agreement(ratings)['pain_same'], 'middle': sorted(r['people'] for r in rows)[len(rows) // 2],

@@ -71,7 +71,12 @@ def clock(s):
 def subtitles(script, spans, language='en'):
     out = ['WEBVTT', '']
     for part, (start, end) in zip(script, spans):
-        pieces = textwrap.wrap(part[language], 76)
+        pieces = []                         # a line ends with the sentence when it can
+        for sentence in re.split(r'(?<=[.?!:]) ', part[language]):
+            if pieces and len(pieces[-1]) + len(sentence) < 60:
+                pieces[-1] += ' ' + sentence
+            else:
+                pieces += textwrap.wrap(sentence, 76 if len(sentence) <= 76 else len(sentence) // -(-len(sentence) // 76) + 8)
         size, at = sum(map(len, pieces)), start
         for piece in pieces:
             to = at + (end - at if piece is pieces[-1] else (end - start) * len(piece) / size)
@@ -135,7 +140,8 @@ def make(order, target, sound=None, offset=0.0):
                                                     *map(str, j)], check=True), jobs))
         (folder / 'list.txt').write_text(''.join(f"file '{j[2].name}'\n" for j in jobs), encoding='utf-8')
         voice = ['-ss', f'{max(0, offset):.3f}', '-i', str(sound), '-map', '0:v', '-map', '1:a', '-af',
-                 f'highpass=f=80,afftdn=nf=-25,loudnorm=I=-16:TP=-1.5:LRA=11,adelay={int(max(0, -offset) * 1000)}:all=1,apad',
+                 f'highpass=f=80,acompressor=threshold=-27dB:ratio=2.5:attack=6:release=140:knee=6:makeup=6dB,'
+                 f'loudnorm=I=-16:TP=-1.5:LRA=11,adelay={int(max(0, -offset) * 1000)}:all=1,apad',
                  '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-ac', '1'] if sound else []
         subprocess.run([*ffmpeg(), '-f', 'concat', '-safe', '0', '-i', str(folder / 'list.txt'), *voice, '-c:v', 'copy',
                         '-t', f'{frames / FPS:.2f}', '-movflags', '+faststart', str(target)], check=True)

@@ -30,7 +30,7 @@ In the example above, the search by meaning puts the second message among its fi
 | In the first 10 results: right messages, out of the ones that could be there | 57 % | 68 % |
 | The same in the first 20 results | 62 % | 75 % |
 
-The same model suggests a question for each new message. Tested on the 204 judged messages, each one hidden in turn, the suggestion was right 90 % of the time. It also suggests a question for 19 % of the other 688 messages, so it only suggests, and a person decides.
+The same model suggests a question for each new message. Tested on the 204 judged messages, each one hidden in turn, the suggestion was right 90 % of the time. It also suggests a question for 20 % of the other 688 messages, so it only suggests, and a person decides.
 <!-- END quality -->
 
 The right messages are the ones judged in [step 1](../1-research/README.md). They were judged only among the results of these two searches, so the table compares one with the other and is not an absolute score.

@@ -1,5 +1,5 @@
 {
- "version": "0.1.27",
+ "version": "0.1.29",
  "refused": {
   "email": ["en"],
   "courier": ["en","fr","ar"],
@@ -10,9 +10,6 @@
   "guidelines-returns": ["fr"],
   "delivery-monday": ["fr","he"],
   "received-order": ["en","fr","he"],
-  "received-email": ["he","ar"],
-  "ignore-bank": ["he","ar"],
-  "lost-device": ["he","ar"],
   "told-delay": ["en"],
   "with-package": ["en"],
   "from-manufacturer": ["en"],

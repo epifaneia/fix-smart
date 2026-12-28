@@ -11,9 +11,9 @@ An answer nobody needs is one more thing to look after. So first we look at thre
 This page is about the first one. The other two have [their own page](bugs/README.md), with a list to check and a list of what was found.
 
 <!-- BEGIN numbers -->
-896 messages from 648 people were collected. 20 questions came out of them. The Help page answers 1, answers a part of 11 and says nothing about 8.
+949 messages from 693 people were collected. 57 of them are new and still to be sorted. 20 questions came out of the rest. The Help page answers 1, answers a part of 11 and says nothing about 8.
 
-Data up to message [#1885](https://github.com/tensorpass/aiconnect/issues/1885) of 2026-12-28, and the [Help page](https://tensorpass.app/help) as updated on 17 December 2026. Claude Opus 5.6 sorted the messages, and each one is linked so that anyone can check it. Daniel Martín designed the score and approved the entries on 2026-12-28.
+Data up to message [#1967](https://github.com/tensorpass/aiconnect/issues/1967) of 2026-12-28, and the [Help page](https://tensorpass.app/help) as updated on 17 December 2026. Claude Opus 5.6 sorted the messages, and each one is linked so that anyone can check it. Daniel Martín designed the score and approved the entries on 2026-12-28.
 <!-- END numbers -->
 
 ## All the way in
@@ -52,6 +52,8 @@ Data up to message [#1885](https://github.com/tensorpass/aiconnect/issues/1885) 
 A message counts for a question when the person asks it, says that they could not find the answer, or describes someone stuck or misled by it. A fault found by reading the code does not count. One message can raise several questions, and one person counts once for each question.
 
 Every message that either search of [step 2](../2-search/README.md) places among the first 20 for a question was judged against it. A message outside both lists may be missing. The messages are the issues of the repository, without the ones of the team. Its forum, with 9 threads, and the emails to TensorPass are not here.
+
+With small changes, the messages the company receives could come in too. `collect.py` is the part to adapt: it would bring them in the same format, and the other steps would stay the same. Those messages are private, so names and personal details would have to come out first, and nothing that links to them should be published.
 
 </details>
 

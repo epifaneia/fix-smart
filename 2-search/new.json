@@ -27,6 +27,377 @@
    "date": "2026-12-28",
    "suggested": "start-here",
    "score": 0.87
+  },
+  {
+   "number": 1888,
+   "title": "UX suggestion for #269: Clearer wallet state",
+   "date": "2026-12-28",
+   "suggested": "signed-out",
+   "score": 0.82
+  },
+  {
+   "number": 1889,
+   "title": "<aiconnect-chat> reads open=\"false\" as open and hide-launcher=\"false\" as hidden, as React 18 and Vue 3 write them",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.72
+  },
+  {
+   "number": 1890,
+   "title": "useAiChat saves the final answer in the transcript but leaves it out of the React turn when no text streams",
+   "date": "2026-12-28",
+   "suggested": "chat-lost",
+   "score": 0.82
+  },
+  {
+   "number": 1891,
+   "title": "The Vercel AI SDK on chat completions gets an empty text part before every tool call through AiConnect.fetch",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 1893,
+   "title": "Docs: clarify install commands for all four npm packages in the README FAQ",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 1894,
+   "title": "Demo: LaTeX formulas stay literal while surrounding Markdown renders",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.63
+  },
+  {
+   "number": 1896,
+   "title": "Docs: Clarify expected fallback behavior when testing Web Components without AI Wallet",
+   "date": "2026-12-28",
+   "suggested": "nothing-to-install",
+   "score": 0.84
+  },
+  {
+   "number": 1897,
+   "title": "New-user confusion: chat says \"nothing to install\" but connecting requires the AI Wallet app/extension",
+   "date": "2026-12-28",
+   "suggested": "nothing-to-install",
+   "score": 0.9
+  },
+  {
+   "number": 1898,
+   "title": "Clearer guide for getting and adding a site key",
+   "date": "2026-12-28",
+   "suggested": "site-key",
+   "score": 0.85
+  },
+  {
+   "number": 1899,
+   "title": "Improve README navigation and information hierarchy for different audiences",
+   "date": "2026-12-28",
+   "suggested": "start-here",
+   "score": 0.8
+  },
+  {
+   "number": 1900,
+   "title": "Add a Django + stateless MCP bookshop example (examples/django)",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 1902,
+   "title": "Feature request: Explicit UI states for free answer limits, wallet connection, and error fallbacks in the chat widget",
+   "date": "2026-12-28",
+   "suggested": "free-answers",
+   "score": 0.82
+  },
+  {
+   "number": 1903,
+   "title": "Growth: a 60 second trust first demo for non developer site owners",
+   "date": "2026-12-28",
+   "suggested": "keys-safe",
+   "score": 0.87
+  },
+  {
+   "number": 1904,
+   "title": "Document French and Arabic (RTL) behaviour in the Shopify app embed",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.65
+  },
+  {
+   "number": 1905,
+   "title": "Docs feedback: a plain-English \"who is this for\" section for non-developer site owners",
+   "date": "2026-12-28",
+   "suggested": "start-here",
+   "score": 0.87
+  },
+  {
+   "number": 1906,
+   "title": "The ''Ask TensorPass'' omits the TensorPass plan and OpenRouter when I asked about visitors without an AI account",
+   "date": "2026-12-28",
+   "suggested": "free-answers",
+   "score": 0.88
+  },
+  {
+   "number": 1907,
+   "title": "Ask TensorPass redirects account support questions to the developer integration form",
+   "date": "2026-12-28",
+   "suggested": "not-answering",
+   "score": 0.87
+  },
+  {
+   "number": 1908,
+   "title": "The modules set `dir` from `locale` but never `lang`, so Arabic copy is read in the page's language",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.66
+  },
+  {
+   "number": 1909,
+   "title": "Docs: Add recovery steps for inactive TensorPass plans",
+   "date": "2026-12-28",
+   "suggested": "signed-out",
+   "score": 0.86
+  },
+  {
+   "number": 1910,
+   "title": "README: self-hosting note names dist/aiconnect-mcp.js, which the published package doesn't contain",
+   "date": "2026-12-28",
+   "suggested": "no-mcp",
+   "score": 0.81
+  },
+  {
+   "number": 1911,
+   "title": "Request: a plain-language, no-code quickstart for WordPress site owners",
+   "date": "2026-12-28",
+   "suggested": "wordpress",
+   "score": 0.88
+  },
+  {
+   "number": 1915,
+   "title": "French pages call the TensorPass plan \"abonnement\" on the plan card and \"forfait\" in the error messages",
+   "date": "2026-12-28",
+   "suggested": "not-answering",
+   "score": 0.79
+  },
+  {
+   "number": 1916,
+   "title": "Recommendation in browser extension settings to enhance security",
+   "date": "2026-12-28",
+   "suggested": "forgot-password",
+   "score": 0.81
+  },
+  {
+   "number": 1917,
+   "title": "UX/i18n: AI Wallet Chrome extension defaults to Hebrew with no obvious language switcher",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.74
+  },
+  {
+   "number": 1918,
+   "title": "WordPress plugin: a search for the SKU on a WooCommerce product page finds nothing, or another product",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.64
+  },
+  {
+   "number": 1919,
+   "title": "A PDF locked by a password is attached like any other, then its question fails with \"Try again in a moment\" at each try",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.71
+  },
+  {
+   "number": 1922,
+   "title": "Let shop owners try the chat on their own shop before they set it up",
+   "date": "2026-12-28",
+   "suggested": "which-plan",
+   "score": 0.81
+  },
+  {
+   "number": 1924,
+   "title": "Clarify Windows setup steps and PowerShell troubleshooting",
+   "date": "2026-12-28",
+   "suggested": "question-refused",
+   "score": 0.8
+  },
+  {
+   "number": 1925,
+   "title": "Enhancement to 'Report a Problem'",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 1926,
+   "title": "Short-form video content ideas for AI Connect",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.74
+  },
+  {
+   "number": 1927,
+   "title": "Chat Experiences with an error an a recommendation for going forward",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 1928,
+   "title": "Bookshop chat: distinguish a held question from a second unsent draft before connection",
+   "date": "2026-12-28",
+   "suggested": "question-lost",
+   "score": 0.83
+  },
+  {
+   "number": 1929,
+   "title": "Without code page: the domain step looks required, and the page doesn't say links can get answers blocked",
+   "date": "2026-12-28",
+   "suggested": "question-refused",
+   "score": 0.82
+  },
+  {
+   "number": 1930,
+   "title": "Update on Security of User Token Documentation",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 1931,
+   "title": "Second-factor approval card remains in \"Checking\" state after Stop and page reload",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.72
+  },
+  {
+   "number": 1932,
+   "title": "Bookshop demo: Initial tool response error and recommendation relevance improvements",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.75
+  },
+  {
+   "number": 1934,
+   "title": "Visitor panel: \"Use TensorPass\" under \"Or use your own AI\" is confusing next to \"Continue with TensorPass\"",
+   "date": "2026-12-28",
+   "suggested": "which-plan",
+   "score": 0.89
+  },
+  {
+   "number": 1935,
+   "title": "WordPress plugin: the block editor script keeps version 0.1.0, so editors can load an old cached edit.js after an update",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.7
+  },
+  {
+   "number": 1938,
+   "title": "The web components example ignores PORT, so Cloud Run cannot reach it with its default settings",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.72
+  },
+  {
+   "number": 1939,
+   "title": "The Approve button stays out of view when approvalDetails loads its data",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 1941,
+   "title": "A price such as `79,00 €` in a table breaks before the €, so a visitor on a phone sees the sign alone on the next line",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.69
+  },
+  {
+   "number": 1945,
+   "title": "Support triage: Bug report form needs plain-language fields for non-technical visitors.",
+   "date": "2026-12-28",
+   "suggested": "not-answering",
+   "score": 0.82
+  },
+  {
+   "number": 1947,
+   "title": "On a React site, a question asked just before the visitor opens another page vanishes from the chat, where a reload keeps it",
+   "date": "2026-12-28",
+   "suggested": "chat-lost",
+   "score": 0.89
+  },
+  {
+   "number": 1952,
+   "title": "Ask TensorPass: show the list of supported AI accounts as grouped, scannable cards instead of a paragraph of 20+ links",
+   "date": "2026-12-28",
+   "suggested": "nothing-to-install",
+   "score": 0.87
+  },
+  {
+   "number": 1953,
+   "title": "**Make AI Connect More Beginner\\-Friendly for First\\-Time Users**",
+   "date": "2026-12-28",
+   "suggested": "start-here",
+   "score": 0.88
+  },
+  {
+   "number": 1955,
+   "title": "The rag-chatbot collector indexes repeated URLs in a flat sitemap",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.7
+  },
+  {
+   "number": 1956,
+   "title": "Pressing Deny on OpenRouter's page leaves the sign in popup open and blank, and the visitor never sees \"You cancelled the sign in\"",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.75
+  },
+  {
+   "number": 1957,
+   "title": "Modules: a slash after bold text, closing punctuation or a spaced unit turns into a \"this page\" link",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.7
+  },
+  {
+   "number": 1961,
+   "title": "Tell site owners and visitors up front how free answers handle data",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.79
+  },
+  {
+   "number": 1962,
+   "title": "Improve onboarding guidance for non-technical users",
+   "date": "2026-12-28",
+   "suggested": "start-here",
+   "score": 0.9
+  },
+  {
+   "number": 1963,
+   "title": "In an iPhone app that opens links in SFSafariViewController, the step tells the visitor to tap AI Wallet in the Page Menu, which lists no extensions there",
+   "date": "2026-12-28",
+   "suggested": "iphone",
+   "score": 0.87
+  },
+  {
+   "number": 1964,
+   "title": "A page whose path spells its title, such as Contact at /contact, reads as \"this page\" where the answer writes its path",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 1967,
+   "title": "While an answer streams, a table's header shows as a line of pipes once its line break arrives",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.73
   }
  ]
 }
