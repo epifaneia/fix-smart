@@ -1,8 +1,8 @@
 {
  "version": "0.1.27",
  "refused": {
+  "email": ["en"],
   "courier": ["en","fr","ar"],
-  "email": ["en","fr"],
   "driver": ["en","he"],
   "given-booking": ["fr","he","ar"],
   "safety-kids": ["fr"],
