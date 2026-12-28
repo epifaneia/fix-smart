@@ -1,0 +1,95 @@
+{
+ "threshold": 3,
+ "closed_questions": [
+  {"key": "blocked", "points": 1, "ask": "Can the person end up with no answer at all?"},
+  {"key": "loses", "points": 2, "ask": "Can they lose something they cannot get back?"},
+  {"key": "exposes", "points": 2, "ask": "Can they share something private, or leave an access open, without knowing it?"},
+  {"key": "pays", "points": 1, "ask": "Can they pay or spend more than they need to?"},
+  {"key": "misled", "points": 1, "ask": "Does a page or a screen tell them something else today?"},
+  {"key": "alone", "points": 1, "ask": "Does the screen leave them without a next step?"}
+ ],
+ "yes": {
+  "free-answers": {
+   "blocked": "After the third question there is no answer until the visitor signs in or connects an account.",
+   "pays": "Someone with no AI account reads about a new account or a monthly plan, and not about the free answers.",
+   "misled": "The home page tells a visitor to install AI Wallet and connect an account first (#1536)."
+  },
+  "free-privacy": {
+   "exposes": "The provider of a free answer may train on the question. The chat says so since 27 December; the Help page does not."
+  },
+  "nothing-to-install": {
+   "blocked": "Someone who cannot install an extension leaves, on a site that could have answered.",
+   "misled": "The home page tells a visitor to install AI Wallet and connect an account first (#1536)."
+  },
+  "which-plan": {
+   "blocked": "A free Claude account goes through its sign in and does not connect (#592).",
+   "pays": "Someone may buy a plan when a free ChatGPT account would do.",
+   "misled": "One visitor reports that a free Claude plan works (#680), and the wallet says that Claude needs a paid one (#592)."
+  },
+  "chatgpt-code": {
+   "blocked": "The account does not connect until device code sign-in is turned on in ChatGPT (#911, #956).",
+   "misled": "OpenAI's page is titled Sign in to Codex with ChatGPT, which is another product (#660)."
+  },
+  "iphone": {
+   "blocked": "An iPhone below iOS 27.2 cannot install the app (#711).",
+   "misled": "The step offers the app to a phone that cannot install it (#711)."
+  },
+  "android": {
+   "blocked": "After Block in Chrome's prompt, the page cannot reach the app (#188).",
+   "misled": "The Help page says version 0.2.1. Google Play had 0.2.6 on 25 December (#1427).",
+   "alone": "After Block, the invitation that follows the free answers shows no way back to the app (#1543)."
+  },
+  "signed-out": {
+   "blocked": "No question gets an answer until the account or the wallet is back.",
+   "misled": "The wallet shows Claude as connected after Claude signed the visitor out (#1072)."
+  },
+  "not-answering": {
+   "blocked": "There is no answer, and the visitor cannot tell who can fix it.",
+   "misled": "The Status page has no check for the free answers or the TensorPass plan, so it can say that every part is running (#1126)."
+  },
+  "question-lost": {},
+  "chat-lost": {
+   "loses": "New chat erases the conversation at one tap, with no copy anywhere (#930, #1576).",
+   "alone": "No text of the chat says how long the conversation is kept."
+  },
+  "question-refused": {
+   "blocked": "The question gets no answer.",
+   "misled": "The chat asks to try another way, and with the free answers each try can spend one (#1035, #1872)."
+  },
+  "remove-account": {
+   "exposes": "The site stays approved and moves to the account that remains (#1655).",
+   "pays": "From then on, its answers count against that other plan.",
+   "misled": "The Help page gives one way to stop a site, the side panel, which a phone does not have (#1624)."
+  },
+  "forgot-password": {
+   "blocked": "The lock screen takes the password or the 12 words, and nothing else (#1563).",
+   "loses": "Without the words, nobody can open that wallet again.",
+   "misled": "The Help page says that the wallet opens again with your accounts. In another browser it opens empty (#1860).",
+   "alone": "The restore screen does not say where the words are, nor what to do without them (#1563)."
+  },
+  "keys-safe": {
+   "blocked": "Someone who does not trust the request does not connect.",
+   "misled": "Chrome's install prompt says that the extension can read and change all your data on all websites (#629)."
+  },
+  "direct-sign-in": {
+   "exposes": "The site's scripts can read the sign in. An OpenRouter key works until it is deleted or 30 days pass (#772, #775).",
+   "pays": "Whoever holds that key can spend the visitor's credits.",
+   "misled": "The one line of the Help page about it says that a site cannot read a key, which holds for AI Wallet only."
+  },
+  "start-here": {
+   "blocked": "Some people did not find where to begin (#351, #1558)."
+  },
+  "site-key": {
+   "misled": "The docs say that every site needs the key, and also describe a chat that works without it (#1826).",
+   "alone": "A site without its key gets one line in the browser's console. One count found 45 of 77 live sites like that (#1787)."
+  },
+  "wordpress": {
+   "blocked": "The plugin has to be built with Node.js before anyone can upload it (#1632).",
+   "misled": "The page says to get the plugin's file, and there is no download (#825)."
+  },
+  "no-mcp": {
+   "blocked": "The default example fails on a site without that server (#1130).",
+   "misled": "The example is the one offered for static sites (#1130)."
+  }
+ }
+}

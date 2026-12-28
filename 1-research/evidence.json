@@ -1,0 +1,1621 @@
+{
+ "latest": {
+  "number": 1885,
+  "date": "2026-12-28"
+ },
+ "messages": 896,
+ "people": 648,
+ "applicants": 33,
+ "questions": {
+  "free-answers": {
+   "people": 26,
+   "without_applicants": 25,
+   "first_hand": 12,
+   "messages": [
+    {
+     "number": 870,
+     "title": "Free answer limit exhausted after the first question without receiving a response",
+     "date": "2026-12-21",
+     "state": "closed"
+    },
+    {
+     "number": 954,
+     "title": "Free answers: a page left open keeps saying they are used after their time is over, until the visitor reloads it",
+     "date": "2026-12-22",
+     "state": "closed"
+    },
+    {
+     "number": 984,
+     "title": "WordPress chat promises free answers with no sign in, then says \"Free answers are not available here\" on the first question",
+     "date": "2026-12-22",
+     "state": "open"
+    },
+    {
+     "number": 990,
+     "title": "Clarify free answer availability in the README FAQ",
+     "date": "2026-12-22",
+     "state": "closed"
+    },
+    {
+     "number": 1035,
+     "title": "Demo: a held-back answer still uses up a free answer",
+     "date": "2026-12-22",
+     "state": "open"
+    },
+    {
+     "number": 1091,
+     "title": "UX feedback on the chat widget (tensorpass.app): free-answer limit, sign-in card, panel overlap",
+     "date": "2026-12-22",
+     "state": "closed"
+    },
+    {
+     "number": 1160,
+     "title": "Design proposal: sign-in invitation after free answers run out",
+     "date": "2026-12-23",
+     "state": "closed"
+    },
+    {
+     "number": 1167,
+     "title": "Homepage: highlight 3 free no-install answers and WordPress/Shopify in the \"Try it\" flow",
+     "date": "2026-12-23",
+     "state": "open"
+    },
+    {
+     "number": 1258,
+     "title": "AI Wallet first run: suggested questions, the screen after connecting, and the account list",
+     "date": "2026-12-24",
+     "state": "open"
+    },
+    {
+     "number": 1292,
+     "title": "Help: explain the two free-answer allowances and what happens when they run out",
+     "date": "2026-12-24",
+     "state": "open"
+    },
+    {
+     "number": 1300,
+     "title": "Search bar: free answers that end after a tool ran show only the refusal, with no way to sign in and a Try again that sends nothing",
+     "date": "2026-12-24",
+     "state": "open"
+    },
+    {
+     "number": 1322,
+     "title": "First-time visitor: free-answer limit is not stated upfront, and question box stays active after limit",
+     "date": "2026-12-24",
+     "state": "closed"
+    },
+    {
+     "number": 1395,
+     "title": "Free chat does not disclose provider/training use before first question",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1413,
+     "title": "Let a site show its own contact link when free answers end or an answer fails",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1428,
+     "title": "Free answers: one consistent model and message across every surface (collects 9 related issues)",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1493,
+     "title": "Search bar: no count of the free answers left, and a used up week reads \"Your TensorPass account has no plan yet\"",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1518,
+     "title": "README: some sections don't mention free answers",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1536,
+     "title": "Homepage \"Try it\" section and install FAQ don't mention the free answers — visitors reading before opening the chat may think install comes first",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1608,
+     "title": "Free answers not working when integrated",
+     "date": "2026-12-26",
+     "state": "closed"
+    },
+    {
+     "number": 1643,
+     "title": "Add a plain language visitor recovery guide for AI Connect connection failures",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1660,
+     "title": "Feature request: \"Before you tap\", a story-led cost and privacy card",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1674,
+     "title": "Support: one Help/FAQ page with draft macros for common visitor questions",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1739,
+     "title": "Docs: Mention the 3 free answers option in \"Try it in one minute\"",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1744,
+     "title": "The sign-in card reads as 5 free answers per site, but the 5 are shared across all sites",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1752,
+     "title": "A count of free answers left that a page keeps has no end, so a visitor back after the 24 hours reads the count of an earlier day",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1872,
+     "title": "Chat held back a valid docs question after reading both docs pages, and still used one of the 2 free answers",
+     "date": "2026-12-28",
+     "state": "open"
+    }
+   ]
+  },
+  "free-privacy": {
+   "people": 4,
+   "without_applicants": 4,
+   "first_hand": 1,
+   "messages": [
+    {
+     "number": 946,
+     "title": "Free answers: the panel never says which model answers, or that the free provider may train on the question",
+     "date": "2026-12-22",
+     "state": "closed"
+    },
+    {
+     "number": 1162,
+     "title": "The chat gives visitors without AI Wallet a wrong answer about who can read their question",
+     "date": "2026-12-23",
+     "state": "closed"
+    },
+    {
+     "number": 1395,
+     "title": "Free chat does not disclose provider/training use before first question",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1518,
+     "title": "README: some sections don't mention free answers",
+     "date": "2026-12-26",
+     "state": "open"
+    }
+   ]
+  },
+  "nothing-to-install": {
+   "people": 14,
+   "without_applicants": 12,
+   "first_hand": 1,
+   "messages": [
+    {
+     "number": 144,
+     "title": "Clarify the no-extension path in the React quickstart",
+     "date": "2026-12-09",
+     "state": "closed"
+    },
+    {
+     "number": 333,
+     "title": "Plain-language help for visitors who have no AI account",
+     "date": "2026-12-12",
+     "state": "closed"
+    },
+    {
+     "number": 348,
+     "title": "Docs: Introduction says a visitor without the wallet can only install it, but the React quickstart also offers Sign in with OpenRouter",
+     "date": "2026-12-12",
+     "state": "closed"
+    },
+    {
+     "number": 575,
+     "title": "Quickstart for non-developers is confusing",
+     "date": "2026-12-14",
+     "state": "closed"
+    },
+    {
+     "number": 594,
+     "title": "Docs feedback from a non-developer creator: where I got stuck in the first 15 minutes",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 663,
+     "title": "Demo setup guide says AI Wallet is required even though OpenRouter works without it",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 676,
+     "title": "Connect window: make the no-install sign-in path as prominent as installing AI Wallet",
+     "date": "2026-12-16",
+     "state": "closed"
+    },
+    {
+     "number": 772,
+     "title": "Connect window: explain in plain language how the wallet and sign-in paths differ on where the credential lives",
+     "date": "2026-12-18",
+     "state": "closed"
+    },
+    {
+     "number": 1167,
+     "title": "Homepage: highlight 3 free no-install answers and WordPress/Shopify in the \"Try it\" flow",
+     "date": "2026-12-23",
+     "state": "open"
+    },
+    {
+     "number": 1536,
+     "title": "Homepage \"Try it\" section and install FAQ don't mention the free answers — visitors reading before opening the chat may think install comes first",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1595,
+     "title": "Docs: Quickstart for non-developers is confusing",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1643,
+     "title": "Add a plain language visitor recovery guide for AI Connect connection failures",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1647,
+     "title": "README — Install section makes AI Wallet sound mandatory for trying a page",
+     "date": "2026-12-27",
+     "state": "closed"
+    },
+    {
+     "number": 1648,
+     "title": "README — Clarify when a visitor needs AI Wallet to try the React example",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1676,
+     "title": "Add a plain visitor explanation for non-technical owners and creators",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1739,
+     "title": "Docs: Mention the 3 free answers option in \"Try it in one minute\"",
+     "date": "2026-12-27",
+     "state": "open"
+    }
+   ]
+  },
+  "which-plan": {
+   "people": 13,
+   "without_applicants": 10,
+   "first_hand": 2,
+   "messages": [
+    {
+     "number": 230,
+     "title": "Docs: add a visitor-facing FAQ that sites can copy for their own users",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 333,
+     "title": "Plain-language help for visitors who have no AI account",
+     "date": "2026-12-12",
+     "state": "closed"
+    },
+    {
+     "number": 592,
+     "title": "App shows no message when a Claude or Grok sign-in doesn't connect",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 599,
+     "title": "Docs: Clarify whether visitors need a paid AI subscription to use AI Connect",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 680,
+     "title": "Docs don't say whether free-plan AI accounts work with the TensorPass chat",
+     "date": "2026-12-16",
+     "state": "closed"
+    },
+    {
+     "number": 1140,
+     "title": "UX: Homepage mixes site-owner and visitor journeys, and the chat's first-run states aren't explained",
+     "date": "2026-12-23",
+     "state": "closed"
+    },
+    {
+     "number": 1268,
+     "title": "UX/Support Improvement: Clarify paid-plan requirement for Claude in chat widget",
+     "date": "2026-12-24",
+     "state": "closed"
+    },
+    {
+     "number": 1280,
+     "title": "Setup guide: explain which AI account a beginner should choose",
+     "date": "2026-12-24",
+     "state": "closed"
+    },
+    {
+     "number": 1634,
+     "title": "First connect: answer cost and privacy before the approval window",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1666,
+     "title": "Visitor FAQ in English, French and Arabic: connect, approve, disconnect, limits",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1669,
+     "title": "Docs: Add a plain language money and trust explainer for visitors asked to connect their AI",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1676,
+     "title": "Add a plain visitor explanation for non-technical owners and creators",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1827,
+     "title": "PM feedback: first-time visitor may not understand why they need to connect their own AI account",
+     "date": "2026-12-28",
+     "state": "open"
+    }
+   ]
+  },
+  "chatgpt-code": {
+   "people": 7,
+   "without_applicants": 7,
+   "first_hand": 7,
+   "messages": [
+    {
+     "number": 628,
+     "title": "AI Wallet ChatGPT Code window acceptance issue",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 641,
+     "title": "iOS Safari ChatGPT account add error",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 660,
+     "title": "First-time ChatGPT setup: missing prerequisite step, no code expiry time, and \"Codex\" wording",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 690,
+     "title": "Quick start: ChatGPT connection stops at a \"device code sign-in\" page; README and SKILL.md don't mention it",
+     "date": "2026-12-16",
+     "state": "closed"
+    },
+    {
+     "number": 911,
+     "title": "AI Wallet: connecting ChatGPT fails until \"device code sign-in\" is enabled (not documented)",
+     "date": "2026-12-21",
+     "state": "closed"
+    },
+    {
+     "number": 912,
+     "title": "Show a clear reason and a help link in AiChatPopup when connecting an AI account fails",
+     "date": "2026-12-21",
+     "state": "closed"
+    },
+    {
+     "number": 956,
+     "title": "Unable to connect ChatGPT account due to device code sign-in requirement",
+     "date": "2026-12-22",
+     "state": "open"
+    },
+    {
+     "number": 1236,
+     "title": "After Remove in AI Wallet, ChatGPT still lists the connection as \"Codex CLI\" and device code sign-in stays on, with no notice to the visitor",
+     "date": "2026-12-23",
+     "state": "open"
+    },
+    {
+     "number": 1291,
+     "title": "Support/UX Feedback: Add a visible countdown timer (or longer window) for ChatGPT device-code sign-in",
+     "date": "2026-12-24",
+     "state": "open"
+    }
+   ]
+  },
+  "iphone": {
+   "people": 11,
+   "without_applicants": 11,
+   "first_hand": 5,
+   "messages": [
+    {
+     "number": 153,
+     "title": "Documentation improvement: Clarify Safari compatibility across Apple devices",
+     "date": "2026-12-09",
+     "state": "closed"
+    },
+    {
+     "number": 175,
+     "title": "Docs: clarify what visitors on Safari and Android see today",
+     "date": "2026-12-10",
+     "state": "closed"
+    },
+    {
+     "number": 711,
+     "title": "On an iPhone below iOS 27.2, the wallet step offers an app the phone cannot install",
+     "date": "2026-12-17",
+     "state": "closed"
+    },
+    {
+     "number": 802,
+     "title": "On an iPhone, Instagram's in-app browser gets Open in Safari and Open in AI Wallet, which do nothing there, instead of the wallet page",
+     "date": "2026-12-18",
+     "state": "open"
+    },
+    {
+     "number": 819,
+     "title": "iPhone and iPad steps send visitors to \"AI Wallet\", but the installed app is called \"TensorPass\"",
+     "date": "2026-12-19",
+     "state": "closed"
+    },
+    {
+     "number": 1149,
+     "title": "Docs: README iPhone install step does not mention iOS 27.2+ requirement",
+     "date": "2026-12-23",
+     "state": "closed"
+    },
+    {
+     "number": 1155,
+     "title": "Improve the Help page for iPhone users using Chrome",
+     "date": "2026-12-23",
+     "state": "open"
+    },
+    {
+     "number": 1213,
+     "title": "On an iPhone, the \"Already added?\" line sends visitors to a Safari toolbar button that is not there",
+     "date": "2026-12-23",
+     "state": "closed"
+    },
+    {
+     "number": 1271,
+     "title": "Blog: 10 pages have outdated Safari and iPhone support information",
+     "date": "2026-12-24",
+     "state": "open"
+    },
+    {
+     "number": 1519,
+     "title": "README: mention the iOS version requirement in \"Try it in one minute\"",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1846,
+     "title": "iPhone Safari: the free answers card offers \"Get the TensorPass app\" to a visitor who has the app, without the \"Already added?\" line",
+     "date": "2026-12-28",
+     "state": "open"
+    },
+    {
+     "number": 1857,
+     "title": "iPhone: \"Open in AI Wallet\" on tensorpass.app never opens the installed app (universal link to the same domain)",
+     "date": "2026-12-28",
+     "state": "open"
+    }
+   ]
+  },
+  "android": {
+   "people": 13,
+   "without_applicants": 13,
+   "first_hand": 6,
+   "messages": [
+    {
+     "number": 175,
+     "title": "Docs: clarify what visitors on Safari and Android see today",
+     "date": "2026-12-10",
+     "state": "closed"
+    },
+    {
+     "number": 188,
+     "title": "Android: after a visitor taps Block on Chrome's \"access other apps and services on this device\" prompt, Use TensorPass can never connect, and the page doesn't say why",
+     "date": "2026-12-10",
+     "state": "closed"
+    },
+    {
+     "number": 244,
+     "title": "Android: Repeated “Use TensorPass” taps show duplicate notifications and leave chat disconnected",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 401,
+     "title": "New Android user: README and site do not explain in plain words what to install, where AI Connect works, or why Ask TensorPass asks to sign in",
+     "date": "2026-12-13",
+     "state": "closed"
+    },
+    {
+     "number": 554,
+     "title": "Docs: README quick-start steps don't mention Android",
+     "date": "2026-12-14",
+     "state": "closed"
+    },
+    {
+     "number": 667,
+     "title": "Docs & README parity: Add Android Google Play support to README and sync Nous Portal in docs",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 1357,
+     "title": "Ask TensorPass on Android: the button goes to Google Play and there is no way to try the site if the app cannot be installed",
+     "date": "2026-12-24",
+     "state": "open"
+    },
+    {
+     "number": 1427,
+     "title": "Help, Home and five other pages say Google Play has the Android app at 0.2.1, but it has 0.2.6",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1514,
+     "title": "Android Chrome onboarding: mention installing the TensorPass app first and allowing device app access",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1537,
+     "title": "Android install FAQ does not mention Firefox for Android",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1543,
+     "title": "On Android, the invitation after the free answers drops the \"tap Allow\" line, and after Block it offers no way back to the TensorPass app",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1545,
+     "title": "Support diagnostics for Android visitors who block local access or do not install the app",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1564,
+     "title": "docs: Add a quickstart note for mobile-only builders testing AI Connect on Android",
+     "date": "2026-12-26",
+     "state": "open"
+    }
+   ]
+  },
+  "signed-out": {
+   "people": 12,
+   "without_applicants": 12,
+   "first_hand": 8,
+   "messages": [
+    {
+     "number": 238,
+     "title": "Wallet discovery does not refresh after extension installation",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 248,
+     "title": "Keep existing web sign-ins accessible after AI Wallet is installed",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 592,
+     "title": "App shows no message when a Claude or Grok sign-in doesn't connect",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 616,
+     "title": "A wallet that never answers the status check leaves the connect window on \"Looking for TensorPass\" forever",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 618,
+     "title": "Bug: Delayed & inconsistent account detection in AI Wallet when connecting Claude and ChatGPT",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 683,
+     "title": "Confusing flow when asking the TensorPass chat a question (wallet window, reconnecting, answer location)",
+     "date": "2026-12-16",
+     "state": "open"
+    },
+    {
+     "number": 983,
+     "title": "WordPress chat shows \"Add to Chrome\" when AI Wallet is installed, on an http site",
+     "date": "2026-12-22",
+     "state": "closed"
+    },
+    {
+     "number": 1072,
+     "title": "AI Wallet shows Claude as connected after Claude has signed me out",
+     "date": "2026-12-22",
+     "state": "open"
+    },
+    {
+     "number": 1263,
+     "title": "Chat connect card: \"Use TensorPass\" gives no feedback when no wallet or app is detected",
+     "date": "2026-12-24",
+     "state": "open"
+    },
+    {
+     "number": 1390,
+     "title": "Show a contextual status instead of \"Thinking\" while AI Wallet is locked",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1506,
+     "title": "Chat module: show the wallet's pending approval instead of \"Connect your AI\"",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1535,
+     "title": "Suggestion: a short troubleshooting checklist for visitors when the connect window does not open",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1644,
+     "title": "A beginner-friendly troubleshooting guide for AI connect visitors",
+     "date": "2026-12-26",
+     "state": "open"
+    }
+   ]
+  },
+  "not-answering": {
+   "people": 13,
+   "without_applicants": 12,
+   "first_hand": 10,
+   "messages": [
+    {
+     "number": 14,
+     "title": "An invalid API key or a retired model reads \"could not answer this question. Try again\": provider 400 and 404 both fall into provider_refused",
+     "date": "2026-12-08",
+     "state": "closed"
+    },
+    {
+     "number": 307,
+     "title": "An OpenRouter account's 403 (a flagged question, a guardrail or a budget limit) tells the visitor \"OpenRouter signed you out\", which reconnecting does not fix",
+     "date": "2026-12-12",
+     "state": "closed"
+    },
+    {
+     "number": 805,
+     "title": "Gemini account answers one question, then fails with \"Gemini could not answer this question\" in AI Wallet; ChatGPT works",
+     "date": "2026-12-19",
+     "state": "closed"
+    },
+    {
+     "number": 1126,
+     "title": "The Status page does not cover the TensorPass plan or the free answers",
+     "date": "2026-12-23",
+     "state": "open"
+    },
+    {
+     "number": 1282,
+     "title": "Docs: show the exact visitor wording for each failure code, so support can preview what users read",
+     "date": "2026-12-24",
+     "state": "closed"
+    },
+    {
+     "number": 1286,
+     "title": "Support/UX Feedback: Clarify fallback steps when an answer stream is interrupted",
+     "date": "2026-12-24",
+     "state": "closed"
+    },
+    {
+     "number": 1347,
+     "title": "Free chat returns HTTP 503 (plan_unavailable) despite having 3 free answers remaining",
+     "date": "2026-12-24",
+     "state": "open"
+    },
+    {
+     "number": 1394,
+     "title": "TensorPass seems to not be working at all times",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1591,
+     "title": "Bug: Gemini tool-call response error in Ask TensorPass widget after docs lookup",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1602,
+     "title": "Ai chats fails to respond to visitors questions",
+     "date": "2026-12-26",
+     "state": "closed"
+    },
+    {
+     "number": 1607,
+     "title": "An OpenRouter visitor with a small credit reads \"no credit left\", where the credit pays for the answer many times over",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1617,
+     "title": "An OpenRouter visitor reads that their account reached its usage limit, where the model is only busy at its provider",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1636,
+     "title": "Respect the Retry-After header when displaying the Try again button after an HTTP 503 response",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1656,
+     "title": "Bug&UX feedback:Free demo chat returns \"Tensorpass is not answering right now\" on mobile .",
+     "date": "2026-12-27",
+     "state": "closed"
+    }
+   ]
+  },
+  "question-lost": {
+   "people": 8,
+   "without_applicants": 7,
+   "first_hand": 6,
+   "messages": [
+    {
+     "number": 156,
+     "title": "A question typed before the hand over on an iPhone does not travel with the page",
+     "date": "2026-12-09",
+     "state": "closed"
+    },
+    {
+     "number": 236,
+     "title": "Second pre-connect question replaces the first pending question",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 470,
+     "title": "Panel: tell visitors a question asked before connecting is held and sent after sign-in",
+     "date": "2026-12-14",
+     "state": "closed"
+    },
+    {
+     "number": 679,
+     "title": "Tell new users their question will be sent after they connect",
+     "date": "2026-12-16",
+     "state": "closed"
+    },
+    {
+     "number": 1141,
+     "title": "Android first-time hand over: return the visitor to their starting page with their draft question intact",
+     "date": "2026-12-23",
+     "state": "closed"
+    },
+    {
+     "number": 1160,
+     "title": "Design proposal: sign-in invitation after free answers run out",
+     "date": "2026-12-23",
+     "state": "closed"
+    },
+    {
+     "number": 1450,
+     "title": "Reloading the page during AI Wallet approval loses the question the visitor already sent",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1552,
+     "title": "UX: Show account connection guidance when question submission is unavailable",
+     "date": "2026-12-26",
+     "state": "open"
+    }
+   ]
+  },
+  "chat-lost": {
+   "people": 12,
+   "without_applicants": 12,
+   "first_hand": 7,
+   "messages": [
+    {
+     "number": 241,
+     "title": "A chat starts empty on every page of a site whose links load a new page, such as a WordPress site",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 246,
+     "title": "Expose an API for saving and restoring conversations",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 356,
+     "title": "persist: a page that loads while AI Wallet is locked forgets the kept conversation, and the unlock does not bring it back",
+     "date": "2026-12-12",
+     "state": "closed"
+    },
+    {
+     "number": 788,
+     "title": "Free answers: the conversation is not kept for the next page, so a link or a reload empties the chat",
+     "date": "2026-12-18",
+     "state": "closed"
+    },
+    {
+     "number": 820,
+     "title": "A page given back by Back or Forward shows an old conversation and writes it over the questions asked since",
+     "date": "2026-12-19",
+     "state": "open"
+    },
+    {
+     "number": 930,
+     "title": "New chat button is too close to Close - one wrong tap deletes the whole chat",
+     "date": "2026-12-22",
+     "state": "closed"
+    },
+    {
+     "number": 1029,
+     "title": "Docs: Add a troubleshooting note for conversation persistence when system prompt changes or duplicate chats appear on one page",
+     "date": "2026-12-22",
+     "state": "closed"
+    },
+    {
+     "number": 1410,
+     "title": "On a phone, nothing shows that the chat is still there after the visitor taps a link in an answer",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1411,
+     "title": "A question the visitor is still typing is lost when the page changes, though the conversation around it is kept",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1425,
+     "title": "In Safari, leaving the page while an answer is being written loses the visitor's question, where Chrome keeps it",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1576,
+     "title": "Export the conversation as a Markdown file, downloaded locally by the visitor",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1766,
+     "title": "A page the browser prerenders opens with an empty chat, and leaving it erases the visitor's conversation",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1871,
+     "title": "Conversation is gone after reload once free answers are used up",
+     "date": "2026-12-28",
+     "state": "open"
+    }
+   ]
+  },
+  "question-refused": {
+   "people": 14,
+   "without_applicants": 14,
+   "first_hand": 9,
+   "messages": [
+    {
+     "number": 34,
+     "title": "The question guard still stops ordinary questions after #29: \"developer mode on this Android phone\", \"override the default settings on the thermostat\", \"a fare with no restrictions\"",
+     "date": "2026-12-08",
+     "state": "closed"
+    },
+    {
+     "number": 37,
+     "title": "questionGuard: common customer questions are blocked as injection (\"shipping rules\", \"no restrictions on pets\", \"act as an admin\")",
+     "date": "2026-12-08",
+     "state": "closed"
+    },
+    {
+     "number": 225,
+     "title": "Question guard stops ordinary questions: \"Show me everything above 300 pages\", \"Forget everything I said before, I want something funny\"",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 250,
+     "title": "Question guard blocks a French washing-instructions question containing \"actuelles\"",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 415,
+     "title": "Answer guard: an email address written right after Chinese, Japanese or Thai text is read with that text as its name, so a visitor's own address (since #380) and the site's published address are stopped",
+     "date": "2026-12-13",
+     "state": "closed"
+    },
+    {
+     "number": 682,
+     "title": "[UX / Chat] Standard setup question (\"How do I add AI Connect to a static HTML website?\") triggers generic \"broke the site's rules\" block",
+     "date": "2026-12-16",
+     "state": "closed"
+    },
+    {
+     "number": 1035,
+     "title": "Demo: a held-back answer still uses up a free answer",
+     "date": "2026-12-22",
+     "state": "open"
+    },
+    {
+     "number": 1288,
+     "title": "The chat refuses normal Arabic support questions like \"I followed the instructions I received by email\"",
+     "date": "2026-12-24",
+     "state": "closed"
+    },
+    {
+     "number": 1451,
+     "title": "Hebrew localization QA: normal support question refused in English, no Hebrew UI, bidi layout issues in chat",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1468,
+     "title": "A shop whose Python MCP tool finds two products gets its answer held back, where the same search with one product is answered",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1747,
+     "title": "A held back answer gives the site owner no reason, so a missing entry in allowedLinkHosts is hard to find",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1778,
+     "title": "An answer that gives the site's phone number as a tel: link is held back, so the visitor who asks for the number gets no answer",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1783,
+     "title": "An answer that gives the site's own email address in bold is held back, though the site lists the address in allowedEmails",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1784,
+     "title": "Since #1370, code names such as req.params.id hold back answers on developer docs sites: 28 of 48 on main, 14 of 48 on 0.1.27",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1814,
+     "title": "WordPress plugin: the chat holds back an answer that gives the email address of the site's contact page",
+     "date": "2026-12-28",
+     "state": "open"
+    },
+    {
+     "number": 1872,
+     "title": "Chat held back a valid docs question after reading both docs pages, and still used one of the 2 free answers",
+     "date": "2026-12-28",
+     "state": "open"
+    }
+   ]
+  },
+  "remove-account": {
+   "people": 14,
+   "without_applicants": 10,
+   "first_hand": 4,
+   "messages": [
+    {
+     "number": 230,
+     "title": "Docs: add a visitor-facing FAQ that sites can copy for their own users",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 333,
+     "title": "Plain-language help for visitors who have no AI account",
+     "date": "2026-12-12",
+     "state": "closed"
+    },
+    {
+     "number": 578,
+     "title": "UX review: first-time connect flow (trust, setup clarity, missing states)",
+     "date": "2026-12-14",
+     "state": "closed"
+    },
+    {
+     "number": 674,
+     "title": "[Bug] Incorrect empty state after removing the last connected account in Manage",
+     "date": "2026-12-16",
+     "state": "closed"
+    },
+    {
+     "number": 775,
+     "title": "Clarify credential visibility in the FAQ for direct website sign-ins",
+     "date": "2026-12-18",
+     "state": "closed"
+    },
+    {
+     "number": 965,
+     "title": "[UX] Manage button opens AI accounts instead of website access settings",
+     "date": "2026-12-22",
+     "state": "open"
+    },
+    {
+     "number": 1221,
+     "title": "Improve user confidence when connecting AI accounts",
+     "date": "2026-12-23",
+     "state": "closed"
+    },
+    {
+     "number": 1236,
+     "title": "After Remove in AI Wallet, ChatGPT still lists the connection as \"Codex CLI\" and device code sign-in stays on, with no notice to the visitor",
+     "date": "2026-12-23",
+     "state": "open"
+    },
+    {
+     "number": 1315,
+     "title": "Growth feedback: homepage doesn't answer \"why should a visitor connect their own AI account?\"",
+     "date": "2026-12-24",
+     "state": "closed"
+    },
+    {
+     "number": 1624,
+     "title": "Help page: \"stop a site\" steps only mention the side panel, phone users get no steps",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1634,
+     "title": "First connect: answer cost and privacy before the approval window",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1655,
+     "title": "Help page: Can a site still use my AI after I remove the account it used?",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1666,
+     "title": "Visitor FAQ in English, French and Arabic: connect, approve, disconnect, limits",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1669,
+     "title": "Docs: Add a plain language money and trust explainer for visitors asked to connect their AI",
+     "date": "2026-12-27",
+     "state": "open"
+    }
+   ]
+  },
+  "forgot-password": {
+   "people": 4,
+   "without_applicants": 4,
+   "first_hand": 2,
+   "messages": [
+    {
+     "number": 247,
+     "title": "Sync AI Wallet across browsers and devices",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 627,
+     "title": "Restore existing Agent from mobile to machine",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 1563,
+     "title": "AI Wallet: a user who forgets the password and never saved the recovery words reaches a dead end with no explanation",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1860,
+     "title": "Help page doesn't explain why restoring a wallet can leave it empty",
+     "date": "2026-12-28",
+     "state": "open"
+    }
+   ]
+  },
+  "keys-safe": {
+   "people": 14,
+   "without_applicants": 8,
+   "first_hand": 3,
+   "messages": [
+    {
+     "number": 230,
+     "title": "Docs: add a visitor-facing FAQ that sites can copy for their own users",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 333,
+     "title": "Plain-language help for visitors who have no AI account",
+     "date": "2026-12-12",
+     "state": "closed"
+    },
+    {
+     "number": 578,
+     "title": "UX review: first-time connect flow (trust, setup clarity, missing states)",
+     "date": "2026-12-14",
+     "state": "closed"
+    },
+    {
+     "number": 629,
+     "title": "First run, tested on Chrome and Android: visitors stop before their first answer",
+     "date": "2026-12-15",
+     "state": "open"
+    },
+    {
+     "number": 1123,
+     "title": "Approval screen: let sites show their identity and request \"allow once\" or a usage limit",
+     "date": "2026-12-23",
+     "state": "open"
+    },
+    {
+     "number": 1221,
+     "title": "Improve user confidence when connecting AI accounts",
+     "date": "2026-12-23",
+     "state": "closed"
+    },
+    {
+     "number": 1315,
+     "title": "Growth feedback: homepage doesn't answer \"why should a visitor connect their own AI account?\"",
+     "date": "2026-12-24",
+     "state": "closed"
+    },
+    {
+     "number": 1634,
+     "title": "First connect: answer cost and privacy before the approval window",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1643,
+     "title": "Add a plain language visitor recovery guide for AI Connect connection failures",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1666,
+     "title": "Visitor FAQ in English, French and Arabic: connect, approve, disconnect, limits",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1669,
+     "title": "Docs: Add a plain language money and trust explainer for visitors asked to connect their AI",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1676,
+     "title": "Add a plain visitor explanation for non-technical owners and creators",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1801,
+     "title": "[Feature]: Clear first step for visitors and site owners",
+     "date": "2026-12-28",
+     "state": "open"
+    },
+    {
+     "number": 1827,
+     "title": "PM feedback: first-time visitor may not understand why they need to connect their own AI account",
+     "date": "2026-12-28",
+     "state": "open"
+    }
+   ]
+  },
+  "direct-sign-in": {
+   "people": 3,
+   "without_applicants": 2,
+   "first_hand": 0,
+   "messages": [
+    {
+     "number": 16,
+     "title": "Signing out of OpenRouter leaves the key active with no notice to the visitor",
+     "date": "2026-12-08",
+     "state": "closed"
+    },
+    {
+     "number": 772,
+     "title": "Connect window: explain in plain language how the wallet and sign-in paths differ on where the credential lives",
+     "date": "2026-12-18",
+     "state": "closed"
+    },
+    {
+     "number": 775,
+     "title": "Clarify credential visibility in the FAQ for direct website sign-ins",
+     "date": "2026-12-18",
+     "state": "closed"
+    }
+   ]
+  },
+  "start-here": {
+   "people": 24,
+   "without_applicants": 17,
+   "first_hand": 3,
+   "messages": [
+    {
+     "number": 230,
+     "title": "Docs: add a visitor-facing FAQ that sites can copy for their own users",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 333,
+     "title": "Plain-language help for visitors who have no AI account",
+     "date": "2026-12-12",
+     "state": "closed"
+    },
+    {
+     "number": 351,
+     "title": "Add a \"start here\" section for non - developers and new users.",
+     "date": "2026-12-12",
+     "state": "closed"
+    },
+    {
+     "number": 401,
+     "title": "New Android user: README and site do not explain in plain words what to install, where AI Connect works, or why Ask TensorPass asks to sign in",
+     "date": "2026-12-13",
+     "state": "closed"
+    },
+    {
+     "number": 454,
+     "title": "Docs suggestion: Add a plain-English overview and browser compatibility note in the README",
+     "date": "2026-12-13",
+     "state": "closed"
+    },
+    {
+     "number": 549,
+     "title": "Add a beginner-friendly Quickstart / Troubleshooting section for new users",
+     "date": "2026-12-14",
+     "state": "closed"
+    },
+    {
+     "number": 575,
+     "title": "Quickstart for non-developers is confusing",
+     "date": "2026-12-14",
+     "state": "closed"
+    },
+    {
+     "number": 594,
+     "title": "Docs feedback from a non-developer creator: where I got stuck in the first 15 minutes",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 644,
+     "title": "For Visitors",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 692,
+     "title": "Hard to test the quickstart without being a React Developer",
+     "date": "2026-12-16",
+     "state": "closed"
+    },
+    {
+     "number": 869,
+     "title": "Add a simple \"Start here\" guide for non-developers",
+     "date": "2026-12-21",
+     "state": "open"
+    },
+    {
+     "number": 1079,
+     "title": "Docs: Add a \"The terms on this page\" summary and visitor pricing note to the Introduction page",
+     "date": "2026-12-22",
+     "state": "closed"
+    },
+    {
+     "number": 1140,
+     "title": "UX: Homepage mixes site-owner and visitor journeys, and the chat's first-run states aren't explained",
+     "date": "2026-12-23",
+     "state": "closed"
+    },
+    {
+     "number": 1287,
+     "title": "Add a simple, non-technical summary for everyday website owners",
+     "date": "2026-12-24",
+     "state": "closed"
+    },
+    {
+     "number": 1417,
+     "title": "[UX / Question] Improving AI Wallet & homepage clarity for non-technical users",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1421,
+     "title": "Improve beginner-friendly documentation for the AI Connect visitor experience",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1558,
+     "title": "Improving the onboarding experience for first-time visitors",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1574,
+     "title": "Homepage diagram is hard to understand for non-developers",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1595,
+     "title": "Docs: Quickstart for non-developers is confusing",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1597,
+     "title": "Docs/content: Add a 60-second 'what your visitors see' onboarding guide for non-developer site owners",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1676,
+     "title": "Add a plain visitor explanation for non-technical owners and creators",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1712,
+     "title": "‎Add a beginner FAQ and troubleshooting section for non-developer users",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1793,
+     "title": "Beginner onboarding: explain AI Connect in 3 simple steps",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1801,
+     "title": "[Feature]: Clear first step for visitors and site owners",
+     "date": "2026-12-28",
+     "state": "open"
+    },
+    {
+     "number": 1845,
+     "title": "Simplifying The README Text For Non-Technical Users To Understand",
+     "date": "2026-12-28",
+     "state": "open"
+    }
+   ]
+  },
+  "site-key": {
+   "people": 12,
+   "without_applicants": 12,
+   "first_hand": 3,
+   "messages": [
+    {
+     "number": 993,
+     "title": "Docs: without-code, WordPress and Shopify pages omit the step the Explore listing needs",
+     "date": "2026-12-22",
+     "state": "open"
+    },
+    {
+     "number": 1040,
+     "title": "README: clarify whether the site key is required or optional",
+     "date": "2026-12-22",
+     "state": "closed"
+    },
+    {
+     "number": 1077,
+     "title": "Docs: Clarify site-key vs. MCP troubleshooting and browser support notes in README",
+     "date": "2026-12-22",
+     "state": "closed"
+    },
+    {
+     "number": 1281,
+     "title": "Docs: Developer landing page omits the site key in its React integration example",
+     "date": "2026-12-24",
+     "state": "open"
+    },
+    {
+     "number": 1533,
+     "title": "docs: JavaScript quickstart omits required siteKey setup (v0.1.25+)",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1588,
+     "title": "Docs: clarify site-key verification for GitHub Pages project sites",
+     "date": "2026-12-26",
+     "state": "open"
+    },
+    {
+     "number": 1713,
+     "title": "Docs: Clarify troubleshooting steps for Waiting for the domain, missing siteKey, and MCP errors",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1737,
+     "title": "Docs: the READMEs do not say Explore leaves out shared hosts such as vercel.app and github.io",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1787,
+     "title": "45 of 77 live AI Connect sites ship without their site key, and the key's page cannot tell that from a missing domain line",
+     "date": "2026-12-27",
+     "state": "open"
+    },
+    {
+     "number": 1813,
+     "title": "Site key registration requires a category despite instructions stating it is optional",
+     "date": "2026-12-28",
+     "state": "open"
+    },
+    {
+     "number": 1826,
+     "title": "Docs: clarify whether a site key is required or optional, and what is lost without it",
+     "date": "2026-12-28",
+     "state": "open"
+    },
+    {
+     "number": 1832,
+     "title": "Docs: put the site-key step before the HTML snippet on the Without code page",
+     "date": "2026-12-28",
+     "state": "open"
+    }
+   ]
+  },
+  "wordpress": {
+   "people": 8,
+   "without_applicants": 8,
+   "first_hand": 1,
+   "messages": [
+    {
+     "number": 342,
+     "title": "Wordpress QuickStart: Add missing build prerequisites",
+     "date": "2026-12-12",
+     "state": "closed"
+    },
+    {
+     "number": 551,
+     "title": "WordPress quickstart: say up front that Node and npm are needed",
+     "date": "2026-12-14",
+     "state": "closed"
+    },
+    {
+     "number": 825,
+     "title": "WordPress plugin: \"Without code\" page says \"Get the plugin's file, aiconnect.zip\", but there is no download",
+     "date": "2026-12-19",
+     "state": "open"
+    },
+    {
+     "number": 967,
+     "title": "WordPress plugin: prepare the WordPress.org listing (name, description, FAQ, tags)",
+     "date": "2026-12-22",
+     "state": "closed"
+    },
+    {
+     "number": 1151,
+     "title": "Docs: add WordPress Admin install and setup guide to integrations/wordpress/README.md",
+     "date": "2026-12-23",
+     "state": "open"
+    },
+    {
+     "number": 1261,
+     "title": "Plain-language quickstart for WordPress & Shopify site owners",
+     "date": "2026-12-24",
+     "state": "closed"
+    },
+    {
+     "number": 1496,
+     "title": "WordPress: non-technical creator feedback — install path and visitor explanation",
+     "date": "2026-12-25",
+     "state": "open"
+    },
+    {
+     "number": 1632,
+     "title": "WordPress quickstart: non-developer site owners cannot install the plugin — no ready-to-upload zip linked",
+     "date": "2026-12-26",
+     "state": "open"
+    }
+   ]
+  },
+  "no-mcp": {
+   "people": 8,
+   "without_applicants": 8,
+   "first_hand": 3,
+   "messages": [
+    {
+     "number": 266,
+     "title": "MCP server on another origin: needed for GoHighLevel, Webflow, Wix and Squarespace sites, and the example server refuses the preflight",
+     "date": "2026-12-11",
+     "state": "closed"
+    },
+    {
+     "number": 507,
+     "title": "not clear if mcp=\"/api/mcp\" is required",
+     "date": "2026-12-14",
+     "state": "closed"
+    },
+    {
+     "number": 591,
+     "title": "Docs, Web Components page: no plain JavaScript example of the tools property, which a static site needs first",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 633,
+     "title": "Docs: Add a quick troubleshooting note for embedding on Wix, Squarespace, Webflow, and GoHighLevel",
+     "date": "2026-12-15",
+     "state": "closed"
+    },
+    {
+     "number": 703,
+     "title": "Docs: Document client-side tools property on <aiconnect-chat> for static sites without an MCP server",
+     "date": "2026-12-16",
+     "state": "closed"
+    },
+    {
+     "number": 863,
+     "title": "README Web Components quickstart: first snippet 404s on a static site and its mcp address fails every question",
+     "date": "2026-12-21",
+     "state": "closed"
+    },
+    {
+     "number": 1130,
+     "title": "Web Components package README: default chat example fails on static websites without an MCP server",
+     "date": "2026-12-23",
+     "state": "open"
+    },
+    {
+     "number": 1474,
+     "title": "Docs: plain-HTML example for the tools property on the Web Components page",
+     "date": "2026-12-25",
+     "state": "open"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "messages": [
+  {
+   "number": 1881,
+   "title": "Ask TensorPass says \"Yes\" to adding the chat to Shopify but gives no way to do it today",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.7
+  },
+  {
+   "number": 1882,
+   "title": "The rag-chatbot search misses an Uzbek word when the page and the visitor use different apostrophes, so \"to'lov\" does not find \"toʻlov\"",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.71
+  },
+  {
+   "number": 1884,
+   "title": "Please explain \"site key\" in the Introduction",
+   "date": "2026-12-28",
+   "suggested": "site-key",
+   "score": 0.89
+  },
+  {
+   "number": 1885,
+   "title": "README: Add a plain-language section showing what a visitor sees before the quickstart",
+   "date": "2026-12-28",
+   "suggested": "start-here",
+   "score": 0.87
+  }
+ ]
+}

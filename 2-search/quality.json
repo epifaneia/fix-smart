@@ -1,0 +1,17 @@
+{
+ "words": {
+  "right_in_10": 0.572,
+  "found_in_20": 0.617
+ },
+ "meaning": {
+  "right_in_10": 0.679,
+  "found_in_20": 0.753
+ },
+ "filing": {
+  "right_question": 0.902,
+  "threshold": 0.788,
+  "others_let_through": 0.192,
+  "judged": 204,
+  "others": 688
+ }
+}

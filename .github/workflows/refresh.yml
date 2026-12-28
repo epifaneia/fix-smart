@@ -1,0 +1,47 @@
+# Once a day: bring the new messages and the current Help page, rebuild every page and save what changed.
+# It suggests a question for each new message. It never edits questions.json, harm.json or the text of an answer.
+name: refresh
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Vectors of the messages already seen
+        uses: actions/cache@v4
+        with:
+          path: cache/vectors.npz
+          key: vectors-${{ github.run_id }}
+          restore-keys: vectors-
+      - name: Embedding model
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          timeout 60 sh -c 'until curl -fs http://localhost:11434/api/version; do sleep 1; done'
+          ollama pull mxbai-embed-large
+      - name: Bring what is new and rebuild
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python update.py --fetch
+      - run: python -m unittest discover tests
+      - name: Save the changes
+        run: |
+          git diff --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am 'Refresh the data'
+          git push

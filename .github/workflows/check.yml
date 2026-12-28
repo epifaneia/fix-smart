@@ -1,0 +1,24 @@
+# On every change: rebuild every page from its data. If a page no longer matches, the job fails and shows which one.
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Rebuild every page
+        run: python update.py
+      - name: Nothing out of step with its data
+        run: git diff --stat --exit-code
+      - run: python -m unittest discover tests
