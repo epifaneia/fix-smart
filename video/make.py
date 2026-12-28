@@ -30,7 +30,9 @@ def ffmpeg():
 
 def data():
     page = (ROOT / 'docs/index.html').read_text(encoding='utf-8')
-    return json.loads(re.search(r'id="data">(.*?)</script>', page, re.S).group(1))
+    found = json.loads(re.search(r'id="data">(.*?)</script>', page, re.S).group(1))
+    # The video uses the icons of the page, and not a copy.
+    return found | {'icons': re.search(r'const EYES=.*?const TINT=.*?;\n', page, re.S).group(0)}
 
 
 def reading_times(script, words_per_second=2.45, pause=0.7):
@@ -156,7 +158,7 @@ if __name__ == '__main__':
         make(order, ROOT / 'docs/flow.mp4', sys.argv[2], cut)
         for language in ('en', 'es'):
             (ROOT / f'docs/flow.{language}.vtt').write_text(subtitles(script, spans, language), encoding='utf-8', newline='\n')
-        picture(order, order['starts']['group'] + 2.25, ROOT / 'docs/flow.jpg')
+        picture(order, order['end'] - 3, ROOT / 'docs/flow.jpg')
         print('docs/flow.mp4', order['end'], 's')
     else:
         raise SystemExit(__doc__)

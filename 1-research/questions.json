@@ -45,6 +45,8 @@
   "who": "visitor",
   "label": "Who reads a free question",
   "label_es": "Quién lee una pregunta gratis",
+  "in_short": "What you type may end up training an AI.",
+  "in_short_es": "Lo que escribes puede acabar entrenando una IA.",
   "question": "Who reads my question when the answer is free, and can it be used to train an AI?",
   "messages": [
    946,
@@ -245,8 +247,6 @@
   "who": "visitor",
   "label": "Question typed too early",
   "label_es": "Pregunta antes de tiempo",
-  "in_short": "At worst, you write it again.",
-  "in_short_es": "En el peor caso, la escribes otra vez.",
   "question": "I typed a question before connecting. Will it be sent, or do I write it again?",
   "messages": [
    156,
@@ -415,6 +415,8 @@
   "who": "visitor",
   "label": "Where do I start",
   "label_es": "Por dónde empiezo",
+  "in_short": "At worst, it costs a little time.",
+  "in_short_es": "Como mucho, cuesta un rato.",
   "question": "What is this in plain words, and where do I start if I am not a developer?",
   "messages": [
    230,

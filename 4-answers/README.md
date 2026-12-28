@@ -2,7 +2,7 @@
 
 [Guide](../README.md) · Before: [3. Priority](../3-priority/README.md)
 
-Each answer is short, in plain words, and ready to paste into the Help page.
+Each answer is short, in plain words, and ready to paste into the Help page. These are the ones of the first round.
 
 <!-- BEGIN entries -->
 | Answer | Why it is here |

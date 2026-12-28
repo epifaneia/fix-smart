@@ -4,19 +4,22 @@
 /* The same 896 dots from beginning to end. Everything is a function of time: paint(t) always draws the same frame.
    prepare(data, starts, end, words) sets it up: when each part of the script starts, and the words on screen for a draft. */
 const X=document.getElementById('c').getContext('2d'),F='"Inter","Segoe UI Variable","Segoe UI",sans-serif';
-const C={paper:'#F7F5F0',oat:'#EFEBE3',ink:'#1F2328',soft:'#5B6470',line:'#D8D3C8',sand:'#CFC8B9',teal:'#0F5C63',zone:'#DCEBEC',amber:'#C77A12'};
+const C={paper:'#F7F5F0',oat:'#EFEBE3',ink:'#1F2328',soft:'#5B6470',line:'#D8D3C8',sand:'#CFC8B9',teal:'#0F5C63',zone:'#DCEBEC',amber:'#C77A12',honey:'#F0A93B',coral:'#EF8E73',mint:'#CFE6E6',rose:'#F9D3C7',both:'#F9D58E'};
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ease=v=>{v=clamp(v);return v<.5?4*v*v*v:1-Math.pow(-2*v+2,3)/2},mix=(a,b,k)=>a+(b-a)*k;
 const rgb=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)),blend=(a,b,k)=>{const p=rgb(a),q=rgb(b);return`rgb(${p.map((v,i)=>Math.round(mix(v,q[i],k))).join()})`};
-let D,T,END,WORDS,dots,now=0;
+let D,T,END,WORDS,dots,ART={},TINT={},now=0;
 const rnd=n=>{const v=Math.sin(n*127.1+311.7)*43758.5453;return v-Math.floor(v)};
-const RARE='forgot-password',OFTEN='free-answers';       // the two examples: it hurts a lot, and it happens a lot
+const RARE='forgot-password',NAMES={listen:'Listen',group:'Group',weigh:'Choose',silent:'Who is missing',answer:'Answer',current:'Start again'};
 const STAGES=['title','listen','group','weigh','hide','them','answer','current'];
 
-function prepare(data,starts,end,words){
+async function prepare(data,starts,end,words){
+ const [icons,tint]=new Function(data.icons+'return[ICON,TINT]')();TINT=tint;
+ for(const k in icons){const i=new Image(384,384);i.src='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="384" height="384">${icons[k]}</svg>`);await i.decode();ART[k]=i}
  D=data;T=starts;END=end;WORDS=words;
- const Q=D.questions,answers=Q.filter(q=>q.chosen),dark=[...D.marks].filter(m=>m==='1').length;
- // The two examples show one dot per person. The rest of the dark dots are shared out by how many people ask.
- const exact=q=>q.id===RARE||q.id===OFTEN,left=dark-Q.filter(exact).reduce((s,q)=>s+q.people,0),rest=Q.filter(q=>!exact(q)),all=rest.reduce((s,q)=>s+q.people,0);
+ const Q=D.questions,dark=[...D.marks].filter(m=>m==='1').length;
+ const [BOTH,OFTEN,PAIN]=D.examples;
+ // The examples show one dot per person. The rest of the dark dots are shared out by how many people ask.
+ const exact=q=>[RARE,BOTH,OFTEN,PAIN].includes(q.id),left=dark-Q.filter(exact).reduce((s,q)=>s+q.people,0),rest=Q.filter(q=>!exact(q)),all=rest.reduce((s,q)=>s+q.people,0);
  const share=Q.map(q=>exact(q)?q.people:Math.floor(left*q.people/all));
  for(let k=0,more=dark-share.reduce((a,b)=>a+b);more>0;k=(k+1)%Q.length)if(!exact(Q[k])){share[k]++;more--}
  const where=[];share.forEach((n,q)=>{for(let k=0;k<n;k++)where.push([q,k])});
@@ -28,13 +31,13 @@ function prepare(data,starts,end,words){
   s.push({x:gx,y:gy,r:9.5,c:on?C.teal:C.sand,a:1});
   if(!on){const o={x:gx,y:gy+40,r:6,c:C.sand,a:0};while(s.length<8)s.push(o);return{i,s,wait:0}}
   const [qi,k]=where[order[d++]],q=Q[qi],ang=k*2.39996,spot=(x,y,step,r,c=C.teal,a=1)=>({x:x+step*Math.sqrt(k)*Math.cos(ang),y:y+step*Math.sqrt(k)*Math.sin(ang),r,c,a});
-  const home=spot(300+(qi%5)*330,202+Math.floor(qi/5)*225,11.5,8.5);s.push(home);
-  const rare=q.id===RARE,often=q.id===OFTEN,n=answers.indexOf(q),bullet={x:300,y:258+n*138,r:15,c:C.teal,a:n>=0&&k===0?1:0};
-  const side=rare?spot(545,455,40,21,C.amber):often?spot(1375,455,27,13):{...home,a:0};s.push(side);
+  const home=spot(240+(qi%5)*310,202+Math.floor(qi/5)*225,11.5,8.5);s.push(home);
+  const rare=q.id===RARE,shown=[BOTH,OFTEN,PAIN].indexOf(q.id),bullet={x:960,y:520,r:15,c:C.amber,a:0};
+  const side=shown===0?spot(960,440,25,13,C.amber):shown===1?spot(560,440,22,11):shown===2?spot(1360,440,27,13,'#B5492B'):{...home,a:0};s.push(side);
   s.push({...side,a:0});
   s.push(rare?{x:480+k*120,y:430,r:30,c:C.amber,a:1}:{...bullet,a:0});
   s.push(bullet);s.push({...bullet,a:0});
-  return{i,s,wait:rare?.3:often?.62:-.04}})}
+  return{i,s,wait:[.74,.26,.5][shown]??-.04}})}
 
 const show=(from,to,fade=.6)=>clamp((now-from)/fade)*(to===undefined?1:clamp((to-now)/fade));
 function text(s,x,y,size,{c=C.ink,a=1,w=400,al='left',halo=0}={}){if(a<=0)return;X.globalAlpha=a;X.font=`${w} ${size}px ${F}`;X.textAlign=al;X.fillStyle=c;if(halo){X.lineJoin='round';X.strokeStyle=halo;X.lineWidth=9;X.strokeText(s,x,y)}X.fillText(s,x,y);X.globalAlpha=1}
@@ -49,7 +52,7 @@ function paint(t){
  /* behind the dots */
  if(t>T.weigh-.2&&t<T.silent+.4)examples(t);
  if(t>T.silent-.7&&t<T.them+.6)door(t);
- if(t>T.answer-.2&&t<T.current+.6)cards(t);
+ if(t>T.answer-.2&&t<T.current+.6)card(t);
  /* the dots: each one is on its way from one stage to the next */
  const L=T.silent-T.weigh;
  for(const o of dots){
@@ -65,32 +68,40 @@ function paint(t){
  if(t>T.group&&t<T.weigh+.4)groups(t);
  if(t>T.them-.1&&t<T.answer+.2)them(t);
  if(t>T.current-.2)last(t);
+ chapter(t);
  if(WORDS)words(t);
  const out=clamp((t-END+.35)/.35);if(out>0){X.globalAlpha=out;X.fillStyle=C.paper;X.fillRect(0,0,1920,1080);X.globalAlpha=1}}
 
 function title(t){const a=show(.15,T.listen-.1,.6),y=ease(t/1)*20;
- wrap('Five answers for the TensorPass Help page',860,104,650).forEach((s,i)=>text(s,130,400+i*116-y,104,{a,w:650,c:C.teal}));
- text('Daniel Martín, with Claude Code',134,780-y,38,{a:a*clamp((t-.7)/.6),c:C.soft})}
+ wrap('What should the Help page say next?',820,112,680).forEach((s,i)=>text(s,130,400+i*124-y,112,{a,w:680,c:C.teal}));
+ text('Daniel Martín, with Claude Code',134,790-y,38,{a:a*clamp((t-.7)/.6),c:C.soft})}
 function count(t){const a=show(T.listen+.1,T.group+.7),n=Math.round(D.messages*ease((t-T.listen-.1)/1.6));
  text(n.toLocaleString('en'),160,300,190,{a,w:650,c:C.teal});X.font=`650 190px ${F}`;const m=X.measureText(D.messages.toLocaleString('en')).width;
  text('public messages',160+m+40,236,54,{a,w:600});text(`from ${D.people} people, in December`,160+m+40,300,42,{a,c:C.soft})}
 function groups(t){const end=T.weigh-.2,mid=T.group+(T.weigh-T.group)*.6;
- D.questions.forEach((q,i)=>{const a=show(mid+(i%5+Math.floor(i/5))*.09,end,.5);wrap(q.en,300,31,500).forEach((s,j)=>text(s,300+(i%5)*330,202+Math.floor(i/5)*225+88+j*36,31,{a,al:'center',w:500}))})
+ D.questions.forEach((q,i)=>{const a=show(mid+(i%5+Math.floor(i/5))*.09,end,.5);wrap(q.en,280,31,500).forEach((s,j)=>text(s,240+(i%5)*310,202+Math.floor(i/5)*225+88+j*36,31,{a,al:'center',w:500}))})
  const b=show(T.group+2.3,mid-.1,.45),dy=(1-ease((t-T.group-2.3)/.7))*30;if(b>0){
   X.shadowColor='#0b4a5038';X.shadowBlur=40;X.shadowOffsetY=14;box(300,385+dy,590,120,[26,26,26,6],'#fff',b);X.shadowColor='transparent';text('Are my keys safe?',345,458+dy,42,{a:b,w:500});
   const b2=b*clamp((t-T.group-2.8)/.5);X.shadowColor='#0b4a5038';box(610,540+dy,1040,120,[26,26,6,26],'#fff',b2);X.shadowColor='transparent';X.shadowBlur=0;X.shadowOffsetY=0;text('Improve user confidence when connecting AI accounts',655,612+dy,38,{a:b2,w:500})}}
-/* What hurts a lot next to what happens a lot. */
-function examples(t){const L=T.silent-T.weigh;
- [[160,.3,'It hurts a lot','I forgot my password','You can lose your wallet for good.'],[990,.62,'It happens a lot','How many free answers do I get?','It is what people ask most.']].forEach(([x,when,head,quote,why])=>{
-  const a=show(T.weigh+L*when-.35,T.silent-.1,.5),dy=(1-ease((t-T.weigh-L*when+.35)/.7))*36;if(a<=0)return;
-  box(x,170+dy,770,700,30,C.oat,a);text(head,x+385,268+dy,62,{a,w:650,c:C.teal,al:'center'});text(quote,x+385,724+dy,42,{a,w:600,al:'center'});text(why,x+385,784+dy,36,{a,c:C.soft,al:'center'})})}
+/* Two circles, and what falls in both. */
+function examples(t){const L=T.silent-T.weigh,end=T.silent-.1,R=390,y=520,name=id=>D.questions.find(q=>q.id===id).en,
+  at=v=>show(T.weigh+L*v,end,.45),grow=v=>R*(.9+.1*ease((t-T.weigh-L*v)/.7)),l=at(.2),r=at(.44),b=at(.72);
+ disc(680,y,grow(.2),C.mint,l);disc(1240,y,grow(.44),C.rose,r);
+ if(b>0){X.save();X.beginPath();X.arc(680,y,R,0,7);X.clip();disc(1240,y,R,C.both,b);X.restore()}
+ text('It happens a lot',540,300,54,{a:l,w:680,c:C.teal,al:'center'});text('It really hurts',1380,300,54,{a:r,w:680,c:'#9A3F25',al:'center'});
+ const low=(id,x,a,w)=>wrap(name(id),w,38,600).forEach((s,i)=>text(s,x,650+i*46,38,{a,w:600,al:'center'}));
+ low(D.examples[1],540,l,300);low(D.examples[2],1380,r,300);low(D.examples[0],960,b,190)}
+/* The icon of each step, as on the page. */
+function badge(k,x,y,size,a){if(a<=0)return;disc(x,y,size/2,TINT[k],a);X.globalAlpha=a;const s=size*.76;X.drawImage(ART[k],x-s/2,y-s/2,s,s);X.globalAlpha=1}
+function chapter(t){const P=[['listen',T.listen,T.group],['group',T.group,T.weigh],['weigh',T.weigh,T.silent],['silent',T.silent,T.answer],['answer',T.answer,T.current]];
+ for(const [k,from,to] of P){const a=show(from,to-.15,.35);if(a>0){const pop=1+.25*Math.sin(clamp((t-from)/.55)*Math.PI);badge(k,1752,140,172*pop,a);text(NAMES[k],1752,272,34,{a,w:650,c:C.teal,al:'center'})}}}
 /* Four people wrote, and nobody knows how many did not. */
 function them(t){const S=T.them,L=T.answer-S,a=show(S+.2,T.answer-.1,.5),on=v=>a*clamp((t-S-L*v)/.6);
  text('I forgot my password',960,250,78,{a,w:650,c:C.teal,al:'center'});
  for(let i=4;i<18;i++){const x=480+(i%9)*120,y=430+Math.floor(i/9)*120,k=on(.42+i*.012);ring(x,y,28,C.amber,k*.85,[10,8])}
  text('Four people wrote about it.',444,680,44,{a:on(.2),w:600});text('How many never did?',1476,680,44,{a:on(.5),c:C.soft,al:'right'});
  text('It can cost you your wallet for good.',960,800,50,{a:on(.62),w:600,al:'center'});
- const k=on(.82);if(k>0){box(775,858,370,84,42,C.teal,k);text('It gets an answer',960,912,38,{a:k,w:650,c:'#fff',al:'center'})}}
+ const k=on(.82);if(k>0){box(830,858,260,84,42,C.teal,k);text('It counts',960,912,38,{a:k,w:650,c:'#fff',al:'center'})}}
 /* Who never writes: people walk to the message box, and some stay at every gate. */
 function door(t){const S=T.silent,L=T.them-S,a=show(S+.1,T.them-.1,.5),gates=['A GitHub account','The right form','The version\nof the package'],gx=[620,980,1340],y=560;
  text('To leave a message here',150,235,60,{a,w:650,c:C.teal});line([[150,y],[1690,y]],C.line,5,a);
@@ -100,16 +111,19 @@ function door(t){const S=T.silent,L=T.them-S,a=show(S+.1,T.them-.1,.5),gates=['A
  for(let i=0;i<9;i++){const stop=[0,1,2,0,3,1,0,2,1][i],go=S+L*.3+i*L*.034,rank=[0,1,2,0,3,1,0,2,1].slice(0,i).filter(v=>v===stop).length,dest=stop===3?1580:gx[stop]-52-rank*66,k=ease((t-go)/(.9+stop*.45)),x=mix(130,dest,k),hop=Math.abs(Math.sin(k*Math.PI*(3+stop*2)))*16*(k<1),held=stop<3?clamp((t-go-(.9+stop*.45)-.25)/.5):0;
   const f=a*clamp((t-go)/.3);if(stop===3&&k>=1){continue}disc(x,y-hop,21,C.amber,f*(1-held));if(held>0)ring(x,y,20,C.amber,f*held)}
  text('Someone who only wanted to ask a shop a question',150,y+190,46,{a:a*clamp((t-S-L*.66)/.6),w:600});text('may just close the page.',150,y+250,46,{a:a*clamp((t-S-L*.66)/.6),c:C.soft})}
-function cards(t){D.entries.forEach((e,i)=>{const a=show(T.answer+.35+i*.28,T.current-.2,.45),y=258+i*138,dx=(1-ease((t-T.answer-.35-i*.28)/.7))*50;box(238+dx,y-52,1450,104,20,C.oat,a);text(e.title,356+dx,y+14,42,{a,w:600})})}
-/* The page changes with what changes; and then the spyglass: as close as you like. */
-function last(t){const mid=T.current+(END-T.current)*.36,a=show(T.current+.1,mid,.5),c=[960,480],r=215,P=[-90,30,150].map(d=>[c[0]+r*Math.cos(d*Math.PI/180),c[1]+r*Math.sin(d*Math.PI/180)]);
- if(a>0){const L=[['Something changes','a message or the Help page',960,P[0][1]-112,'center'],['One place','where each fact lives',P[1][0]+62,P[1][1]+2,'left'],['Every page','changes too',P[2][0]-62,P[2][1]+2,'right']];
-  X.globalAlpha=a;X.strokeStyle=C.sand;X.lineWidth=6;X.beginPath();X.arc(...c,r,-Math.PI/2,-Math.PI/2+Math.PI*2*ease((t-T.current-.1)/1.2));X.stroke();X.globalAlpha=1;
-  P.forEach((p,i)=>{const k=a*clamp((t-T.current-.2-i*.4)/.4),l=L[i];disc(...p,34*ease(k*1.2),C.teal,k);text(l[0],l[2],l[3],46,{a:k,w:650,al:l[4]});text(l[1],l[2],l[3]+48,34,{a:k,c:C.soft,al:l[4]})});
-  const g=(-90+(t-T.current-1.2)*90)*Math.PI/180;disc(c[0]+r*Math.cos(g),c[1]+r*Math.sin(g),17,C.amber,a*clamp((t-T.current-1.2)/.4))}
- const b=show(mid+.4),z=(t-mid-.4)/Math.max(1,END-mid-1.6);if(b>0){
-  [[300,.05],[205,.3],[115,.55]].forEach(([R,v],i)=>{const k=ease((z-v)/.16);if(k>0){X.globalAlpha=b*k;X.strokeStyle=i<2?C.teal:C.teal;X.lineWidth=9;X.beginPath();X.arc(960,430,R*mix(1.18,1,k),0,7);X.stroke();X.globalAlpha=1}});
-  disc(960,430,46*ease((z-.02)/.1),C.amber,b);
-  text('Open any step below,',960,850,58,{a:b,w:650,c:C.teal,al:'center'});text('and get as close as you like.',960,920,46,{a:b*clamp((z-.2)/.1),c:C.soft,al:'center'})}}
+/* One answer, to show what they look like. */
+function card(t){const S=T.answer,L=T.current-S,e=D.entries.find(e=>e.id===RARE)||D.entries[0],a=show(S+.1,T.current-.1,.5),dy=(1-ease((t-S-.1)/.7))*50;
+ const say=e.html.match(/<p>(.*?)<\/p>/)[1].replace(/<[^>]+>/g,'');
+ X.shadowColor='#0b4a5030';X.shadowBlur=60;X.shadowOffsetY=24;box(260,290+dy,1400,360,44,'#fff',a);X.shadowColor='transparent';X.shadowBlur=0;X.shadowOffsetY=0;
+ text(e.title,330,390+dy,48,{a,w:680,c:C.teal});wrap(say,1260,42,400).forEach((s,i)=>text(s,330,474+dy+i*60,42,{a}));
+ [['Short',.3,330],['In plain words',.46,610],['Checked by a person',.66,1090]].forEach(([s,v,x])=>{const k=a*clamp((t-S-L*v)/.35),z=ease((t-S-L*v)/.45);if(k<=0)return;disc(x+24,776,28*z,C.honey,k);line([[x+13,777],[x+21,786],[x+36,767]],C.ink,6,k*clamp(z*2-1));text(s,x+70,791,44,{a:k,w:650})})}
+/* The wheel of the page: something changes, and round we go. */
+function last(t){const S=T.current,L=END-S,K=Object.keys(NAMES),a=show(S+.05),c=[960,452],r=300,at=i=>[-120,-60,0,60,120,180][i]*Math.PI/180;
+ X.globalAlpha=a;X.strokeStyle='#E4DECF';X.lineWidth=16;X.beginPath();X.arc(...c,r,-Math.PI*2/3,-Math.PI*2/3+Math.PI*2*ease((t-S-.1)/1.5));X.stroke();X.globalAlpha=1;
+ const g=(-120+(t-S-1.3)*42)*Math.PI/180;disc(c[0]+r*Math.cos(g),c[1]+r*Math.sin(g),19,C.honey,a*clamp((t-S-1.3)/.4));
+ K.forEach((k,i)=>{const z=clamp((t-S-.15-i*.17)/.5),x=c[0]+r*Math.cos(at(i)),y=c[1]+r*Math.sin(at(i)),left=Math.cos(at(i))<0;
+  disc(x,y,104*ease(z),C.paper,a*(z>0));badge(k,x,y,182*(z<1?ease(z)*(1+.18*Math.sin(z*Math.PI)):1),a*clamp(z*2));text(NAMES[k],x+(left?-118:118),y+16,46,{a:a*clamp(z*2-1),w:680,c:C.teal,al:left?'right':'left'})});
+ const mid=S+L*.55;text('A program looks for what is new.',960,900,46,{a:show(S+L*.14,mid,.4),w:600,al:'center'});text('A person decides.',960,960,46,{a:show(S+L*.27,mid,.4),c:C.soft,al:'center'});
+ const b=show(mid+.2);text('Open any step,',960,900,52,{a:b,w:680,c:C.teal,al:'center'});text('and get as close as you like.',960,962,46,{a:b,c:C.soft,al:'center'})}
 function words(t){const k=Object.keys(T).filter(k=>T[k]<=t+.05).at(-1);if(!k)return;const s=wrap(WORDS[k],1560,34,500);box(140,1066-s.length*46-26,1640,s.length*46+26,14,'#1F2328',.9);s.forEach((l,i)=>text(l,960,1066-s.length*46+28+i*46-8,34,{c:'#fff',al:'center',w:500}))}
 </script></html>

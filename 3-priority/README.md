@@ -2,17 +2,17 @@
 
 [Guide](../README.md) · Before: [2. Search](../2-search/README.md) · Next: [4. Answers](../4-answers/README.md)
 
-We ask two things about every question: **how much does it hurt not to know, and how often does it happen?** What hurts most and happens most goes first.
+We look for doubts that **happen a lot and really hurt**, both at once.
 
 <!-- BEGIN examples -->
-| Question | What can happen | How much it hurts | How many people ask |  |
+| Question | What can happen | Does it happen a lot? | Does it really hurt? |  |
 | --- | --- | --- | --- | --- |
-| Forgot the password | You can lose your wallet for good. | A lot | Few | Goes first |
-| Free answers | It is what people ask most. | It hurts | Many | Goes first |
-| Question typed too early | At worst, you write it again. | A little | Few | Can wait |
+| Remove an account | The site can go on using another of your accounts. | Yes | Yes | **Goes first** |
+| Where do I start | At worst, it costs a little time. | Yes | No |  |
+| Who reads a free question | What you type may end up training an AI. | No | Yes |  |
 <!-- END examples -->
 
-**Why.** If we only counted, we would forget the rare problem that does the most damage. If we only looked at the damage, we would chase things that never happen.
+**Why.** If we only counted, we would forget the problems that do real damage. If we only looked at the damage, we would chase things that hardly ever happen.
 
 ## People who never write count too
 
@@ -71,7 +71,7 @@ With nothing in the way, a question counts at least as much as the middle one of
 
 <details><summary><b>The formula, the chart and the 20 scores</b></summary>
 
-**score = √(pain × complaints)**, from 0 to 10. That is the geometric mean: a pain that never happens scores 0, and so does something frequent that costs nothing.
+**score = √(pain × complaints)**, from 0 to 10. That is the geometric mean: a pain that never happens scores 0, and so does something frequent that costs nothing. Being very strong in one of the two can make up for less of the other: free answers hurt less than a lost wallet, and they are what people ask most.
 
 ![Every question by its complaints and its pain](priority.svg)
 

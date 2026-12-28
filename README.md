@@ -1,35 +1,27 @@
-# Help gaps
+# What should the Help page say next?
 
-People keep asking TensorPass the same things. These are the answers that its [Help page](https://tensorpass.app/help) needs most.
+People's doubts change, and so does [TensorPass](https://tensorpass.app). This is a way to keep finding what its [Help page](https://tensorpass.app/help) is missing.
 
-<!-- BEGIN result -->
-| Answer | Why it is here |
-| --- | --- |
-| [I removed an account. Can a site still use my AI?](4-answers/remove-account.md) | The site can go on using another of your accounts. |
-| [Can I ask without an AI account? How many free answers do I get?](4-answers/free-answers.md) | It is what people ask most. |
-| [I signed in on the site, without AI Wallet. Who can read my sign in?](4-answers/direct-sign-in.md) | The site you visit can read your sign in. |
-| [I forgot my password, or I lost my recovery words](4-answers/forgot-password.md) | You can lose your wallet for good. |
-| [Does a free account work, or do I need a paid plan?](4-answers/which-plan.md) | You may pay for a plan you do not need. |
-<!-- END result -->
-
-**[See the whole story on one page](https://epifaneia.dev/help-gaps/).** It starts with six sentences, and you can get as close as you like.
+**[See it on one page](https://epifaneia.dev/help-gaps/)**, and get as close as you like.
 
 [Guía en español](README.es.md) · [Every decision, why, and what it improves](DECISIONS.md)
 
-## How we got there
+## The wheel
 
-| Step | In a sentence |
-| --- | --- |
-| [1. Research](1-research/README.md) | We start from what people already wrote. |
-| [2. Search](2-search/README.md) | We put together the people with the same doubt, even when they use other words. |
-| [3. Priority](3-priority/README.md) | First, what hurts most and happens most. People who never write count too. |
-| [4. Answers](4-answers/README.md) | We answer the ones that matter most, and no more. |
+| Step | In a sentence | Where |
+| --- | --- | --- |
+| 1. Listen | We start from what people write. | [Research](1-research/README.md) |
+| 2. Group | We put the same doubts together, even when the words are different. | [Search](2-search/README.md) |
+| 3. Choose | It happens a lot, and it really hurts: both at once. | [Priority](3-priority/README.md) |
+| 4. Who is missing | Some people never write. They count too. | [Priority](3-priority/README.md#people-who-never-write-count-too) |
+| 5. Answer | Short, in plain words, and checked by a person. | [Answers](4-answers/README.md) |
+| 6. Start again | Something changes, and round we go. | [Below](#how-it-keeps-turning) |
 
-Every step starts in plain words. The numbers, the formula and the chart are folded at the end, for whoever wants them.
+Every page starts in plain words. The numbers, the formula and the chart are folded at the end, for whoever wants them.
 
-## How it stays up to date
+## How it keeps turning
 
-Each fact lives in one place, and every page takes it from there. A program looks for new messages and for changes on the Help page. It suggests, and a person decides.
+A program looks for new messages and for changes on the Help page. It suggests where each message goes, counts again and rebuilds every page. A person, with the help of AI, decides how much a new doubt hurts, and writes and approves each answer.
 
 <details><summary><b>Under the hood</b></summary>
 
@@ -49,6 +41,18 @@ Data up to message [#1885](https://github.com/tensorpass/aiconnect/issues/1885) 
 <!-- END state -->
 
 </details>
+
+## What it found the first time
+
+<!-- BEGIN result -->
+| Answer | Why it is here |
+| --- | --- |
+| [I removed an account. Can a site still use my AI?](4-answers/remove-account.md) | The site can go on using another of your accounts. |
+| [Can I ask without an AI account? How many free answers do I get?](4-answers/free-answers.md) | It is what people ask most. |
+| [I signed in on the site, without AI Wallet. Who can read my sign in?](4-answers/direct-sign-in.md) | The site you visit can read your sign in. |
+| [I forgot my password, or I lost my recovery words](4-answers/forgot-password.md) | You can lose your wallet for good. |
+| [Does a free account work, or do I need a paid plan?](4-answers/which-plan.md) | You may pay for a plan you do not need. |
+<!-- END result -->
 
 ## What it cannot tell you
 

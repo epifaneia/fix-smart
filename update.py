@@ -106,22 +106,16 @@ def reasons(ratings, question_id):
     return step, worst['why'], found
 
 
-def hurts(row):
-    """The pain in words: 0 a little, 1 it hurts, 2 a lot. The first view shows words, and the numbers stay one click away."""
-    return 2 if row['pain'] >= 8 else 1 if row['pain'] >= 4 else 0
-
-
-def asked(row):
-    """How many people ask, in words: 0 few, 1 some, 2 many."""
-    return 2 if row['people'] >= 20 else 1 if row['people'] >= 10 else 0
-
-
 def examples(rows):
-    """Three questions that show how the choice works: what hurts most, what people ask most, and one that can wait."""
-    told = [r for r in rows if r.get('in_short')]
-    chosen = [r for r in told if r['answer_it']]
-    return [max(chosen, key=lambda r: r['pain']), max(chosen, key=lambda r: r['people']),
-            min((r for r in told if not r['answer_it']), key=lambda r: r['score'])]
+    """Three questions for the first view: one that happens a lot and really hurts, one that only happens, one that only hurts.
+
+    A lot is as often as the middle question of the list. It really hurts from the step of money up."""
+    usual = sorted(r['told'] for r in rows)[len(rows) // 2]
+    often, hurts = lambda r: r['frequency'] >= usual, lambda r: r['pain'] >= 6  # noqa: E731
+    told = [r for r in rows if r['in_short']]
+    return [next(r for r in told if r['answer_it'] and often(r) and hurts(r)),
+            max((r for r in told if often(r) and not hurts(r) and not r['answer_it']), key=lambda r: r['frequency']),
+            max((r for r in told if hurts(r) and not often(r) and not r['answer_it']), key=lambda r: r['pain'])]
 
 
 def why(row, position, total, ratings, evidence, covers):
@@ -203,10 +197,9 @@ def build():
     names = lambda ids: ', '.join(by_id[i]['label'].lower() for i in ids) or 'none'  # noqa: E731
     middle = sorted(r['people'] for r in rows)[len(rows) // 2]
     fill(c.ROOT / '3-priority/README.md', {
-        'examples': table(['Question', 'What can happen', 'How much it hurts', 'How many people ask', ''],
-                          [[r['label'], r['in_short'], ('A little', 'It hurts', 'A lot')[hurts(r)],
-                            ('Few', 'Some', 'Many')[asked(r)], 'Goes first' if r['answer_it'] else 'Can wait']
-                           for r in examples(rows)]),
+        'examples': table(['Question', 'What can happen', 'Does it happen a lot?', 'Does it really hurt?', ''],
+                          [[r['label'], r['in_short'], often, hurts, goes] for r, (often, hurts, goes) in zip(
+                              examples(rows), (('Yes', 'Yes', '**Goes first**'), ('Yes', 'No', ''), ('No', 'Yes', '')))]),
         'pain': table(['Pain', 'Step', 'When it applies'],
                       [[x['level'], x['name'], x['true_when']] for x in ratings['pain']['steps']]),
         'obstacles': '\n'.join(f'- {q["ask"]}' for q in ratings['obstacles']),
@@ -270,13 +263,13 @@ def page_data(rows, chosen, questions, evidence, ratings, quality):
     data = {
         'messages': evidence['messages'], 'people': evidence['people'], 'marks': evidence['marks'],
         'words': round(100 * quality['words']['right_in_10']), 'meaning': round(100 * quality['meaning']['right_in_10']),
-        'video': (c.ROOT / 'docs/flow.mp4').exists(),
+        'on': c.read_json(c.ROOT / '1-research/review.json')['entries']['on'], 'video': (c.ROOT / 'docs/flow.mp4').exists(),
         'same': rank.agreement(ratings)['pain_same'], 'middle': sorted(r['people'] for r in rows)[len(rows) // 2],
         'cut': ratings['cut'], 'steps': [[s['level'], s['name'], s['name_es']] for s in ratings['pain']['steps']],
         'questions': [{'id': r['id'], 'en': r['label'], 'es': source[r['id']]['label_es'],
                        'short': short(source[r['id']]), 'help': r['help'], 'people': r['people'],
                        'pain': r['pain'], 'told': round(r['told'], 2), 'often': round(r['frequency'], 2),
-                       'hurts': hurts(r), 'asked': asked(r), 'score': round(r['score'], 1), 'chosen': r['answer_it']} for r in rows],
+                       'score': round(r['score'], 1), 'chosen': r['answer_it']} for r in rows],
         'examples': [r['id'] for r in examples(rows)],
         'entries': [{'id': r['id'], 'title': title(r['id']), 'html': html(entry_text(r['id']))} for r in chosen]}
     return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')

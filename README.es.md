@@ -1,35 +1,27 @@
-# Huecos de la ayuda
+# ¿Qué debería explicar ahora la ayuda?
 
-La gente le pregunta a TensorPass las mismas cosas una y otra vez. Estas son las respuestas que más falta le hacen a su [página de ayuda](https://tensorpass.app/help).
+Las dudas de la gente cambian, y [TensorPass](https://tensorpass.app) también. Esta es una manera de seguir encontrando lo que le falta a su [página de ayuda](https://tensorpass.app/help).
 
-<!-- BEGIN result -->
-| Respuesta (en inglés) | Por qué está aquí |
-| --- | --- |
-| [I removed an account. Can a site still use my AI?](4-answers/remove-account.md) | La web puede seguir usando otra de tus cuentas. |
-| [Can I ask without an AI account? How many free answers do I get?](4-answers/free-answers.md) | Es lo que más pregunta la gente. |
-| [I signed in on the site, without AI Wallet. Who can read my sign in?](4-answers/direct-sign-in.md) | La web que visitas puede leer tu acceso. |
-| [I forgot my password, or I lost my recovery words](4-answers/forgot-password.md) | Puedes perder tu cartera para siempre. |
-| [Does a free account work, or do I need a paid plan?](4-answers/which-plan.md) | Puede que pagues un plan que no necesitas. |
-<!-- END result -->
-
-**[Toda la historia, en una página](https://epifaneia.dev/help-gaps/?lang=es).** Empieza con seis frases, y te acercas hasta donde quieras.
+**[Verlo en una página](https://epifaneia.dev/help-gaps/?lang=es)**, y acercarse hasta donde apetezca.
 
 [Guide in English](README.md) · [Todas las decisiones, en inglés](DECISIONS.md)
 
-## Cómo llegamos hasta ahí
+## La rueda
 
-| Paso | En una frase |
-| --- | --- |
-| [1. Investigación](1-research/README.md) | Partimos de lo que la gente ya había escrito. |
-| [2. Buscador](2-search/README.md) | Juntamos a quienes tienen la misma duda, aunque usen otras palabras. |
-| [3. Prioridad](3-priority/README.md) | Primero, lo que más duele y más pasa. Quien nunca escribe también cuenta. |
-| [4. Respuestas](4-answers/README.md) | Respondemos las que más importan, y ninguna más. |
+| Paso | En una frase | Dónde |
+| --- | --- | --- |
+| 1. Escuchar | Partimos de lo que la gente escribe. | [Investigación](1-research/README.md) |
+| 2. Agrupar | Juntamos las dudas que son la misma, aunque las palabras sean distintas. | [Buscador](2-search/README.md) |
+| 3. Elegir | Pasa mucho y además duele: las dos cosas a la vez. | [Prioridad](3-priority/README.md) |
+| 4. Quién falta | Hay gente que nunca escribe. También cuenta. | [Prioridad](3-priority/README.md#people-who-never-write-count-too) |
+| 5. Responder | Corto, con palabras sencillas y revisado por una persona. | [Respuestas](4-answers/README.md) |
+| 6. Volver a empezar | Algo cambia, y damos otra vuelta. | [Más abajo](#cómo-sigue-girando) |
 
-Cada paso empieza con palabras sencillas. Los números, la fórmula y el gráfico están plegados al final, para quien los quiera.
+Cada página empieza con palabras sencillas. Los números, la fórmula y el gráfico están plegados al final, para quien los quiera.
 
-## Cómo se mantiene al día
+## Cómo sigue girando
 
-Cada dato está en un solo sitio, y todas las páginas lo cogen de ahí. Un programa busca mensajes nuevos y cambios en la página de ayuda. Sugiere, y una persona decide.
+Un programa busca mensajes nuevos y cambios en la página de ayuda. Sugiere dónde va cada mensaje, vuelve a contar y rehace todas las páginas. Una persona, con ayuda de la IA, decide cuánto duele una duda nueva, y escribe y aprueba cada respuesta.
 
 <details><summary><b>Por dentro</b></summary>
 
@@ -51,6 +43,18 @@ Datos hasta el mensaje [#1885](https://github.com/tensorpass/aiconnect/issues/18
 <!-- END state -->
 
 </details>
+
+## Lo que encontró la primera vez
+
+<!-- BEGIN result -->
+| Respuesta (en inglés) | Por qué está aquí |
+| --- | --- |
+| [I removed an account. Can a site still use my AI?](4-answers/remove-account.md) | La web puede seguir usando otra de tus cuentas. |
+| [Can I ask without an AI account? How many free answers do I get?](4-answers/free-answers.md) | Es lo que más pregunta la gente. |
+| [I signed in on the site, without AI Wallet. Who can read my sign in?](4-answers/direct-sign-in.md) | La web que visitas puede leer tu acceso. |
+| [I forgot my password, or I lost my recovery words](4-answers/forgot-password.md) | Puedes perder tu cartera para siempre. |
+| [Does a free account work, or do I need a paid plan?](4-answers/which-plan.md) | Puede que pagues un plan que no necesitas. |
+<!-- END result -->
 
 ## Lo que no puede decir
 
