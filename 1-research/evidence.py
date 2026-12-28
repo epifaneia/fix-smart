@@ -19,8 +19,11 @@ def count(rows, questions):
             'messages': [{k: r[k] for k in ('number', 'title', 'date', 'state')} for r in raised],
         }
     last = rows[-1]
+    raising = {n for q in questions for n in q['messages']}
     return {'latest': {'number': last['number'], 'date': last['date']}, 'messages': len(rows), 'people': people(rows),
-            'applicants': people(r for r in rows if r['applicant']), 'questions': out}
+            'applicants': people(r for r in rows if r['applicant']),
+            # One character per message, in order: 1 when it raises one of the questions.
+            'marks': ''.join('1' if r['number'] in raising else '0' for r in rows), 'questions': out}
 
 
 if __name__ == '__main__':

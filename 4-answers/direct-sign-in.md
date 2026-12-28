@@ -11,11 +11,10 @@ With AI Wallet, your accounts stay in the wallet, and no site can read them.
 ## Why this one
 
 <!-- BEGIN why -->
-**3 people** raise it and its **harm is 4**: number 7 of 7.
+**Score 6.1 out of 10**, number 3 of 5.
 
-- **Can they share something private, or leave an access open, without knowing it?** The site's scripts can read the sign in. An OpenRouter key works until it is deleted or 30 days pass ([#772](https://github.com/tensorpass/aiconnect/issues/772), [#775](https://github.com/tensorpass/aiconnect/issues/775)).
-- **Can they pay or spend more than they need to?** Whoever holds that key can spend the visitor's credits.
-- **Does a page or a screen tell them something else today?** The one line of the Help page about it says that a site cannot read a key, which holds for AI Wallet only.
+- **Pain 8** (8, someone else gets in). The site's scripts can read the sign in, and an OpenRouter key works from anywhere until deleted (docs_security.txt).
+- **Complaints 4.6.** 3 people raise it, which alone would be 1.2. Its floor lifts it: it is easy to end up here.
 
 <details><summary>The 3 messages</summary>
 

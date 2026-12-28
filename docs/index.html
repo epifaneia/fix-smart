@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five answers for the TensorPass Help page</title>
+<meta name="description" content="From 896 public messages to the five answers the Help page needs most. Every step says what was decided, why, and what it improves.">
+<link rel="canonical" href="https://epifaneia.dev/help-gaps/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%230F5C63'/%3E%3C/svg%3E">
+<meta property="og:title" content="Five answers for the TensorPass Help page">
+<meta property="og:description" content="From 896 public messages to the five answers the Help page needs most.">
+<style>
+:root{
+  --paper:#F7F5F0; --oat:#EFEBE3; --ink:#1F2328; --soft:#5B6470; --line:#D8D3C8; --sand:#CFC8B9;
+  --teal:#0F5C63; --teal-bg:#DCEBEC; --teal-dark:#0B4A50; --amber:#C77A12; --amber-ink:#8F5A00; --amber-bg:#F6E7C4;
+  --sans:"Inter","Segoe UI Variable","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans);-webkit-text-size-adjust:100%}
+a{color:var(--teal)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:22px;font-size:.92rem;color:var(--soft)}
+.top a{color:var(--teal);font-weight:600;text-decoration:none}
+.lang{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.85rem;font-weight:600;color:var(--teal)}
+.lang:hover{border-color:var(--teal)}
+
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:52px;align-items:center;padding-top:52px;padding-bottom:60px}
+.hero.plain{grid-template-columns:minmax(0,1fr)}
+h1{font-size:clamp(2.15rem,4.6vw,3.35rem);line-height:1.06;letter-spacing:-.03em;font-weight:650;color:var(--teal);margin:0 0 20px;text-wrap:balance}
+.lead{font-size:1.16rem;line-height:1.55;margin:0;max-width:34em}
+.film{position:relative}
+.film button{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--teal);color:#fff;font-weight:650;border-radius:999px;padding:14px 28px 14px 54px;box-shadow:0 10px 30px -10px #0b4a50b0;white-space:nowrap}
+.film button::before{content:"";position:absolute;left:27px;top:50%;margin-top:-9px;border:solid transparent;border-width:9px 0 9px 15px;border-left-color:#fff}
+.film button:hover{background:var(--teal-dark)}
+video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:var(--teal-dark);box-shadow:0 18px 50px -24px #0b4a5080}
+
+/* The path. On a wide screen the six buttons share a row and the open panel sits below; on a phone each panel follows its button. */
+.hint{color:var(--soft);margin:0 0 22px}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
+.flow::before{content:"";position:absolute;left:8.33%;right:8.33%;top:35px;height:2px;background:var(--line)}
+.step{grid-row:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 8px 30px;position:relative}
+.step .disc{width:72px;height:72px;border-radius:50%;background:var(--paper);border:2px solid var(--line);display:grid;place-items:center;color:var(--teal);transition:background .2s,border-color .2s,color .2s,transform .2s}
+.step svg{width:38px;height:38px;display:block}
+.step b{margin-top:14px;font-size:1.08rem;font-weight:650;line-height:1.25}
+.step small{font-size:.87rem;line-height:1.35;color:var(--soft);margin-top:4px;text-wrap:balance}
+.step:hover .disc{border-color:var(--teal);transform:translateY(-2px)}
+.step[aria-expanded=true] .disc{background:var(--teal);border-color:var(--teal);color:#fff}
+.step[aria-expanded=true] b{color:var(--teal)}
+.step[aria-expanded=true]::after{content:"";position:absolute;bottom:-1px;left:50%;width:22px;height:11px;margin-left:-11px;background:var(--oat);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.panel{grid-row:2;grid-column:1/-1;background:var(--oat);border-radius:18px;padding:44px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:26px 52px;align-items:start;grid-template-rows:auto 1fr}
+.panel[hidden]{display:none}
+.say h2{font-size:1.5rem;line-height:1.28;letter-spacing:-.015em;font-weight:620;margin:0 0 26px;text-wrap:balance}
+.say h3{font-size:.95rem;font-weight:650;color:var(--teal);margin:0 0 2px}
+.say p{margin:0 0 20px}.say p:last-child{margin:0}
+.next{color:var(--teal);font-weight:650;border-bottom:2px solid var(--teal);padding-bottom:1px;justify-self:start}
+.next:hover{color:var(--teal-dark)}
+.show{min-width:0;grid-column:2;grid-row:1/3}
+.show svg{display:block;width:100%;height:auto}
+.cap{font-size:.92rem;line-height:1.5;color:var(--soft);margin:14px 0 0}
+
+/* 1. messages */
+.dots circle{fill:var(--sand)}
+.dots .on{fill:var(--teal);animation:on .5s both;animation-delay:calc(var(--k)*3ms + .25s)}
+@keyframes on{from{fill:var(--sand);transform:scale(.6)}}
+.dots circle{transform-box:fill-box;transform-origin:center}
+
+/* 2. meaning */
+.quotes{display:grid;gap:12px;margin-bottom:34px}
+.quote{background:#fff;border-radius:14px 14px 14px 3px;padding:16px 20px;font-size:1.08rem;line-height:1.45;max-width:88%}
+.quote+.quote{justify-self:end;border-radius:14px 14px 3px 14px}
+.bar{display:grid;grid-template-columns:8.5em 1fr;gap:14px;align-items:center;margin-top:10px;font-size:.98rem}
+.bar i{display:block;height:26px;border-radius:0 5px 5px 0;background:var(--sand);width:calc(var(--v)*1%);position:relative}
+.bar.good i{background:var(--teal)}
+.bar i span{position:absolute;left:100%;margin-left:10px;font-style:normal;font-weight:650;line-height:26px;white-space:nowrap}
+
+/* 3. pain */
+.rungs{display:grid;gap:0}
+.rung{display:grid;grid-template-columns:2.1em 8.6em 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line);align-items:start}
+.rung:first-child{border-top:0;padding-top:0}
+.rung>b{font-size:1.25rem;line-height:1.4;font-variant-numeric:tabular-nums;color:var(--teal)}
+.rung em{font-style:normal;color:var(--soft)}
+.rung>span{line-height:1.35;padding-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.86rem;line-height:1.3;border-radius:999px;padding:4px 12px;background:var(--paper);border:1px solid var(--line)}
+.chip.in{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+
+/* 4. who is missing */
+.more{grid-column:1/-1;grid-row:3;border-top:1px solid var(--line);padding-top:30px;margin-top:22px}
+.more h3{font-size:1.12rem;font-weight:650;margin:0 0 18px}
+.gates{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px;counter-reset:g}
+.gates li{line-height:1.42}
+.gates b{display:block;font-weight:600}
+.gates span{display:block;color:var(--soft);font-size:.95rem;margin-top:5px;padding-left:22px;position:relative}
+.gates span::before{content:"";position:absolute;left:1px;top:.36em;width:11px;height:11px;border-radius:50%;border:2px dashed var(--amber)}
+.switch{display:inline-flex;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:3px;margin-bottom:12px}
+.switch button{padding:6px 16px;border-radius:999px;font-size:.92rem;line-height:1.3;color:var(--soft)}
+.switch [aria-pressed=true]{background:var(--teal);color:#fff;font-weight:600}
+.plot text{font-family:var(--sans);font-size:13px;fill:var(--soft)}
+.plot .p{transition:transform .9s cubic-bezier(.5,0,.2,1)}
+.plot .p circle{fill:var(--sand);stroke:var(--oat);stroke-width:2;transition:fill .4s .5s}
+.plot .p.in circle{fill:var(--teal)}
+.plot .p.up.in circle{fill:var(--amber)}
+.plot .p text.done{font-weight:400;fill:var(--soft)}
+.plot .p text{fill:var(--ink);font-weight:600;paint-order:stroke;stroke:var(--oat);stroke-width:4px;stroke-linejoin:round}
+.plot .p.in text,.plot .p text.done{stroke:var(--teal-bg)}
+
+/* 5. answers */
+details{background:var(--paper);border-radius:12px;margin-bottom:10px;border:1px solid var(--line)}
+details[open]{border-color:var(--teal)}
+summary{list-style:none;cursor:pointer;padding:15px 48px 15px 20px;font-weight:620;line-height:1.38;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:22px;top:21px;width:9px;height:9px;border:solid var(--teal);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(4px) rotate(225deg)}
+.entry{padding:0 20px 18px;font-size:.99rem}
+.entry p{margin:0 0 12px}.entry ul{margin:0 0 12px;padding-left:20px}.entry li{margin-bottom:6px}
+.entry .cap{border-top:1px solid var(--line);padding-top:12px;margin:0}
+
+/* 6. up to date */
+.loop text{font-family:var(--sans);font-size:15px;fill:var(--soft);text-anchor:middle}
+.loop .t{font-size:18px;font-weight:650;fill:var(--ink)}
+
+footer>div{margin-top:72px;border-top:1px solid var(--line);padding:26px 0 56px;color:var(--soft);font-size:.92rem;display:grid;grid-template-columns:1fr auto;gap:12px 48px;align-items:start}
+footer p{margin:0;max-width:44em}
+footer a{white-space:nowrap}
+
+@media (max-width:860px){
+  .wrap{padding:0 20px}
+  .hero{grid-template-columns:minmax(0,1fr);gap:30px;padding-top:34px;padding-bottom:42px}
+  .flow{grid-template-columns:minmax(0,1fr)}
+  .flow::before{left:27px;right:auto;top:20px;bottom:40px;width:2px;height:auto}
+  .step,.panel{grid-row:auto}
+  .step{display:grid;grid-template-columns:56px 1fr;grid-template-rows:auto auto;column-gap:18px;text-align:left;align-items:center;padding:11px 0}
+  .step .disc{width:56px;height:56px;grid-row:1/3}
+  .step svg{width:30px;height:30px}
+  .step b{margin:0;align-self:end}.step small{margin:0;align-self:start}
+  .step[aria-expanded=true]::after{display:none}
+  .panel{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:32px;padding:26px 20px;margin:4px 0 14px;position:relative}
+  .show,.more{grid-column:auto;grid-row:auto;margin:0}.next{order:9}
+  .say h2{font-size:1.3rem}
+  .loop text{font-size:19px;paint-order:stroke;stroke:var(--oat);stroke-width:7px}.loop .t{font-size:21px}
+  .rung{grid-template-columns:1.7em 1fr}.rung .chips{grid-column:2}
+  .gates{grid-template-columns:minmax(0,1fr);gap:18px}
+  .quote{max-width:94%}
+  footer>div{grid-template-columns:1fr;margin-top:48px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap top"><a href="https://epifaneia.dev/">Daniel Martín</a><button class="lang" id="lang"></button></div>
+<header class="wrap hero plain" id="hero">
+  <div><h1 data-t="title"></h1><p class="lead" data-t="lead"></p></div>
+</header>
+<main class="wrap">
+  <p class="hint" data-t="hint"></p>
+  <div class="flow" id="flow"></div>
+</main>
+<footer class="wrap"><div><p data-t="credit"></p><a href="https://github.com/epifaneia/help-gaps" data-t="repo"></a></div></footer>
+<noscript><p class="wrap">This page needs JavaScript. The same content is in the <a href="https://github.com/epifaneia/help-gaps">repository</a>.</p></noscript>
+
+<!-- BEGIN data -->
+<script type="application/json" id="data">{"messages":896,"people":648,"marks":"00000001100000010100000000000000000000000000001010100001000001000000000100111001111110001000000010011011000100000000000000010000000010000000000000000000100000100000000000001000000000000011001000000001010000001110001000000001100000111001000110000010100100111111001010000100000100000000000000101000000100000101000000110100000000000000010011000000110000001000000010001100010100000000001100101000000000000001000100100000000000000000000000000010001100000010000000000001010100001100010101001011000000000000000000000000100100000010000000000001001010101000001110111001100001000000001000100000000000100000100000001110000110100100100101100000000011000000100100000000000110000010000011100001111000010100001010011000000010100000110010100010011000001000100000110100011011011001000010100101000000000000000000001100000000000000001010001101000001000001001110010010011000001100100000011000001010000000011000000000","words":57,"meaning":68,"video":false,"cut":5,"steps":[[10,"No way back","Sin vuelta atrás"],[8,"Someone else gets in","Entra otra persona"],[6,"Money","Dinero"],[4,"Stuck","Atasco"],[2,"Setback","Contratiempo"],[0,"Nothing","Nada"]],"questions":[{"id":"keys-safe","en":"Are my keys safe","es":"¿Mis claves están seguras?","help":"yes","people":14,"pain":8.0,"told":5.38,"often":5.38,"score":6.6,"chosen":false},{"id":"remove-account","en":"Remove an account","es":"Quitar una cuenta","help":"partly","people":14,"pain":8.0,"told":5.38,"often":5.38,"score":6.6,"chosen":true},{"id":"free-answers","en":"Free answers","es":"Respuestas gratis","help":"no","people":26,"pain":4.0,"told":10.0,"often":10.0,"score":6.3,"chosen":true},{"id":"direct-sign-in","en":"Sign in without AI Wallet","es":"Entrar sin AI Wallet","help":"no","people":3,"pain":8.0,"told":1.15,"often":4.62,"score":6.1,"chosen":true},{"id":"forgot-password","en":"Forgot the password","es":"Contraseña perdida","help":"partly","people":4,"pain":10.0,"told":1.54,"often":3.26,"score":5.7,"chosen":true},{"id":"which-plan","en":"Which account or plan","es":"Qué cuenta o plan","help":"partly","people":13,"pain":6.0,"told":5.0,"often":5.0,"score":5.5,"chosen":true},{"id":"nothing-to-install","en":"Nothing to install","es":"Sin instalar nada","help":"no","people":14,"pain":4.0,"told":5.38,"often":5.38,"score":4.6,"chosen":false},{"id":"not-answering","en":"Not answering right now","es":"No contesta ahora mismo","help":"partly","people":13,"pain":4.0,"told":5.0,"often":5.0,"score":4.5,"chosen":false},{"id":"chatgpt-code","en":"ChatGPT device code","es":"El código de ChatGPT","help":"partly","people":7,"pain":4.0,"told":2.69,"often":4.62,"score":4.3,"chosen":false},{"id":"free-privacy","en":"Who reads a free question","es":"Quién lee una pregunta gratis","help":"no","people":4,"pain":8.0,"told":1.54,"often":2.31,"score":4.3,"chosen":false},{"id":"no-mcp","en":"Site with no MCP server","es":"Web sin servidor MCP","help":"partly","people":8,"pain":4.0,"told":3.08,"often":4.62,"score":4.3,"chosen":false},{"id":"start-here","en":"Where do I start","es":"Por dónde empiezo","help":"partly","people":24,"pain":2.0,"told":9.23,"often":9.23,"score":4.3,"chosen":false},{"id":"iphone","en":"On an iPhone","es":"En un iPhone","help":"partly","people":11,"pain":4.0,"told":4.23,"often":4.23,"score":4.1,"chosen":false},{"id":"question-refused","en":"Question refused","es":"Pregunta rechazada","help":"no","people":14,"pain":3.0,"told":5.38,"often":5.38,"score":4.0,"chosen":false},{"id":"site-key","en":"Site key","es":"La clave del sitio","help":"no","people":12,"pain":3.0,"told":4.62,"often":4.62,"score":3.7,"chosen":false},{"id":"wordpress","en":"WordPress plugin","es":"El plugin de WordPress","help":"partly","people":8,"pain":4.0,"told":3.08,"often":3.26,"score":3.6,"chosen":false},{"id":"android","en":"On an Android phone","es":"En un móvil Android","help":"partly","people":13,"pain":2.0,"told":5.0,"often":5.0,"score":3.2,"chosen":false},{"id":"chat-lost","en":"Lost conversation","es":"Conversación perdida","help":"no","people":12,"pain":2.0,"told":4.62,"often":4.62,"score":3.0,"chosen":false},{"id":"signed-out","en":"Connected, yet signed out","es":"Conectado, pero fuera","help":"partly","people":12,"pain":2.0,"told":4.62,"often":4.62,"score":3.0,"chosen":false},{"id":"question-lost","en":"Question typed too early","es":"Pregunta antes de tiempo","help":"no","people":8,"pain":2.0,"told":3.08,"often":3.26,"score":2.6,"chosen":false}],"entries":[{"id":"remove-account","title":"I removed an account. Can a site still use my AI?","html":"<p>Yes, if you have another account in AI Wallet. Removing an account does not switch any site off: the sites that used it move to the account that remains as your default, and their answers count against that one.<\/p><p>To stop a site, open it in AI Wallet and choose Switch off. Any answer in progress stops, and the site has to ask for your approval again.<\/p><p>To take everything back, do both: switch the site off, then remove the account.<\/p>"},{"id":"free-answers","title":"Can I ask without an AI account? How many free answers do I get?","html":"<p>Yes, on a site that offers free answers. You get 3 answers in 24 hours on each site, with nothing to install and no sign in. The chat shows how many you have left.<\/p><p>After that, sign in with TensorPass for 5 free answers a week. Those 5 are counted across every site and come back on Monday at 00:00 UTC. You can also connect your own AI account at any time.<\/p><p>Free answers come from AI providers that may use your question to train their models. Do not write anything personal or confidential in them.<\/p><p>If the chat says \"Free answers are not available here\", the site may not offer them, or you may be on a VPN or a proxy. Turn it off and try again, or sign in.<\/p>"},{"id":"direct-sign-in","title":"I signed in on the site, without AI Wallet. Who can read my sign in?","html":"<p>When you choose Sign in with OpenRouter or Sign in with TensorPass, the site keeps that sign in in your browser, and the site's own scripts can read it. The site never sees your password. Use this option only on a site you trust.<\/p><p>To end it, open the account menu of the chat and choose Sign out. OpenRouter's key keeps working after that, until you delete it on <a href=\"https://openrouter.ai/settings/keys\">your OpenRouter keys page<\/a> or 30 days pass.<\/p><p>With AI Wallet, your accounts stay in the wallet, and no site can read them.<\/p>"},{"id":"forgot-password","title":"I forgot my password, or I lost my recovery words","html":"<p><b>You have the 12 words.<\/b> On the lock screen, choose the restore option, type the words and set a new password.<\/p><ul><li>In the browser where you already used the wallet, it opens again with your accounts.<\/li><li>In another browser or on another device, it opens empty. This is expected: your accounts are kept only where you added them. Connect them again.<\/li><\/ul><p><b>You know the password but not the words.<\/b> Open Settings in the wallet, type your password and write the 12 words down today.<\/p><p><b>You have neither.<\/b> Nobody can open that wallet, and TensorPass has no copy. Your ChatGPT, Claude or Gemini accounts are not lost, because they belong to their providers. Set up a new wallet and connect them again.<\/p>"},{"id":"which-plan","title":"Does a free account work, or do I need a paid plan?","html":"<p>It depends on the provider:<\/p><ul><li><b>ChatGPT and Muse:<\/b> a free account works. You can create one as you sign in, and its free limits apply.<\/li><li><b>Claude:<\/b> you need a paid plan.<\/li><li><b>Gemini:<\/b> you need a Google account with a Gemini plan.<\/li><li><b>Grok:<\/b> you need SuperGrok or X Premium+.<\/li><li><b>OpenRouter:<\/b> you need credits in your account.<\/li><\/ul><p>If you have none of these, you can pick a TensorPass plan, from US$5 a month. AI Wallet itself is free.<\/p>"}]}</script>
+<!-- END data -->
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const chosen=D.questions.filter(q=>q.chosen),lifted=chosen.filter(q=>Math.sqrt(q.pain*q.told)<D.cut-.05);
+const NUM={en:['none','one','two','three','four','five','six','seven','eight','nine','ten'],es:['ninguna','una','dos','tres','cuatro','cinco','seis','siete','ocho','nueve','diez']};
+const num=(n,l)=>NUM[l][n]||n,cap=s=>s[0].toUpperCase()+s.slice(1),list=(a,l)=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+(l==='es'?' y ':' and ')+a.at(-1);
+const T={
+en:{
+ other:'Español',play:'Watch the path',
+ title:`${cap(num(chosen.length,'en'))} answers for the TensorPass Help page`,
+ lead:'People keep asking TensorPass the same things. This is the path from what they wrote to the answers they need most.',
+ hint:'Open any step to see what we decided, why, and what it improves.',
+ why:'Why',better:'What it improves',next:'Next step',
+ credit:'An independent contribution, not reviewed by TensorPass. Daniel Martín designed the method and approved the answers. Claude Opus 5.6 sorted the messages, rated the questions, and wrote the code and the drafts.',
+ repo:'Code and data on GitHub',
+ steps:{
+  listen:['Listen','What people already say',
+   `We start from what people wrote: ${D.messages} public messages, from ${D.people} people.`,
+   'An answer nobody needs is one more thing to look after.',
+   'Every answer starts from what people really wrote, and not from what we imagine.'],
+  group:['Group','The same doubt in other words',
+   'We search by meaning, and not only by words.',
+   'Two people can have the same doubt and not share a single word.',
+   'Fewer people are left out of the count.'],
+  weigh:['Weigh','How much it hurts not to know',
+   'Each question gets two numbers: how much it hurts, and how often it happens. If one is zero, the score is zero.',
+   'Counting messages would forget the rare problems that do the most damage. Looking only at the damage would chase things that never happen.',
+   'The order has a reason, and anyone can read it and disagree.'],
+  silent:['Find who is missing','The people who never write',
+   'If it is easy to end up in a problem, it counts, even when almost nobody writes about it.',
+   'Leaving a message here takes much more than having a doubt. Someone who only wanted to ask a shop a question may simply close the page.',
+   `${cap(num(lifted.length,'en'))} of the ${num(chosen.length,'en')} answers are here because of this: ${list(lifted.map(q=>`“${q.en}”`),'en')}. Few people write about them, and they are among the ones that hurt most.`],
+  answer:['Answer',`${cap(num(chosen.length,'en'))} short texts`,
+   'We answer only the questions above the line.',
+   'A Help page is easier to use when it stays short.',
+   'Each text says where every part comes from in the TensorPass docs or code, and what the team should confirm before publishing it.'],
+  current:['Keep it current','One change, every page',
+   'Each fact lives in one place, and every page is built from there.',
+   'Copies get out of step, and nobody notices.',
+   'New messages and changes in the Help page are checked every day. The guide says what a person should look at again.']},
+ dots:'Each dot is a message. The dark ones raise one of the 20 questions on our list.',
+ q1:'Are my keys safe?',q2:'Improve user confidence when connecting AI accounts',
+ bars:'Right messages found in the first ten results',words:'By words',meaning:'By meaning',
+ between:'In between',rungs:'The worst thing that can really happen decides the step. Two separate runs of Claude placed each question, without seeing each other or how many people ask. When they differ, the average counts. The dark ones got an answer.',
+ gates:['What it takes to leave a message, and who may stay behind',
+  ['A GitHub account','Someone who only wanted to ask a shop something'],
+  ['One of three forms, with no place for a simple question','Someone who only has a question'],
+  ['For a bug, the version of the package','A visitor, who never sees it'],
+  ['For a bug, steps that show it','Someone who got lost and cannot say how'],
+  ['The version of every AI model that helped','Someone who does not know that models have versions'],
+  ['English: all the messages but one are in it','Someone who does not write it']],
+ mail:'TensorPass also takes questions by email. Only the team can count those, and they would make this picture better.',
+ done:'already on the Help page',said:'What people write',all:'And who never writes',x:'How often →',y:'↑ How much it hurts',line:'From here up, an answer',
+ ask:n=>`${n} ${n===1?'person writes':'people write'} about it.`,score:'Score',from:'Where each part comes from',note:'',
+ loop:[['Something changes','a message or the Help page'],['One table','where each fact lives'],['Every page','this one too']]},
+es:{
+ other:'English',play:'Ver el camino',
+ title:`${cap(num(chosen.length,'es'))} respuestas para la ayuda de TensorPass`,
+ lead:'La gente le pregunta a TensorPass las mismas cosas una y otra vez. Este es el camino desde lo que escribieron hasta las respuestas que más falta les hacen.',
+ hint:'Abre cualquier paso para ver qué decidimos, por qué y qué mejora.',
+ why:'Por qué',better:'Qué mejora',next:'Siguiente paso',
+ credit:'Una contribución independiente, sin revisar por TensorPass. Daniel Martín diseñó el método y aprobó las respuestas. Claude Opus 5.6 clasificó los mensajes, puntuó las preguntas y escribió el código y los borradores.',
+ repo:'Código y datos en GitHub',
+ steps:{
+  listen:['Escuchar','Lo que ya dice la gente',
+   `Partimos de lo que la gente escribió: ${D.messages} mensajes públicos, de ${D.people} personas.`,
+   'Una respuesta que nadie necesita es una cosa más que cuidar.',
+   'Cada respuesta parte de lo que la gente escribió de verdad, y no de lo que imaginamos.'],
+  group:['Agrupar','La misma duda con otras palabras',
+   'Buscamos por el significado, y no solo por las palabras.',
+   'Dos personas pueden tener la misma duda sin compartir una sola palabra.',
+   'Se queda menos gente fuera de la cuenta.'],
+  weigh:['Pesar','Cuánto duele no saberlo',
+   'Cada pregunta tiene dos números: cuánto duele y cuántas veces pasa. Si uno es cero, la nota es cero.',
+   'Contar mensajes olvidaría los problemas raros que más daño hacen. Mirar solo el daño perseguiría cosas que nunca pasan.',
+   'El orden tiene una razón, y cualquiera puede leerla y no estar de acuerdo.'],
+  silent:['Buscar a quien falta','La gente que nunca escribe',
+   'Si es fácil acabar en un problema, cuenta, aunque casi nadie escriba sobre él.',
+   'Dejar un mensaje aquí pide mucho más que tener una duda. Quien solo quería preguntarle algo a una tienda puede que cierre la página y ya está.',
+   `${cap(num(lifted.length,'es'))} de las ${num(chosen.length,'es')} respuestas están aquí por esto: ${list(lifted.map(q=>`«${q.es}»`),'es')}. Poca gente escribe sobre ellas, y están entre las que más duelen.`],
+  answer:['Responder',`${cap(num(chosen.length,'es'))} textos cortos`,
+   'Respondemos solo las preguntas que pasan la línea.',
+   'Una página de ayuda se usa mejor si es corta.',
+   'Cada texto dice de dónde sale cada parte, en los documentos o el código de TensorPass, y qué debería confirmar el equipo antes de publicarlo.'],
+  current:['Mantener al día','Un cambio, todas las páginas',
+   'Cada dato vive en un solo sitio, y todas las páginas se construyen desde ahí.',
+   'Las copias se desajustan sin que nadie lo note.',
+   'Cada día se miran los mensajes nuevos y los cambios de la ayuda. La guía dice qué debería volver a mirar una persona.']},
+ dots:'Cada punto es un mensaje. Los oscuros traen una de las 20 preguntas de nuestra lista.',
+ q1:'¿Están seguras mis claves?',q2:'Mejorar la confianza del usuario al conectar cuentas de IA',
+ bars:'Mensajes acertados entre los diez primeros resultados',words:'Por palabras',meaning:'Por significado',
+ between:'Entre los dos',rungs:'Lo peor que puede pasar de verdad decide el escalón. Dos ejecuciones separadas de Claude colocaron cada pregunta, sin verse entre ellas ni saber cuánta gente la hace. Si no coinciden, cuenta la media. Las oscuras tienen respuesta.',
+ gates:['Qué hace falta para dejar un mensaje, y quién puede quedarse fuera',
+  ['Una cuenta de GitHub','Quien solo quería preguntarle algo a una tienda'],
+  ['Uno de tres formularios, sin sitio para una simple pregunta','Quien solo tiene una pregunta'],
+  ['Para un fallo, la versión del paquete','Un visitante, que nunca la ve'],
+  ['Para un fallo, pasos que lo enseñen','Quien se perdió y no sabe decir cómo'],
+  ['La versión de cada modelo de IA que ayudó','Quien no sabe que los modelos tienen versiones'],
+  ['Inglés: todos los mensajes menos uno están en ese idioma','Quien no lo escribe']],
+ mail:'TensorPass también atiende por correo. Esos mensajes solo los puede contar el equipo, y mejorarían este dibujo.',
+ done:'ya está en la ayuda',said:'Lo que la gente escribe',all:'Y quien nunca escribe',x:'Cuántas veces →',y:'↑ Cuánto duele',line:'De aquí hacia arriba, respuesta',
+ ask:n=>`${n} ${n===1?'persona escribe':'personas escriben'} sobre esto.`,score:'Nota',from:'De dónde sale cada parte',note:'Los textos están en inglés, que es como irían en la página de ayuda.',
+ loop:[['Algo cambia','un mensaje o la ayuda'],['Una sola tabla','donde vive cada dato'],['Todas las páginas','esta también']]}};
+
+const ICON={
+ listen:'<g fill="currentColor"><circle cx="9" cy="10" r="4"/><circle cx="24" cy="10" r="4" opacity=".4"/><circle cx="39" cy="10" r="4" opacity=".4"/><circle cx="9" cy="24" r="4" opacity=".4"/><circle cx="24" cy="24" r="4"/><circle cx="39" cy="24" r="4"/><circle cx="9" cy="38" r="4" opacity=".4"/><circle cx="24" cy="38" r="4" opacity=".4"/><circle cx="39" cy="38" r="4"/></g>',
+ group:'<g fill="currentColor"><circle cx="13" cy="13" r="4"/><circle cx="22" cy="17" r="4"/><circle cx="14" cy="23" r="4"/><circle cx="35" cy="28" r="4"/><circle cx="28" cy="36" r="4"/><circle cx="38" cy="38" r="4"/></g><g fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="16" cy="17.500" r="14"/><circle cx="34" cy="34" r="12.500"/></g>',
+ weigh:'<path d="M7 41h10V31H7zM19 41h10V20H19zM31 41h10V7H31z" fill="currentColor"/>',
+ silent:'<path d="M24 5v38" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="11" cy="24" r="6" fill="currentColor"/><circle cx="37" cy="24" r="6" fill="none" stroke="currentColor" stroke-width="2.500" stroke-dasharray="4 3.500"/>',
+ answer:'<path d="M8 8h32a3 3 0 013 3v20a3 3 0 01-3 3H22l-9 8v-8H8a3 3 0 01-3-3V11a3 3 0 013-3z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M13 17h22M13 25h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+ current:'<path d="M40 24a16 16 0 11-5-11.600" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M36.500 4v9.500H27" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="24" r="4.500" fill="currentColor"/>'};
+const KEYS=Object.keys(ICON),$=(s,r=document)=>r.querySelector(s);
+let lang=new URLSearchParams(location.search).get('lang')==='es'?'es':'en',open=KEYS.includes(location.hash.slice(1))?location.hash.slice(1):'listen',all=true;
+
+const DRAW={
+ listen(el,t){
+  const w=el.clientWidth,cols=w>520?44:32,p=w/cols,rows=Math.ceil(D.marks.length/cols);
+  el.innerHTML=`<svg class="dots" viewBox="0 0 ${w} ${(rows*p).toFixed(1)}" role="img" aria-label="${t.dots}">`+[...D.marks].map((m,i)=>`<circle cx="${((i%cols+.5)*p).toFixed(1)}" cy="${((Math.floor(i/cols)+.5)*p).toFixed(1)}" r="${(p*.33).toFixed(1)}"${m==='1'?` class="on" style="--k:${i}"`:''}/>`).join('')+`</svg><p class="cap">${t.dots}</p>`},
+ group(el,t){
+  const bar=(n,v,c)=>`<div class="bar ${c}"><span>${n}</span><div style="padding-right:4em"><i style="--v:${v}"><span>${v} %</span></i></div></div>`;
+  el.innerHTML=`<div class="quotes"><div class="quote">${t.q1}</div><div class="quote">${t.q2}</div></div><p class="cap" style="margin:0">${t.bars}</p>${bar(t.meaning,D.meaning,'good')}${bar(t.words,D.words,'')}`},
+ weigh(el,t){
+  const names=Object.fromEntries(D.steps.map(s=>[s[0],s[lang==='es'?2:1]])),levels=[...new Set([...D.steps.map(s=>s[0]),...D.questions.map(q=>q.pain)])].sort((a,b)=>b-a);
+  el.innerHTML='<div class="rungs">'+levels.map(v=>`<div class="rung"><b>${v}</b><span>${names[v]||`<em>${t.between}</em>`}</span><div class="chips">${D.questions.filter(q=>q.pain===v).sort((a,b)=>b.chosen-a.chosen).map(q=>`<span class="chip${q.chosen?' in':''}">${q[lang]}</span>`).join('')}</div></div>`).join('')+`</div><p class="cap">${t.rungs}</p>`},
+ silent(el,t){
+  let m=$('.more',el.parentNode);if(!m){m=document.createElement('div');m.className='more';el.after(m)}
+  m.innerHTML=`<h3>${t.gates[0]}</h3><ul class="gates">${t.gates.slice(1).map(g=>`<li><b>${g[0]}</b><span>${g[1]}</span></li>`).join('')}</ul><p class="cap" style="margin-top:26px">${t.mail}</p>`;
+  el.innerHTML=`<div class="switch"><button data-all="0">${t.said}</button><button data-all="1">${t.all}</button></div><div class="chart"></div>`;
+  const box=$('.chart',el),W=box.clientWidth,H=Math.min(410,W*.95),L=10,R=14,Tp=34,B=30,x=v=>L+(W-L-R)*v/10,y=v=>H-B-(H-Tp-B)*v/10,c2=D.cut*D.cut;
+  let s=`<svg class="plot" viewBox="0 0 ${W} ${H}" role="img" aria-label="${t.y}, ${t.x}">`;
+  s+=`<path d="M${x(0)} ${y(0)}H${x(10)}M${x(0)} ${y(0)}V${y(10)}" stroke="var(--line)" stroke-width="2" fill="none"/>`;
+  let d='';for(let v=c2/10;v<=10.001;v+=.125)d+=(d?'L':'M')+x(v).toFixed(1)+' '+y(c2/v).toFixed(1);
+  s+=`<path d="${d}L${x(10)} ${y(10)}Z" fill="var(--teal-bg)"/><path d="${d}" fill="none" stroke="var(--teal)" stroke-width="2"/>`;
+  s+=`<text x="${x(10)}" y="${H-8}" text-anchor="end">${t.x}</text><text x="${x(0)-4}" y="14">${t.y}</text><text x="${x(10)}" y="14" text-anchor="end" style="fill:var(--teal);font-weight:600">${t.line}</text>`;
+  // Questions in the same place stand side by side.
+  const row={};for(const q of [...D.questions].sort((a,b)=>a.often-b.often||a.chosen-b.chosen)){const v=Math.max(x(q.often),(row[q.pain]??-99)+15);q.dx=v-x(q.often);row[q.pain]=v}
+  for(const q of [...D.questions].sort((a,b)=>a.chosen-b.chosen)){
+   const up=lifted.includes(q),len=q[lang].length*6.4,at=x(q.often)+q.dx,right=at+len+14<W;
+   // A label with another question right after it goes below its dot.
+   const under=D.questions.some(o=>o!==q&&o.pain===q.pain&&x(o.often)+o.dx>at&&x(o.often)+o.dx<at+len+24);
+   s+=`<g class="p${up?' up':''}" data-id="${q.id}"><title>${q[lang]}</title><circle r="7.5"/>${q.chosen?`<text x="${under?-8:right?13:-13}" y="${under?25:4.5}" text-anchor="${under||right?'start':'end'}">${q[lang]}</text>`:q.help==='yes'?`<text class="done" y="-15" text-anchor="middle">${t.done}</text>`:''}</g>`}
+  box.innerHTML=s+'</svg>';
+  const put=()=>{for(const g of box.querySelectorAll('.p')){const q=D.questions.find(q=>q.id===g.dataset.id),v=all?q.often:q.told;
+    g.style.transform=`translate(${x(v)+q.dx}px,${y(q.pain)}px)`;g.classList.toggle('in',q.chosen&&Math.sqrt(q.pain*v)>=D.cut-.05)}
+   for(const b of el.querySelectorAll('.switch button'))b.setAttribute('aria-pressed',String((b.dataset.all==='1')===all))};
+  for(const b of el.querySelectorAll('.switch button'))b.onclick=()=>{all=b.dataset.all==='1';put()};
+  all=false;put();setTimeout(()=>{all=true;put()},1600)},
+ answer(el,t){
+  el.innerHTML=D.entries.map(e=>{const q=D.questions.find(q=>q.id===e.id);return`<details name="entry"><summary lang="en">${e.title}</summary><div class="entry"><div lang="en">${e.html}</div><p class="cap">${t.score} ${q.score.toFixed(1).replace('.',lang==='es'?',':'.')}. ${t.ask(q.people)} <a href="https://github.com/epifaneia/help-gaps/blob/main/4-answers/${e.id}.md">${t.from}</a></p></div></details>`}).join('')+(t.note?`<p class="cap">${t.note}</p>`:'')},
+ current(el,t){
+  const c=[230,150],r=92,at=a=>[c[0]+r*Math.cos(a*Math.PI/180),c[1]+r*Math.sin(a*Math.PI/180)],P=[at(-90),at(30),at(150)],[a,b,d]=t.loop;
+  el.innerHTML=`<svg class="loop" viewBox="0 -14 460 284" role="img" aria-label="${t.loop.map(v=>v[0]).join(' → ')}"><circle cx="${c[0]}" cy="${c[1]}" r="${r}" fill="none" stroke="var(--sand)" stroke-width="3"/>
+   ${P.map(p=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="17" fill="var(--teal)"/>`).join('')}
+   <circle r="8" fill="var(--amber)"><animateMotion dur="6s" repeatCount="indefinite" path="M${c[0]} ${c[1]-r}A${r} ${r} 0 1 1 ${c[0]-.01} ${c[1]-r}"/></circle>
+   <text class="t" x="230" y="8">${a[0]}</text><text x="230" y="28">${a[1]}</text>
+   <text class="t" x="352" y="236">${b[0]}</text><text x="352" y="256">${b[1]}</text>
+   <text class="t" x="108" y="236">${d[0]}</text><text x="108" y="256">${d[1]}</text></svg>`}};
+
+function show(k,scroll){
+ open=k;
+ for(const id of KEYS){const on=id===k;$('#b-'+id).setAttribute('aria-expanded',on);$('#'+id+'-panel').hidden=!on}
+ DRAW[k]($('#'+k+'-panel .show'),T[lang]);
+ history.replaceState(null,'','#'+k);
+ if(scroll){const e=$('#b-'+k),r=e.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.6)scrollTo({top:scrollY+r.top-14,behavior:'smooth'})}
+}
+function render(){
+ const t=T[lang];document.documentElement.lang=lang;document.title=t.title;
+ for(const e of document.querySelectorAll('[data-t]'))e.textContent=t[e.dataset.t];
+ $('#lang').textContent=t.other;$('#lang').lang=lang==='es'?'en':'es';
+ $('#flow').innerHTML=KEYS.map((k,i)=>{const s=t.steps[k],n=KEYS[i+1];return`<button class="step" id="b-${k}" aria-controls="${k}-panel"><span class="disc"><svg viewBox="0 0 48 48" aria-hidden="true">${ICON[k]}</svg></span><b>${s[0]}</b><small>${s[1]}</small></button>
+  <section class="panel" id="${k}-panel" aria-labelledby="b-${k}" hidden><div class="say"><h2>${s[2]}</h2><h3>${t.why}</h3><p>${s[3]}</p><h3>${t.better}</h3><p>${s[4]}</p></div>${n?`<button class="next" data-go="${n}">${t.next}: ${t.steps[n][0].toLowerCase()}</button>`:''}<div class="show"></div></section>`}).join('');
+ for(const k of KEYS)$('#b-'+k).onclick=()=>show(k,innerWidth<=860);
+ for(const b of document.querySelectorAll('.next'))b.onclick=()=>{show(b.dataset.go,true);$('#b-'+b.dataset.go).focus({preventScroll:true})};
+ show(open)}
+$('#lang').onclick=()=>{lang=lang==='es'?'en':'es';const u=new URL(location);lang==='es'?u.searchParams.set('lang','es'):u.searchParams.delete('lang');history.replaceState(null,'',u);render()};
+let last=innerWidth;addEventListener('resize',()=>{if(innerWidth!==last){last=innerWidth;DRAW[open]($('#'+open+'-panel .show'),T[lang])}});
+if(D.video){
+ const f=document.createElement('div');f.className='film';
+ f.innerHTML='<video preload="none" poster="flow.jpg" playsinline><source src="flow.mp4" type="video/mp4"><track kind="subtitles" src="flow.en.vtt" srclang="en" label="English"><track kind="subtitles" src="flow.es.vtt" srclang="es" label="Español"></video><button data-t="play"></button>';
+ $('#hero').classList.remove('plain');$('#hero').append(f);const v=$('video',f);
+ $('button',f).onclick=e=>{e.target.remove();v.controls=true;for(const k of v.textTracks)k.mode=k.language===lang?'showing':'disabled';v.play();v.focus()}}
+render();
+</script>
+</body>
+</html>

@@ -15,11 +15,11 @@ If you have none of these, you can pick a TensorPass plan, from US$5 a month. AI
 ## Why this one
 
 <!-- BEGIN why -->
-**13 people** raise it and its **harm is 3**: number 4 of 7.
+**Score 5.5 out of 10**, number 5 of 5.
 
-- **Can the person end up with no answer at all?** A free Claude account goes through its sign in and does not connect ([#592](https://github.com/tensorpass/aiconnect/issues/592)).
-- **Can they pay or spend more than they need to?** Someone may buy a plan when a free ChatGPT account would do.
-- **Does a page or a screen tell them something else today?** One visitor reports that a free Claude plan works ([#680](https://github.com/tensorpass/aiconnect/issues/680)), and the wallet says that Claude needs a paid one ([#592](https://github.com/tensorpass/aiconnect/issues/592)).
+- **Pain 6** (6, money). They may buy a monthly plan although free ChatGPT works (help.txt); the screen speaks of "the AI plan you already pay for" (pickerMessages.ts).
+- **Complaints 5.0.** 13 people raise it.
+- **In the way:** "Continue with TensorPass" comes first and needs no AI plan for 5 answers a week (README.txt, webAccountMessages.ts).
 
 <details><summary>The 13 messages</summary>
 

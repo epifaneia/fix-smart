@@ -1,0 +1,1519 @@
+{
+ "cut": 5,
+ "person": "Anyone who uses normal websites, of every kind: some know about technology, many do not, and some have never heard of an extension or a recovery phrase. For the group 'site owner': anyone who has a website, a developer or a shopkeeper whose site somebody else built.",
+ "pain": {
+  "ask": "What is the worst thing that can really happen to this person here if they do not know the answer? Start at 10 and go down. Stop at the first step that is true.",
+  "steps": [
+   {
+    "level": 10,
+    "name": "No way back",
+    "true_when": "They are locked out of something of theirs for good, and nobody can open it again, not even TensorPass.",
+    "name_es": "Sin vuelta atrás"
+   },
+   {
+    "level": 8,
+    "name": "Someone else gets in",
+    "true_when": "Another party can use their account, or gets something private that they did not mean to share, and they do not know it. Writing in a chat of the site and the site being able to read it does not count.",
+    "name_es": "Entra otra persona"
+   },
+   {
+    "level": 6,
+    "name": "Money",
+    "true_when": "They pay, or use up a plan or credit they pay for, without needing to. One more answer does not count: it has to be an amount they would notice.",
+    "name_es": "Dinero"
+   },
+   {
+    "level": 4,
+    "name": "Stuck",
+    "true_when": "They cannot get what they came for, and cannot get out of it without another person's help.",
+    "name_es": "Atasco"
+   },
+   {
+    "level": 2,
+    "name": "Setback",
+    "true_when": "They lose time or have to do something again, and can go on by themselves.",
+    "name_es": "Contratiempo"
+   },
+   {
+    "level": 0,
+    "name": "Nothing",
+    "true_when": "They only stay with a doubt. Nothing changes for them.",
+    "name_es": "Nada"
+   }
+  ]
+ },
+ "obstacles": [
+  {
+   "key": "detour",
+   "ask": "Do they have to leave the normal way of using it, or choose something unusual?",
+   "no_when": "It is on the way of normal use."
+  },
+  {
+   "key": "easier_way",
+   "ask": "Is there a simpler and more visible way to the same goal, which most people would take instead?",
+   "no_when": "There is no other way, or it is harder to see. If yes, name it."
+  },
+  {
+   "key": "coincidence",
+   "ask": "Do two or more separate things have to happen together?",
+   "no_when": "One thing is enough. If yes, name them."
+  },
+  {
+   "key": "uncommon",
+   "ask": "Does it need a device, a provider or a kind of account that most people of the group do not have?",
+   "no_when": "Common devices and accounts are enough."
+  },
+  {
+   "key": "warned",
+   "ask": "Does the screen warn them clearly, before it happens, in words that most people understand?",
+   "no_when": "There is no warning, or it comes too late, or it is technical. If yes, quote it."
+  },
+  {
+   "key": "odd_mistake",
+   "ask": "Does it need a mistake that few people make?",
+   "no_when": "No mistake is needed, or it is an everyday one: forgetting, not reading, mixing up two similar things."
+  }
+ ],
+ "answers": {
+  "free-answers": {
+   "pain": [
+    {
+     "level": 6,
+     "why": "After the week's answers the chat offers only monthly plans, although a free ChatGPT account in the wallet works (README.txt, help.txt)."
+    },
+    {
+     "level": 2,
+     "why": "They run out sooner than expected, and must sign in or wait to go on (#1744, webAccountMessages.ts)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "Every visitor without a wallet starts with these answers (docs_quickstart_site-key.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Asking questions is the normal use (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "Typing in the chat is already the simplest way (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Free answers are the simplest way there is, so most people start with them (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Three questions within 24 hours are enough (docs_quickstart_site-key.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Asking three questions is enough (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "No account and no special device is needed (docs_quickstart_site-key.txt)."
+    },
+    {
+     "yes": false,
+     "why": "No device or account is needed (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": true,
+     "why": "\"1 free answer left on this site\" shows before they run out (webAccountMessages.ts)."
+    },
+    {
+     "yes": true,
+     "why": "webAccountMessages.ts shows the count: \"1 free answer left on this site\"."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "Asking one more question is no mistake (docs_quickstart_site-key.txt)."
+    },
+    {
+     "yes": false,
+     "why": "No mistake is needed (#1744)."
+    }
+   ]
+  },
+  "free-privacy": {
+   "pain": [
+    {
+     "level": 8,
+     "why": "What they write goes through TensorPass to an unnamed AI provider, which may train its models on it (privacy.txt, docs_security.txt)."
+    },
+    {
+     "level": 8,
+     "why": "A provider that is not named can train on something private, and after a TensorPass sign in no line says so (privacy.txt, webAccountMessages.ts)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "Free answers are what a visitor without a wallet gets first (docs_quickstart_site-key.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Free answers are the first thing a visitor without an account gets (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "Using an own account is another way, but it needs a sign in or an install (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Using another provider needs an install or a sign in, which is harder (docs_security.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "One free question is enough (docs_security.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Writing something private in one free question is enough (privacy.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "No account and no special device is needed (docs_quickstart_site-key.txt)."
+    },
+    {
+     "yes": false,
+     "why": "No device or account is needed (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": true,
+     "why": "\"Free AI models write the answers, and their providers may use your question for training.\" (webAccountMessages.ts)."
+    },
+    {
+     "yes": true,
+     "why": "webAccountMessages.ts, before the first question: \"their providers may use your question for training.\""
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "They ask as the chat invites them to (webAccountMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "No mistake is needed, or only not reading the line (webAccountMessages.ts)."
+    }
+   ]
+  },
+  "nothing-to-install": {
+   "pain": [
+    {
+     "level": 6,
+     "why": "They may pay for credits or a TensorPass plan on the page; the ChatGPT plan they have works only in the wallet (docs_providers_web-accounts.txt)."
+    },
+    {
+     "level": 2,
+     "why": "They may install the extension without needing it, or lose time deciding (#1648)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "Every visitor without the wallet meets this choice (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "An install step or a sign in is on the way of every new visitor (README.txt)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "Both ways stand on the same card, so the choice cannot be missed (webAccountMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "Free answers come first on some sites, but the same choice appears when they end (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Coming without the wallet is enough (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Not having the wallet is enough (README.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "It happens in every browser (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "It happens in any browser (docs_providers_web-accounts.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The card does not say which way costs what (webAccountMessages.ts, pickerMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "The screen shows both ways but never says that installing is optional (pickerMessages.ts, webAccountMessages.ts)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "No mistake is needed (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "No mistake is needed (#348)."
+    }
+   ]
+  },
+  "which-plan": {
+   "pain": [
+    {
+     "level": 6,
+     "why": "They may buy a monthly plan although free ChatGPT works (help.txt); the screen speaks of \"the AI plan you already pay for\" (pickerMessages.ts)."
+    },
+    {
+     "level": 6,
+     "why": "The screen speaks of \"the AI plan you already pay for\"; they may buy one although free ChatGPT works (pickerMessages.ts, docs_providers_chatgpt.txt)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "The connect window asks for a ChatGPT, Claude or Gemini plan (pickerMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "The connect step asks for a plan on the normal way (pickerMessages.ts)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": true,
+     "why": "\"Continue with TensorPass\" comes first and needs no AI plan for 5 answers a week (README.txt, webAccountMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "Trying the free account is simple, but no text of the connect window says it works (pickerMessages.ts)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Reading the connect window is enough to be in doubt (pickerMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "Having a free account and reading the screen is one single step (pickerMessages.ts)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "Anyone can create a free ChatGPT account while signing in (help.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Free ChatGPT accounts are common (docs_providers_chatgpt.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The window does not say whether a free account works (pickerMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "The connect window does not say that a free account can work (pickerMessages.ts)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "They read the words as they are written (pickerMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "Believing what the screen suggests is not an odd mistake (pickerMessages.ts)."
+    }
+   ]
+  },
+  "chatgpt-code": {
+   "pain": [
+    {
+     "level": 4,
+     "why": "Continue stayed disabled even after the setting was turned on, so ChatGPT did not connect (#956)."
+    },
+    {
+     "level": 4,
+     "why": "Continue stayed disabled even after a visitor turned the setting on, so ChatGPT was not connected (#956)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "ChatGPT is the first account the wallet lists (docs_providers.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Connecting ChatGPT is a normal step of the wallet (help.txt)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "The code is the only way to connect a ChatGPT plan (docs_providers_chatgpt.txt)."
+    },
+    {
+     "yes": false,
+     "why": "For someone who wants their ChatGPT plan, the other way is an API key, which is harder (docs_providers.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Choosing ChatGPT is enough; the setting was off on new and old accounts (docs_providers_chatgpt.txt)."
+    },
+    {
+     "yes": false,
+     "why": "The ChatGPT setting being off is enough, and off is reported as the default (#911)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "ChatGPT is a common account, paid or free (docs_providers_chatgpt.txt)."
+    },
+    {
+     "yes": false,
+     "why": "ChatGPT is a common account, and a free one meets it too (#660)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The person learned of the setting only from OpenAI's error (#660)."
+    },
+    {
+     "yes": false,
+     "why": "help.txt explains it, but the visitor first learns of it from OpenAI's error (#660)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "They follow the sign in as shown (#911)."
+    },
+    {
+     "yes": false,
+     "why": "They follow the wallet's steps as shown (#911)."
+    }
+   ]
+  },
+  "iphone": {
+   "pain": [
+    {
+     "level": 4,
+     "why": "On an iPhone that stays below iOS 27.2 the app cannot be installed at all (#711, download.txt)."
+    },
+    {
+     "level": 4,
+     "why": "Below iOS 27.2 the app offered cannot be installed, so their own ChatGPT or Claude plan cannot answer there (#711, docs_providers_web-accounts.txt)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "On an iPhone the chat itself offers the app (docs_phones.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Opening a site on an iPhone and using its chat is normal use (#711)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": true,
+     "why": "\"Continue with TensorPass\" comes first and needs no app (README.txt, webAccountMessages.ts)."
+    },
+    {
+     "yes": true,
+     "why": "Free answers, then \"Continue with TensorPass\" on the page, with no app (docs_quickstart_site-key.txt, webAccountMessages.ts)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "An iPhone below iOS 27.2 is enough (#711)."
+    },
+    {
+     "yes": false,
+     "why": "Having an iPhone whose system is older than the app asks is enough (#711)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "iPhones, Safari and Chrome are common (docs_phones.txt)."
+    },
+    {
+     "yes": false,
+     "why": "iPhones and iPads are common devices, and the app is on their App Store (download.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The step offers the app and does not mention the iOS version (pickerMessages.ts, #711)."
+    },
+    {
+     "yes": false,
+     "why": "The step does not name the iOS version; the App Store does, later (#711)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "They only tap the button offered (#711, #1857)."
+    },
+    {
+     "yes": false,
+     "why": "They tap the button the screen offers (#711)."
+    }
+   ]
+  },
+  "android": {
+   "pain": [
+    {
+     "level": 2,
+     "why": "They install the app, or undo a Block with the steps shown, and go on (pickerMessages.ts)."
+    },
+    {
+     "level": 2,
+     "why": "After tapping Block they must change a setting, and the screen gives the steps (pickerMessages.ts)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "On Android the chat itself offers \"Use TensorPass\" (docs_phones.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Opening a site in Chrome on the phone is normal use (docs_phones.txt)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": true,
+     "why": "\"Continue with TensorPass\" comes first and needs no app (README.txt, webAccountMessages.ts)."
+    },
+    {
+     "yes": true,
+     "why": "Free answers, then \"Continue with TensorPass\" on the page, with no app (docs_quickstart_site-key.txt, webAccountMessages.ts)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Opening the chat on the phone is enough (docs_phones.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Tapping Block once is enough (docs_phones.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "Android phones and Chrome are common (docs_phones.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Android phones with Chrome are common (#1514)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": true,
+     "why": "\"When the browser asks to let this site access other apps and services on this device, tap Allow.\" (pickerMessages.ts)."
+    },
+    {
+     "yes": true,
+     "why": "pickerMessages.ts: \"When the browser asks to let this site access other apps and services on this device, tap Allow.\""
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "Tapping Block without reading is an everyday slip (docs_phones.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Tapping Block without reading is an everyday mistake (docs_phones.txt)."
+    }
+   ]
+  },
+  "signed-out": {
+   "pain": [
+    {
+     "level": 2,
+     "why": "They unlock, sign in again or reload, and can go on by themselves (failures_en.ts)."
+    },
+    {
+     "level": 2,
+     "why": "They have to unlock, reload or connect again before the chat answers (#683, failures_en.ts)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "The wallet locks by itself after 30 minutes, and sites then show as not connected (docs_security.txt)."
+    },
+    {
+     "yes": false,
+     "why": "The wallet locks by itself during normal use (docs_security.txt)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "Unlocking or signing in again is the way the screen names (failures_en.ts)."
+    },
+    {
+     "yes": false,
+     "why": "No simpler way avoids it: a locked wallet reads as not connected on every site (docs_security.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "A locked wallet is enough, and so is an ended sign in (docs_security.txt, failures_en.ts)."
+    },
+    {
+     "yes": false,
+     "why": "One thing is enough: a lock, a wallet update or an ended sign in (docs_security.txt, help.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "It can happen in any browser with the wallet, whatever account they use (docs_security.txt)."
+    },
+    {
+     "yes": false,
+     "why": "It happens with any account in the wallet (docs_security.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The message comes once the site has lost the wallet (failures_en.ts)."
+    },
+    {
+     "yes": false,
+     "why": "No source shows a warning before the lock or the update (docs_security.txt, help.txt)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "Leaving the wallet locked is everyday forgetting (docs_security.txt)."
+    },
+    {
+     "yes": false,
+     "why": "No mistake is needed (help.txt)."
+    }
+   ]
+  },
+  "not-answering": {
+   "pain": [
+    {
+     "level": 4,
+     "why": "Repeated tries and a new chat failed too, and only TensorPass could repair it (#1347)."
+    },
+    {
+     "level": 4,
+     "why": "The error came back after every try; only whoever runs the service can repair it (#1347)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "They tap a suggested question in the chat (#1656)."
+    },
+    {
+     "yes": false,
+     "why": "They pressed the question the chat suggested (#1656)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "The message shows no other way when the free answers fail (failures_en.ts, #1347)."
+    },
+    {
+     "yes": false,
+     "why": "Using their own account is another way, but it asks for a sign in or an install (README.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "One service failing is enough (failures_en.ts)."
+    },
+    {
+     "yes": false,
+     "why": "One failure of the service or the provider is enough (docs_protocol_wallet-provider.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "It happened on an ordinary phone and on a public site (#1656, #1347)."
+    },
+    {
+     "yes": false,
+     "why": "It came on a computer and on an Android phone without an account (#1347, #1656)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The chat still showed \"3 free answers left on this site\" (#1656)."
+    },
+    {
+     "yes": false,
+     "why": "The chat still showed 3 free answers left when it failed (#1656)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "No mistake is needed (#1347)."
+    },
+    {
+     "yes": false,
+     "why": "No mistake is needed (#1656)."
+    }
+   ]
+  },
+  "question-lost": {
+   "pain": [
+    {
+     "level": 2,
+     "why": "After a reload the question was gone, and they have to type it again (#1450)."
+    },
+    {
+     "level": 2,
+     "why": "After a reload the question is gone and they type it again (#1450)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "The chat invites a question before any account is connected (#470)."
+    },
+    {
+     "yes": false,
+     "why": "The screen lets them ask first and connect after (#470)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "Typing the question first is the most visible thing to do (#470)."
+    },
+    {
+     "yes": false,
+     "why": "Asking first is the most visible way, since the question box is already open (#470)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Asking before connecting is enough to be in doubt (#470, #679)."
+    },
+    {
+     "yes": true,
+     "why": "Two things: a question waiting for the connection, and a reload or a change to the app (#1450, docs_phones.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "It does not depend on the browser or the account (#679, #1450)."
+    },
+    {
+     "yes": false,
+     "why": "It happened in Chrome with a ChatGPT account (#1450)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The screen says \"Your question is ready.\" and nothing about losing it (moduleMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "The screen says the question is ready, not that a reload loses it (moduleMessages.ts, #1450)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "They ask as the chat invites them to (#470)."
+    },
+    {
+     "yes": false,
+     "why": "Reloading a page while waiting is an everyday act (#1450)."
+    }
+   ]
+  },
+  "chat-lost": {
+   "pain": [
+    {
+     "level": 2,
+     "why": "They have to ask again; the conversation is gone, but the chat goes on answering (docs_modules.txt, #241)."
+    },
+    {
+     "level": 2,
+     "why": "The chat or the text being typed is gone, and they ask or type it again (#1411, docs_modules.txt)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "Closing the tab and coming back later is normal use (docs_modules.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Following a link, reloading or coming back later is normal use (#241)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "No saved list of conversations is offered (moduleMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "There is one chat, and no other way to keep the conversation (docs_modules.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Closing the tab is enough (docs_modules.txt)."
+    },
+    {
+     "yes": false,
+     "why": "One thing is enough: leaving the page with text unsent, or closing the tab (#1411, docs_modules.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "It does not depend on the browser or the account (docs_modules.txt)."
+    },
+    {
+     "yes": false,
+     "why": "It happens on a phone and on a computer (#1411)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "No text says that the conversation ends with the tab (moduleMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "Nothing warns them before the text is lost (#1411)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "Closing a tab or following a link is no mistake (#1411)."
+    },
+    {
+     "yes": false,
+     "why": "No mistake is needed: they open the link the chat gave (#1411)."
+    }
+   ]
+  },
+  "question-refused": {
+   "pain": [
+    {
+     "level": 2,
+     "why": "They have to ask again in other words, which worked; one lost answer is no amount they would notice (#1872)."
+    },
+    {
+     "level": 4,
+     "why": "When the answer needs an address the owner did not list, no wording helps until the owner adds it (#1747)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "They ask an ordinary question in the chat (#1872)."
+    },
+    {
+     "yes": false,
+     "why": "They ask an ordinary question about the site (#1872)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "The chat is where they ask, and no other way is shown (#1872)."
+    },
+    {
+     "yes": false,
+     "why": "Asking the chat is the way they were offered; rewording comes after the refusal (#1872)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "One answer that trips the guard is enough, such as an email address in bold (#1783)."
+    },
+    {
+     "yes": false,
+     "why": "One question whose answer trips the guard is enough (docs_modules_guards.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "It happened in ordinary Chrome (#1872)."
+    },
+    {
+     "yes": false,
+     "why": "The guards run for every visitor and every account (docs_modules_guards.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The message comes only in place of the answer (moduleMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "The message comes only once the answer is held back (moduleMessages.ts)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "No mistake is needed (#1872, #1783)."
+    },
+    {
+     "yes": false,
+     "why": "No mistake is needed (#1872)."
+    }
+   ]
+  },
+  "remove-account": {
+   "pain": [
+    {
+     "level": 8,
+     "why": "After an account is removed, its sites go on with the remaining default account, and no message says so (docs_security.txt, failures_en.ts)."
+    },
+    {
+     "level": 8,
+     "why": "The site moves to the account that remains and can go on using it without them knowing (docs_security.txt)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": true,
+     "why": "Asking questions never needs it; they must open the wallet and remove something (help.txt)."
+    },
+    {
+     "yes": true,
+     "why": "Removing an account is a rare choice, outside the normal use of a chat (docs_security.txt)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": true,
+     "why": "Switching the site off, which the connect window and the Help page both name (pickerMessages.ts, help.txt)."
+    },
+    {
+     "yes": true,
+     "why": "To stop a site, the visible way is Switch off in the side panel (help.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Removing one account or one site is enough to be here (help.txt)."
+    },
+    {
+     "yes": true,
+     "why": "Two things: they remove an account, and the wallet holds another one that the site moves to (docs_security.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "Any connected account can be removed (docs_providers.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Any of the supported accounts is enough (docs_providers.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "No text warns that the sites move to another account (failures_en.ts, pickerMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "No source shows a warning that the site moves to another account (docs_security.txt)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "Mixing up removing an account and switching a site off is an everyday slip (help.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Mixing up removing an account and switching off a site is an everyday mistake (docs_security.txt)."
+    }
+   ]
+  },
+  "forgot-password": {
+   "pain": [
+    {
+     "level": 10,
+     "why": "Without the password and the 12 words, nobody can open the wallet again, not even TensorPass (help.txt)."
+    },
+    {
+     "level": 10,
+     "why": "Without the 12 words nobody can open the wallet: \"we have no means to restore your wallet\" (help.txt)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "The wallet locks by itself and asks for the password in normal use (docs_security.txt)."
+    },
+    {
+     "yes": false,
+     "why": "The wallet asks for the password after each lock, 30 minutes by default (docs_security.txt)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "The 12 words are the only other way in (help.txt)."
+    },
+    {
+     "yes": false,
+     "why": "The 12 words are the only way back in (help.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Forgetting the password is enough for anyone who never opened Settings to see the words (#1563)."
+    },
+    {
+     "yes": true,
+     "why": "Two things: the password is forgotten and the 12 words were not saved (terms.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "Everyone with a wallet has a password (docs_security.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Any wallet has a password and words (docs_security.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The first screen asks for a password and does not say that it cannot be reset (#1563)."
+    },
+    {
+     "yes": false,
+     "why": "The first screen does not say it (#1563); a reminder comes later, but its text is not in the sources (docs_security.txt)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "Forgetting a password is an everyday mistake (help.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Forgetting a password and not saving the words are everyday mistakes (#1563)."
+    }
+   ]
+  },
+  "keys-safe": {
+   "pain": [
+    {
+     "level": 8,
+     "why": "Help says keys stay in the vault, but a site's scripts can read and use a sign in made on its page (help.txt, docs_security.txt)."
+    },
+    {
+     "level": 8,
+     "why": "If they signed in on the site, its scripts can read the sign in and use the account (docs_security.txt)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "The chat itself invites them to sign in or connect an account (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Connecting an account is the normal way of using it (#1827)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "AI Wallet keeps the keys from the site, but it needs an install and stands second (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "AI Wallet protects the sign in better, but it needs an install (docs_security.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "One sign in on the page is enough (docs_providers_web-accounts.txt)."
+    },
+    {
+     "yes": false,
+     "why": "One sign in on the site is enough for its scripts to be able to read it (docs_security.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "A Google account or an email address is enough (docs_providers_tensorpass.txt)."
+    },
+    {
+     "yes": false,
+     "why": "A TensorPass sign in with Google or an email code is enough (docs_providers_tensorpass.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The note about scripts comes after the sign in and is technical (webAccountMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "The line comes after the sign in and speaks of \"scripts\", a technical word (webAccountMessages.ts)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "No mistake is needed; they press the button offered (webAccountMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "No mistake is needed (docs_security.txt)."
+    }
+   ]
+  },
+  "direct-sign-in": {
+   "pain": [
+    {
+     "level": 8,
+     "why": "The site's scripts can read the sign in, and an OpenRouter key works from anywhere until deleted (docs_security.txt)."
+    },
+    {
+     "level": 8,
+     "why": "Any script of the site can read the sign in, and an OpenRouter key can be used from anywhere (docs_security.txt)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "After the free answers, the chat itself invites them to sign in (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "After the free answers, the first button offered is a sign in on the site (README.txt)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "AI Wallet is the other way, but it needs an install and stands second (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "AI Wallet is safer, but it needs an install, so it is not simpler (docs_security.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "One sign in is enough for the site to hold it (docs_providers_web-accounts.txt)."
+    },
+    {
+     "yes": false,
+     "why": "One sign in on the site is enough for its scripts to be able to read it (docs_security.txt)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "A Google account or an email address is enough (docs_providers_tensorpass.txt)."
+    },
+    {
+     "yes": false,
+     "why": "A TensorPass sign in with Google or an email code is enough (docs_providers_tensorpass.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The note comes after the sign in and speaks of the site's scripts (webAccountMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "The line comes after the sign in and speaks of \"scripts\", a technical word (webAccountMessages.ts)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "No mistake is needed; they press the button offered (webAccountMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "They press a button the screen offers (#772)."
+    }
+   ]
+  },
+  "start-here": {
+   "pain": [
+    {
+     "level": 2,
+     "why": "They lose time finding out what it is, and can still ask or read the Help page (help.txt, #1421)."
+    },
+    {
+     "level": 2,
+     "why": "They lose time putting together an explanation that is spread over several pages (#1676, #333)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "Everyone who opens the chat for the first time is here (#1421)."
+    },
+    {
+     "yes": false,
+     "why": "It is the first thing any newcomer meets (#1676)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "No simpler page for newcomers was found, only the Help page (#333, help.txt)."
+    },
+    {
+     "yes": false,
+     "why": "No simpler page is more visible; the Help page is reached from the docs (docs.txt, #333)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Being new is enough (#1676)."
+    },
+    {
+     "yes": false,
+     "why": "Arriving for the first time is enough (#1421)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "It does not depend on a device or an account (#333)."
+    },
+    {
+     "yes": false,
+     "why": "It does not depend on a device or an account (#1676)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The chat says nothing beforehand to a newcomer about what it is (moduleMessages.ts)."
+    },
+    {
+     "yes": false,
+     "why": "There is nothing that warns or guides them at that moment (#1421)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "Being new is no mistake (#1676)."
+    },
+    {
+     "yes": false,
+     "why": "No mistake is needed (#333)."
+    }
+   ]
+  },
+  "site-key": {
+   "pain": [
+    {
+     "level": 4,
+     "why": "The key goes into the site's code or settings; a shopkeeper needs whoever built the site (docs_without-code.txt)."
+    },
+    {
+     "level": 2,
+     "why": "The chat still works, but visitors get no free answers until the owner adds the key (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "Every quickstart asks for the key in its first code block (docs_quickstart_site-key.txt)."
+    },
+    {
+     "yes": false,
+     "why": "The key is part of the normal setup of every site (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "The site owners' page, the agent and the command all lead to the same key (docs_quickstart_site-key.txt)."
+    },
+    {
+     "yes": false,
+     "why": "No other way gives the free answers without a key (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Going live without the key is enough (#1787)."
+    },
+    {
+     "yes": false,
+     "why": "Leaving the key out, or not setting it on the live site, is enough (#1787)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "Any website will do; 45 of 77 live sites had no key (#1787)."
+    },
+    {
+     "yes": false,
+     "why": "It concerns every kind of site (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The only warning on a site without a key is in the browser's console (docs_quickstart_site-key.txt)."
+    },
+    {
+     "yes": false,
+     "why": "The warning is in the browser's console, where most owners never look (docs_quickstart_site-key.txt)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "Forgetting the key on the web host is an everyday slip (#1787)."
+    },
+    {
+     "yes": false,
+     "why": "Forgetting it is common: 45 of 77 live sites had no key (#1787)."
+    }
+   ]
+  },
+  "wordpress": {
+   "pain": [
+    {
+     "level": 4,
+     "why": "There is no ready file, and an owner who is not a developer cannot build it (docs_without-code.txt, #1632)."
+    },
+    {
+     "level": 4,
+     "why": "The plugin file has to be built with developer tools, so an owner who is not a developer needs one (docs_quickstart_wordpress.txt, #1632)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "The plugin is the first way the page gives for WordPress (docs_without-code.txt)."
+    },
+    {
+     "yes": false,
+     "why": "The plugin is the way the docs give to WordPress owners (docs_without-code.txt)."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "Pasting HTML also works, but the page does not offer it for WordPress (docs_without-code.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Pasting two lines in an HTML block is simpler, but the page shows the plugin first (docs_without-code.txt)."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Wanting the plugin is enough (#1632)."
+    },
+    {
+     "yes": false,
+     "why": "Not being a developer is enough (#1632)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "WordPress is a common way to have a site (#1496)."
+    },
+    {
+     "yes": false,
+     "why": "WordPress is a common way to have a site; the docs give it a quickstart of its own (docs_quickstart_wordpress.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": true,
+     "why": "\"The plugin is not in the WordPress plugin directory yet.\" and \"A developer with Node.js 26 or later builds the file\" (docs_without-code.txt)."
+    },
+    {
+     "yes": false,
+     "why": "The quickstart says it with Node.js, npm, bash and zip, which are technical words (docs_quickstart_wordpress.txt)."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "They follow the steps in order (#1632)."
+    },
+    {
+     "yes": false,
+     "why": "They follow the first step of the quickstart (#1632)."
+    }
+   ]
+  },
+  "no-mcp": {
+   "pain": [
+    {
+     "level": 4,
+     "why": "Every question fails; a shopkeeper cannot tell why, and the screen only says to try again (README.txt, failures_en.ts)."
+    },
+    {
+     "level": 4,
+     "why": "Every question on their chat fails, and an owner who did not write the code needs someone to change it (README.txt, #863)."
+    }
+   ],
+   "detour": [
+    {
+     "yes": false,
+     "why": "The first example of the README carries the mcp address (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "Pasting the first snippet of README.txt is the normal way."
+    }
+   ],
+   "easier_way": [
+    {
+     "yes": false,
+     "why": "The example without mcp comes further down, so it is harder to see (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "A snippet without mcp exists, but README.txt shows the one with mcp first."
+    }
+   ],
+   "coincidence": [
+    {
+     "yes": false,
+     "why": "Copying the example to a site with no such server is enough (#863)."
+    },
+    {
+     "yes": false,
+     "why": "Pasting the snippet on a site without that server is enough (#1130)."
+    }
+   ],
+   "uncommon": [
+    {
+     "yes": false,
+     "why": "An ordinary static site is enough (#1130)."
+    },
+    {
+     "yes": false,
+     "why": "Sites without an MCP server are common; a developer has to set one up (docs_without-code.txt)."
+    }
+   ],
+   "warned": [
+    {
+     "yes": false,
+     "why": "The note about leaving mcp out is technical and stands below the code (README.txt)."
+    },
+    {
+     "yes": false,
+     "why": "README.txt warns under the snippet, but with the words \"MCP server\", which many owners do not know."
+    }
+   ],
+   "odd_mistake": [
+    {
+     "yes": false,
+     "why": "Copying an example without reading the note is an everyday slip (#863)."
+    },
+    {
+     "yes": false,
+     "why": "Copying an example as it is, without reading the next line, is an everyday mistake (#863)."
+    }
+   ]
+  }
+ }
+}

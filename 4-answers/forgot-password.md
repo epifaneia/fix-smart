@@ -14,12 +14,11 @@
 ## Why this one
 
 <!-- BEGIN why -->
-**4 people** raise it and its **harm is 5**: number 6 of 7.
+**Score 5.7 out of 10**, number 4 of 5.
 
-- **Can the person end up with no answer at all?** The lock screen takes the password or the 12 words, and nothing else ([#1563](https://github.com/tensorpass/aiconnect/issues/1563)).
-- **Can they lose something they cannot get back?** Without the words, nobody can open that wallet again.
-- **Does a page or a screen tell them something else today?** The Help page says that the wallet opens again with your accounts. In another browser it opens empty ([#1860](https://github.com/tensorpass/aiconnect/issues/1860)).
-- **Does the screen leave them without a next step?** The restore screen does not say where the words are, nor what to do without them ([#1563](https://github.com/tensorpass/aiconnect/issues/1563)).
+- **Pain 10** (10, no way back). Without the password and the 12 words, nobody can open the wallet again, not even TensorPass (help.txt).
+- **Complaints 3.3.** 4 people raise it, which alone would be 1.5. Its floor lifts it: it is easy to end up here.
+- **In the way:** Two things: the password is forgotten and the 12 words were not saved (terms.txt).
 
 <details><summary>The 4 messages</summary>
 

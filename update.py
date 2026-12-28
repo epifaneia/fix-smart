@@ -3,9 +3,10 @@
     python update.py            rebuilds every table, number and chart from the data in the repository (no network)
     python update.py --fetch    first brings the new messages and the current Help page, then rebuilds
 
-What a person edits: 1-research/questions.json, 3-priority/harm.json, and the text of 4-answers/*.md and of the guides.
-What this file writes: the parts between BEGIN and END marks, the chart and the lists. A change by hand there is overwritten.
+What a person edits: 1-research/questions.json, 3-priority/ratings.json, and the text of 4-answers/*.md and of the guides.
+What this file writes: the parts between BEGIN and END marks, the chart, the lists and the data of docs/index.html. A change by hand there is overwritten.
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -94,13 +95,28 @@ def answers_covering():
     return out
 
 
-def why(row, position, total, harm, evidence, covers):
-    keys = harm['yes'].get(row['id'], {})
-    also = [q['question'] for q in covers]
-    lines = [f'**{row["people"]} people** raise it and its **harm is {row["harm"]}**: number {position} of {total}.', '']
-    lines += [f'- **{q["ask"]}** {linked(keys[q["key"]])}' for q in harm['closed_questions'] if q['key'] in keys]
-    if also:
-        lines += ['', 'It also answers: ' + ' '.join(also)]
+def reasons(ratings, question_id):
+    """The step of pain with its reason, and the obstacles. Each reviewer gave a reason: the first one that applies is shown."""
+    answers = ratings['answers'][question_id]
+    name = {s['level']: s['name'] for s in ratings['pain']['steps']}
+    worst = max(answers['pain'], key=lambda a: a['level'])
+    levels = sorted({a['level'] for a in answers['pain']}, reverse=True)
+    step = ' or '.join(f'{level}, {name[level].lower()}' for level in levels)
+    found = [(q['ask'], next(a['why'] for a in answers[q['key']] if a['yes']))
+             for q in ratings['obstacles'] if any(a['yes'] for a in answers[q['key']])]
+    return step, worst['why'], found
+
+
+def why(row, position, total, ratings, evidence, covers):
+    step, reason, found = reasons(ratings, row['id'])
+    lifted = row['floor'] > row['told']
+    lines = [f'**Score {row["score"]:.1f} out of 10**, number {position} of {total}.', '',
+             f'- **Pain {row["pain"]:.0f}** ({step}). {linked(reason)}',
+             f'- **Complaints {row["frequency"]:.1f}.** {row["people"]} people raise it'
+             + (f', which alone would be {row["told"]:.1f}. Its floor lifts it: it is easy to end up here.' if lifted else '.')]
+    lines += [f'- **In the way:** {linked(text)}' for _, text in found]
+    if covers:
+        lines += ['', 'It also answers: ' + ' '.join(q['question'] for q in covers)]
     shown = evidence['questions'][row['id']]['messages']
     lines += ['', f'<details><summary>The {len(shown)} messages</summary>', '',
               '\n'.join(f'- {link(m["number"])} {m["title"]}' for m in shown), '', '</details>']
@@ -108,13 +124,13 @@ def why(row, position, total, harm, evidence, covers):
 
 
 def build():
-    questions, evidence, harm = rank.load()
+    questions, evidence, ratings = rank.load()
     page = c.read_json(c.ROOT / '1-research/help_page.json')
     review = c.read_json(c.ROOT / '1-research/review.json')
     quality = c.read_json(c.ROOT / '2-search/quality.json')
     new = c.read_json(c.ROOT / '2-search/new.json')
     by_id = {q['id']: q for q in questions}
-    rows = rank.ranking(questions, evidence, harm)
+    rows = rank.ranking(questions, evidence, ratings)
     chosen = [r for r in rows if r['answer_it']]
     entry = answers_covering()
     missing = [r['id'] for r in chosen if entry.get(r['id']) != r['id']]
@@ -122,18 +138,13 @@ def build():
     percent = lambda v: f'{v * 100:.0f} %'  # noqa: E731
     count = {k: sum(q['help'] == k for q in questions) for k in HELP_WORD}
 
-    c.write_text(c.ROOT / '3-priority/priority.svg', chart.svg(rows, harm['threshold']))
+    c.write_text(c.ROOT / '3-priority/priority.svg', chart.svg(rows, ratings['cut']))
 
-    signed = lambda part, yes, no: (yes if review[part]['by'] else no).format(**review[part])  # noqa: E731
-    person = ' '.join([
-        'Claude Opus 5.6 sorted the messages, and each one is linked so that anyone can check it.',
-        signed('entries', '{by} approved the entries on {on}.', 'The entries wait for a person to approve them.'),
-        signed('harm', '{by} approved the harm points on {on}.', 'The harm points wait for a person to approve them.')])
-    persona = ' '.join([
-        'Claude Opus 5.6 clasificó los mensajes, y cada uno está enlazado para que cualquiera lo compruebe.',
-        signed('entries', '{by} aprobó las respuestas el {on}.', 'Las respuestas esperan la aprobación de una persona.'),
-        signed('harm', '{by} aprobó los puntos de daño el {on}.',
-               'Los puntos de daño esperan la aprobación de una persona.')])
+    by = review['entries']
+    person = (f'Claude Opus 5.6 sorted the messages, and each one is linked so that anyone can check it. '
+              f'{by["by"]} designed the score and approved the entries on {by["on"]}.')
+    persona = (f'Claude Opus 5.6 clasificó los mensajes, y cada uno está enlazado para que cualquiera lo compruebe. '
+               f'{by["by"]} diseñó la nota y aprobó las respuestas el {by["on"]}.')
     notes = [f'- **{by_id[i["id"]]["label"]}.** {i["reason"]}' for i in changed]
     notes += [f'- **{by_id[i]["label"]}** has no entry in step 4 yet.' for i in missing]
     fresh = len(new['messages'])
@@ -168,49 +179,83 @@ def build():
                [[link(m['number']), m['title'], by_id[m['suggested']]['question'] if m['suggested'] else 'None of them',
                  f'{m["score"]:.2f}'] for m in new['messages']]) if fresh else 'None today.', '']))
 
-    kinds = [f'**{q["ask"]}** {q["points"]} point{"s" if q["points"] > 1 else ""}' for q in harm['closed_questions']]
-    checks = rank.checks(questions, evidence, harm)
+    agree = rank.agreement(ratings)
+    checks = rank.checks(questions, evidence, ratings)
+    names = lambda ids: ', '.join(by_id[i]['label'].lower() for i in ids) or 'none'  # noqa: E731
+    middle = sorted(r['people'] for r in rows)[len(rows) // 2]
     fill(c.ROOT / '3-priority/README.md', {
-        'harm': '\n'.join(f'{k}. {text}' for k, text in enumerate(kinds, 1)),
-        'ranking': table(['Question', 'People', 'Harm', 'People × harm', 'On the Help page?', 'Entry'],
-                         [[r['question'], r['people'], r['harm'], r['score'], HELP_WORD[r['help']],
+        'pain': table(['Pain', 'Step', 'When it applies'],
+                      [[x['level'], x['name'], x['true_when']] for x in ratings['pain']['steps']]),
+        'obstacles': '\n'.join(f'- {q["ask"]}' for q in ratings['obstacles']),
+        'usual': f'With nothing in the way, a question counts at least as much as the middle one of the list, which '
+                 f'{middle} people raise. Every obstacle halves that.',
+        'ranking': table(['Question', 'Score', 'Pain', 'Complaints', 'People', 'Floor', 'On the Help page?', 'Entry'],
+                         [[r['question'], f'**{r["score"]:.1f}**', f'{r["pain"]:.0f}', f'{r["frequency"]:.1f}', r['people'],
+                           f'{r["floor"]:.1f}', HELP_WORD[r['help']],
                            f'[{entry[r["id"]]}](../4-answers/{entry[r["id"]]}.md)' if r['id'] in entry else '']
                           for r in rows]),
-        'checks': table(['If instead…', 'Stay in the first five', 'First'],
-                        [[f'{name[0].upper()}{name[1:]}', f'{v["kept"]} of {v["of"]}'
-                          + (f' (comes in: {", ".join(by_id[i]["label"].lower() for i in v["new"])})' if v['new'] else ''),
-                          by_id[v['first']]['label']] for name, v in checks.items()]),
-        'outside': outside(chosen, rank.first_five(questions, evidence, harm))})
+        'agreement': f'They gave the same pain to {agree["pain_same"]} of the {agree["questions"]} questions, and the same yes '
+                     f'or no to {percent(agree["yes_no"])} of the {agree["pairs"]} obstacles.',
+        'checks': table(['If instead…', 'Entries that stay', 'Out', 'In'],
+                        [[f'{name[0].upper()}{name[1:]}', f'{v["stay"]} of {v["of"]}', names(v['out']), names(v['in'])]
+                         for name, v in checks.items()])})
 
     for position, r in enumerate(chosen, 1):
         if entry.get(r['id']) == r['id']:
             covers = [by_id[i] for i, e in entry.items() if e == r['id'] and i != r['id']]
             fill(c.ROOT / f'4-answers/{r["id"]}.md',
-                 {'why': why(r, position, len(chosen), harm, evidence, covers)})
+                 {'why': why(r, position, len(chosen), ratings, evidence, covers)})
 
     def result(words, base='4-answers/'):
-        return [[k, f'[{title(r["id"])}]({base}{r["id"]}.md)', r['people'], r['harm'], words[r['help']]]
-                for k, r in enumerate(chosen, 1) if r['id'] not in missing]
+        return [[k, f'[{title(r["id"])}]({base}{r["id"]}.md)', f'{r["score"]:.1f}', f'{r["pain"]:.0f}', r['people'],
+                 words[r['help']]] for k, r in enumerate(chosen, 1) if r['id'] not in missing]
     fill(c.ROOT / '4-answers/README.md', {'entries': table(
-        ['', 'Entry', 'People', 'Harm', 'On the Help page today?'], result(HELP_WORD, ''))})
+        ['', 'Entry', 'Score', 'Pain', 'People', 'On the Help page today?'], result(HELP_WORD, ''))})
     fill(c.ROOT / 'README.md', {
-        'result': table(['', 'Entry for the Help page', 'People who ask', 'Harm', 'On the Help page today?'],
+        'result': table(['', 'Entry for the Help page', 'Score', 'Pain', 'People who ask', 'On the Help page today?'],
                         result(HELP_WORD)),
         'state': '\n'.join([state, ''] + notes)})
     fill(c.ROOT / 'README.es.md', {
-        'result': table(['', 'Respuesta (en inglés)', 'Personas que lo preguntan', 'Daño', '¿Está hoy en la ayuda?'],
+        'result': table(['', 'Respuesta (en inglés)', 'Nota', 'Dolor', 'Personas que lo preguntan', '¿Está hoy en la ayuda?'],
                         result(HELP_ES)),
         'state': f'Datos hasta el mensaje {link(evidence["latest"]["number"])}, del {evidence["latest"]["date"]}. {persona}\n\n'
                  f'- Mensajes nuevos por revisar: {fresh}.\n- Cambios de la página de ayuda por comprobar: {len(changed)}.\n'
                  f'- Preguntas elegidas que aún no tienen respuesta: {len(missing)}.'})
+    fill(c.ROOT / 'docs/index.html', {'data': '<script type="application/json" id="data">'
+                                      + page_data(rows, chosen, questions, evidence, ratings, quality) + '</script>'})
     return {'questions': len(questions), 'chosen': len(chosen), 'without entry': missing, 'to check': len(changed), 'new': fresh}
 
 
-def outside(chosen, first):
-    """Entries that are there for what they cost, although few people raise them."""
-    names = [f'{r["label"]} ({r["people"]} people)' for r in chosen if r['id'] not in first]
-    return (f'Entries outside those five: {"; ".join(names)}. They are there for their harm, and not for their number.'
-            if names else 'Every entry is among those five.')
+def html(markdown):
+    """The little Markdown an entry uses, as HTML: paragraphs, lists, bold and links."""
+    text = markdown.replace('&', '&amp;').replace('<', '&lt;')
+    text = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', text)
+    text = re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', r'<a href="\2">\1</a>', text)
+    out = []
+    for part in re.split(r'\n\s*\n', text.strip()):
+        items = [line[2:] for line in part.split('\n') if line.startswith('- ')]
+        out.append('<ul>' + ''.join(f'<li>{i}</li>' for i in items) + '</ul>' if items else f'<p>{part}</p>')
+    return ''.join(out)
+
+
+def entry_text(question_id):
+    text = (c.ROOT / f'4-answers/{question_id}.md').read_text(encoding='utf-8')
+    return re.search(r'## Entry for the Help page\n+(.*?)\n+(?:<!--|## )', text, re.S).group(1)
+
+
+def page_data(rows, chosen, questions, evidence, ratings, quality):
+    """Everything the page draws. The page itself holds only the words that explain it."""
+    spanish = {q['id']: q['label_es'] for q in questions}
+    data = {
+        'messages': evidence['messages'], 'people': evidence['people'], 'marks': evidence['marks'],
+        'words': round(100 * quality['words']['right_in_10']), 'meaning': round(100 * quality['meaning']['right_in_10']),
+        'video': (c.ROOT / 'docs/flow.mp4').exists(),
+        'cut': ratings['cut'], 'steps': [[s['level'], s['name'], s['name_es']] for s in ratings['pain']['steps']],
+        'questions': [{'id': r['id'], 'en': r['label'], 'es': spanish[r['id']], 'help': r['help'], 'people': r['people'],
+                       'pain': r['pain'], 'told': round(r['told'], 2), 'often': round(r['frequency'], 2),
+                       'score': round(r['score'], 1), 'chosen': r['answer_it']} for r in rows],
+        'entries': [{'id': r['id'], 'title': title(r['id']), 'html': html(entry_text(r['id']))} for r in chosen]}
+    return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 
 
 def title(question_id):

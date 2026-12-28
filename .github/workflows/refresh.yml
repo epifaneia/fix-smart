@@ -1,5 +1,5 @@
 # Once a day: bring the new messages and the current Help page, rebuild every page and save what changed.
-# It suggests a question for each new message. It never edits questions.json, harm.json or the text of an answer.
+# It suggests a question for each new message. It never edits questions.json, ratings.json or the text of an answer.
 name: refresh
 
 on:

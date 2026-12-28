@@ -1,6 +1,6 @@
 """The two axes in one picture, written as plain SVG so that the same data always gives the same file.
 
-Harm runs up in bands and people run to the right. Inside a band each question has its own line, so no label is hidden.
+The curve joins every point with the same score. What lies above it gets an answer.
 """
 from html import escape
 
@@ -8,7 +8,7 @@ SURFACE, INK, MUTED, GRID = '#ffffff', '#191919', '#666666', '#e6e6e6'
 # Colour and shape both say what the Help page does, so the picture also reads without colour.
 HELP = {'no': ('#257de0', 'The Help page does not answer it'), 'partly': ('#f47230', 'It answers a part'),
         'yes': ('#00b894', 'It answers it')}
-LEFT, RIGHT, TOP, LINE, GAP, WIDTH = 96, 210, 104, 23, 16, 860
+LEFT, RIGHT, TOP, BOTTOM, WIDTH, HEIGHT = 64, 24, 84, 56, 900, 700
 
 
 def mark(kind, x, y):
@@ -21,48 +21,75 @@ def mark(kind, x, y):
     return f'<rect x="{x - 6:.1f}" y="{y - 6:.1f}" width="12" height="12" {ring}/>'
 
 
-def svg(rows, threshold):
-    top_people = max(r['people'] for r in rows)
-    limit = (top_people // 5 + 1) * 5
-    x = lambda people: LEFT + (WIDTH - LEFT - RIGHT) * people / limit  # noqa: E731
-    text = lambda x_, y_, words, extra='': (f'<text x="{x_:.1f}" y="{y_:.1f}" fill="{INK}" {extra}>'  # noqa: E731
-                                            f'{escape(str(words))}</text>')
-    bands, y = [], TOP
-    for harm in sorted({r['harm'] for r in rows}, reverse=True):
-        inside = sorted((r for r in rows if r['harm'] == harm), key=lambda r: (-r['people'], r['label']))
-        bands.append((harm, y, inside))
-        y += LINE * len(inside) + GAP
-    bottom = y - GAP / 2
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {bottom + 52:.0f}" role="img" '
+def place(points, width_of):
+    """Puts each label where it touches no mark and no other label: right, left, above or below its mark."""
+    boxes = [(x - 9, y - 9, x + 9, y + 9) for x, y, _ in points]
+    out = []
+    for x, y, words in points:
+        w = width_of(words)
+        options = [(x + 13, y + 4.5), (x - w / 2, y - 14), (x - w / 2, y + 23), (x - 13 - w, y + 4.5)]
+        options += [(x + 13, y + 4.5 + d) for d in (12, -12, 18, -18)] + [(x - 13 - w, y + 4.5 + d) for d in (12, -12, 18, -18)]
+
+        def cost(option, order):
+            a, b = option
+            box = (a - 2, b - 12, a + w + 2, b + 4)
+            hits = sum(box[0] < o[2] and o[0] < box[2] and box[1] < o[3] and o[1] < box[3]
+                       for o in boxes if o != (x - 9, y - 9, x + 9, y + 9))
+            outside = box[0] < LEFT or box[2] > WIDTH - 6
+            return (hits + 10 * outside, order)
+        best = min(range(len(options)), key=lambda k: cost(options[k], k))
+        a, b = options[best]
+        boxes.append((a - 2, b - 12, a + w + 2, b + 4))
+        out.append((a, b, words))
+    return out
+
+
+def svg(rows, cut):
+    top_x = min(10, int(max(r['frequency'] for r in rows)) + 1.5)
+    top_y = min(10, int(max(r['pain'] for r in rows)) + 1.5)
+    sx = lambda v: LEFT + (WIDTH - LEFT - RIGHT) * v / top_x  # noqa: E731
+    sy = lambda v: HEIGHT - BOTTOM - (HEIGHT - TOP - BOTTOM) * v / top_y  # noqa: E731
+    text = lambda x, y, words, fill=INK, extra='': (f'<text x="{x:.1f}" y="{y:.1f}" fill="{fill}" {extra}>'  # noqa: E731
+                                                    f'{escape(str(words))}</text>')
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" '
            'font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" '
-           'aria-label="Questions by people who raise them and by harm">',
+           'aria-label="Every question by its complaints and its pain">',
            f'<rect width="100%" height="100%" fill="{SURFACE}"/>',
-           text(16, 28, 'Free answers is what most people ask. A forgotten password is what hurts most.'
-                if (rows[0]['id'], bands[0][2][0]['id']) == ('free-answers', 'forgot-password')
-                else 'How many people ask, and how much it hurts not to know', 'font-size="17" font-weight="600"')]
+           text(16, 28, 'What hurts and happens often gets an answer first', extra='font-size="17" font-weight="600"')]
     at = 16
     for kind, (_, words) in HELP.items():
         out += [mark(kind, at + 7, 54), text(at + 21, 58.5, words)]
         at += 46 + len(words) * 6.9
-    out.append(text(16, 88, 'Harm', f'font-weight="600"'))
-    for people in range(0, limit + 1, 5):
-        out += [f'<path d="M{x(people):.1f} {TOP - 8}V{bottom:.1f}" stroke="{GRID}"/>',
-                f'<text x="{x(people):.1f}" y="{bottom + 18:.1f}" fill="{MUTED}" text-anchor="middle">{people}</text>']
-    out.append(f'<text x="{x(limit / 2):.1f}" y="{bottom + 39:.1f}" fill="{MUTED}" text-anchor="middle">'
-               'People who raise the question</text>')
-    for number, (harm, start, inside) in enumerate(bands):
-        end = start + LINE * len(inside)
-        out.append(text(28, (start + end) / 2 + 5, harm, 'font-size="16" font-weight="600" text-anchor="middle"'))
-        if number:
-            limit_here = bands[number - 1][0] >= threshold > harm
-            line = f'stroke="{INK}" stroke-width="1.5"' if limit_here else f'stroke="{GRID}"'
-            out.append(f'<path d="M16 {start - GAP / 2:.1f}H{WIDTH - 16}" {line}/>')
-            if limit_here:
-                out += [text(WIDTH - 16, start - GAP / 2 - 7, 'Answered in step 4', 'text-anchor="end" font-weight="600"'),
-                        f'<text x="{WIDTH - 16}" y="{start - GAP / 2 + 17:.1f}" fill="{MUTED}" text-anchor="end">'
-                        'Left for later</text>']
-        for k, r in enumerate(inside):
-            line_y = start + LINE * (k + 0.5)
-            out += [mark(r['help'], x(r['people']), line_y),
-                    text(x(r['people']) + 14, line_y + 4.5, f'{r["label"]} · {r["people"]}')]
+    for v in range(0, int(top_x) + 1, 2):
+        out += [f'<path d="M{sx(v):.1f} {TOP}V{sy(0):.1f}" stroke="{GRID}"/>',
+                text(sx(v), sy(0) + 18, v, MUTED, 'text-anchor="middle"')]
+    for v in range(0, int(top_y) + 1, 2):
+        out += [f'<path d="M{LEFT} {sy(v):.1f}H{WIDTH - RIGHT}" stroke="{GRID}"/>',
+                text(LEFT - 10, sy(v) + 4.5, v, MUTED, 'text-anchor="end"')]
+    out += [text((LEFT + WIDTH - RIGHT) / 2, HEIGHT - 12, 'Complaints, from 0 to 10', MUTED, 'text-anchor="middle"'),
+            text(0, 0, 'Pain, from 0 to 10', MUTED,
+                 f'text-anchor="middle" transform="translate(18 {(TOP + HEIGHT - BOTTOM) / 2:.0f}) rotate(-90)"')]
+    start, steps = cut * cut / top_y, 60
+    curve = [start + (top_x - start) * k / steps for k in range(steps + 1)]
+    out.append('<path d="M' + 'L'.join(f'{sx(v):.1f} {sy(cut * cut / v):.1f}' for v in curve)
+               + f'" fill="none" stroke="{INK}" stroke-width="1.5"/>')
+    out.append(text(sx(top_x) - 4, sy(cut * cut / top_x) - 24, f'Score {cut}', INK,
+                    'text-anchor="end" font-weight="600"'))
+    # Two questions in the same place stand side by side.
+    taken, at = {}, {}
+    for r in rows:
+        spot = (round(sx(r['frequency'])), round(sy(r['pain'])))
+        at[r['id']] = (sx(r['frequency']) + 15 * taken.get(spot, 0), sy(r['pain']))
+        taken[spot] = taken.get(spot, 0) + 1
+    named = [r for r in rows if r['score'] >= cut]
+    for r in named:
+        if r['frequency'] - r['told'] > .3:     # where it would be with what people say alone
+            x, y = at[r['id']]
+            out.append(f'<path d="M{sx(r["told"]):.1f} {y:.1f}H{x:.1f}" stroke="{MUTED}" stroke-width="1.5" stroke-dasharray="3 4"/>'
+                       f'<circle cx="{sx(r["told"]):.1f}" cy="{y:.1f}" r="5" fill="{SURFACE}" stroke="{MUTED}" stroke-width="1.5"/>')
+    for r in rows:
+        out.append(f'<g><title>{escape(r["question"])}</title>{mark(r["help"], *at[r["id"]])}</g>')
+    points = [(*at[r['id']], f'{r["label"]} · {r["score"]:.1f}') for r in named]
+    out += [text(a, b, words, INK, f'font-weight="600" stroke="{SURFACE}" stroke-width="4" paint-order="stroke"')
+            for a, b, words in place(points, lambda w: len(w) * 7)]
     return '\n'.join(out + ['</svg>']) + '\n'

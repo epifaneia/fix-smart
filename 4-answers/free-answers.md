@@ -14,11 +14,11 @@ If the chat says "Free answers are not available here", the site may not offer t
 ## Why this one
 
 <!-- BEGIN why -->
-**26 people** raise it and its **harm is 3**: number 1 of 7.
+**Score 6.3 out of 10**, number 2 of 5.
 
-- **Can the person end up with no answer at all?** After the third question there is no answer until the visitor signs in or connects an account.
-- **Can they pay or spend more than they need to?** Someone with no AI account reads about a new account or a monthly plan, and not about the free answers.
-- **Does a page or a screen tell them something else today?** The home page tells a visitor to install AI Wallet and connect an account first ([#1536](https://github.com/tensorpass/aiconnect/issues/1536)).
+- **Pain 4** (6, money or 2, setback). After the week's answers the chat offers only monthly plans, although a free ChatGPT account in the wallet works (README.txt, help.txt).
+- **Complaints 10.0.** 26 people raise it.
+- **In the way:** "1 free answer left on this site" shows before they run out (webAccountMessages.ts).
 
 It also answers: Who reads my question when the answer is free, and can it be used to train an AI? Do I have to install something, or can I sign in on the site?
 

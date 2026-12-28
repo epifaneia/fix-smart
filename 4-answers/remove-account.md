@@ -11,11 +11,13 @@ To take everything back, do both: switch the site off, then remove the account.
 ## Why this one
 
 <!-- BEGIN why -->
-**14 people** raise it and its **harm is 4**: number 2 of 7.
+**Score 6.6 out of 10**, number 1 of 5.
 
-- **Can they share something private, or leave an access open, without knowing it?** The site stays approved and moves to the account that remains ([#1655](https://github.com/tensorpass/aiconnect/issues/1655)).
-- **Can they pay or spend more than they need to?** From then on, its answers count against that other plan.
-- **Does a page or a screen tell them something else today?** The Help page gives one way to stop a site, the side panel, which a phone does not have ([#1624](https://github.com/tensorpass/aiconnect/issues/1624)).
+- **Pain 8** (8, someone else gets in). After an account is removed, its sites go on with the remaining default account, and no message says so (docs_security.txt, failures_en.ts).
+- **Complaints 5.4.** 14 people raise it.
+- **In the way:** Asking questions never needs it; they must open the wallet and remove something (help.txt).
+- **In the way:** Switching the site off, which the connect window and the Help page both name (pickerMessages.ts, help.txt).
+- **In the way:** Two things: they remove an account, and the wallet holds another one that the site moves to (docs_security.txt).
 
 <details><summary>The 14 messages</summary>
 

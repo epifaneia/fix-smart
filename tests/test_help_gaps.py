@@ -14,7 +14,7 @@ import rank  # noqa: E402
 import search  # noqa: E402
 import update  # noqa: E402
 
-QUESTIONS, EVIDENCE, HARM = rank.load()
+QUESTIONS, EVIDENCE, RATINGS = rank.load()
 PAGES = [p for p in ROOT.rglob('*.md') if 'cache' not in p.parts and '.venv' not in p.parts]
 
 
@@ -54,18 +54,35 @@ class Counting(unittest.TestCase):
         scores = search.by_words('free answers left', ['the wallet is locked', 'no free answers left today', 'answers'])
         self.assertEqual(int(scores.argmax()), 1)
 
-    def test_harm_adds_the_points_of_each_yes(self):
-        harm = {'closed_questions': [{'key': 'a', 'points': 2}, {'key': 'b', 'points': 1}], 'yes': {'q': {'a': 'reason'}}}
-        self.assertEqual((rank.points(harm, 'q'), rank.points(harm, 'q', equal=True), rank.points(harm, 'x')), (2, 1, 0))
+    def rated(self, level, obstacles, people):
+        """The score of one question with this pain and these obstacles, next to a middle one and the most asked one."""
+        q = lambda i, h='no': {'id': i, 'label': i, 'who': 'visitor', 'question': i, 'help': h}  # noqa: E731
+        one = lambda pain, yes: {'pain': [{'level': pain}] * 2, 'a': [{'yes': yes > 0}] * 2, 'b': [{'yes': yes > 1}] * 2}  # noqa: E731
+        ratings = {'cut': 5, 'obstacles': [{'key': 'a'}, {'key': 'b'}],
+                   'answers': {'x': one(level, obstacles), 'middle': one(4, 0), 'top': one(4, 0)}}
+        evidence = {'questions': {'x': {'people': people}, 'middle': {'people': 10}, 'top': {'people': 20}}}
+        return next(r for r in rank.ranking([q('x'), q('middle'), q('top')], evidence, ratings) if r['id'] == 'x')
+
+    def test_no_pain_scores_nothing_however_often_it_happens(self):
+        self.assertEqual(self.rated(0, 0, 20)['score'], 0)
+
+    def test_the_floor_lifts_what_is_easy_to_fall_into(self):
+        self.assertEqual(self.rated(10, 0, 1)['frequency'], 5)      # as the middle question: 10 people of 20
+        self.assertEqual(self.rated(10, 1, 1)['frequency'], 2.5)    # one obstacle, half
+        self.assertEqual(self.rated(10, 2, 1)['frequency'], 1.25)
+
+    def test_the_floor_never_lowers_what_people_say(self):
+        self.assertEqual(self.rated(10, 2, 16)['frequency'], 8)
 
 
 class Data(unittest.TestCase):
-    def test_every_yes_has_a_known_question_and_a_reason(self):
-        self.assertEqual(set(HARM['yes']), {q['id'] for q in QUESTIONS})
-        keys = {q['key'] for q in HARM['closed_questions']}
-        for name, yes in HARM['yes'].items():
-            self.assertLessEqual(set(yes), keys, name)
-            self.assertTrue(all(len(reason) > 20 for reason in yes.values()), name)
+    def test_every_question_has_two_ratings_with_a_reason(self):
+        levels = {x['level'] for x in RATINGS['pain']['steps']}
+        self.assertEqual(set(RATINGS['answers']), {q['id'] for q in QUESTIONS})
+        for name, answers in RATINGS['answers'].items():
+            self.assertEqual(set(answers), {'pain'} | {q['key'] for q in RATINGS['obstacles']}, name)
+            self.assertTrue(all(a['level'] in levels for a in answers['pain']), name)
+            self.assertTrue(all(len(both) == 2 and all(a['why'] for a in both) for both in answers.values()), name)
 
     def test_every_message_of_a_question_was_found(self):
         for q in QUESTIONS:
@@ -95,7 +112,7 @@ class Pages(unittest.TestCase):
                 self.assertTrue((page.parent / target).exists(), f'{page.name}: {target}')
 
     def test_every_chosen_question_has_an_entry_with_its_parts(self):
-        for r in rank.ranking(QUESTIONS, EVIDENCE, HARM):
+        for r in rank.ranking(QUESTIONS, EVIDENCE, RATINGS):
             if r['answer_it']:
                 text = (ROOT / f'4-answers/{r["id"]}.md').read_text(encoding='utf-8')
                 for part in ('## Entry for the Help page', '## Where each part comes from',
@@ -103,7 +120,7 @@ class Pages(unittest.TestCase):
                     self.assertIn(part, text, r['id'])
 
     def test_rebuilding_changes_nothing(self):
-        files = PAGES + [ROOT / '3-priority/priority.svg']
+        files = PAGES + [ROOT / '3-priority/priority.svg', ROOT / 'docs/index.html']
         before = {p: p.read_bytes() for p in files}
         subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'update.py')], check=True, capture_output=True)
         self.assertEqual([p.name for p in files if p.read_bytes() != before[p]], [])
