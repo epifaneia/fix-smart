@@ -75,7 +75,7 @@ These look like bugs, and they are not. The team explained that they are too clo
 <details><summary><b>How a question gets here</b></summary>
 
 <!-- BEGIN state -->
-Version 0.1.29 of the filter, tried with 36 questions.
+Version 0.1.30 of the filter, tried with 36 questions.
 <!-- END state -->
 
 Each question comes from a report that is already closed, or from the tests of its fix. Claude Opus 5.6 translated them, and no native speaker has checked the translations. Another way to say the same thing may go through.

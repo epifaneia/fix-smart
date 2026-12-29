@@ -426,6 +426,636 @@
    "date": "2026-12-28",
    "suggested": null,
    "score": 0.74
+  },
+  {
+   "number": 1975,
+   "title": "Support: a one-page \"what to ask first\" checklist that maps visitor-visible states to plain-language replies",
+   "date": "2026-12-28",
+   "suggested": "start-here",
+   "score": 0.83
+  },
+  {
+   "number": 1978,
+   "title": "Example: a support help center that answers from the site's own FAQ",
+   "date": "2026-12-28",
+   "suggested": "start-here",
+   "score": 0.8
+  },
+  {
+   "number": 1979,
+   "title": "The chat loses its draft on reload after clearing an unsent search",
+   "date": "2026-12-28",
+   "suggested": "chat-lost",
+   "score": 0.82
+  },
+  {
+   "number": 1980,
+   "title": "Is there a way to use AI Wallet directly from React Native?",
+   "date": "2026-12-28",
+   "suggested": "iphone",
+   "score": 0.83
+  },
+  {
+   "number": 1981,
+   "title": "WordPress plugin: with LiteSpeed Cache's JS minify on, the chat launcher shows an empty circle for logged-out visitors",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 1983,
+   "title": "Add a 30-second demo video to the README that can also be posted on social",
+   "date": "2026-12-28",
+   "suggested": "start-here",
+   "score": 0.83
+  },
+  {
+   "number": 1984,
+   "title": "Agent Skill: embedding an AI Connect site in an iOS WKWebView app (sign-in window, passkeys, native bridge)",
+   "date": "2026-12-28",
+   "suggested": "iphone",
+   "score": 0.79
+  },
+  {
+   "number": 1985,
+   "title": "A page's path written with a #fragment or a ?query links without it, and the rest shows as text after the page's name",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 1987,
+   "title": "After a second reload, a chat loses the result of an MCP task that finished, and the model reads that the action was interrupted",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.75
+  },
+  {
+   "number": 1989,
+   "title": "Clarify for new visitors that no website is needed to use Ask TensorPass",
+   "date": "2026-12-28",
+   "suggested": "which-plan",
+   "score": 0.81
+  },
+  {
+   "number": 1990,
+   "title": "Creator demo kit: three 30-second scripts to show AI Connect in action",
+   "date": "2026-12-28",
+   "suggested": "start-here",
+   "score": 0.79
+  },
+  {
+   "number": 1991,
+   "title": "Arabic: after picking an AI that needs the extension, the line says \"after adding the tool\" (الأداة), not the extension (الإضافة)",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 1992,
+   "title": "iOS app: account usage bar in Wallet has no label",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 1993,
+   "title": "Mobile website: \"Ask TensorPass\" button covers page content",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.71
+  },
+  {
+   "number": 1995,
+   "title": "Documentation enhancement: Customer support troubleshooting and escalation guide",
+   "date": "2026-12-28",
+   "suggested": "keys-safe",
+   "score": 0.82
+  },
+  {
+   "number": 1999,
+   "title": "Add a small-business admin example with read-only invoice tools and approval",
+   "date": "2026-12-28",
+   "suggested": null,
+   "score": 0.7
+  },
+  {
+   "number": 2000,
+   "title": "Let a site switch between accounts inside AI Wallet when one hits its limit (Subbotin Roman)",
+   "date": "2026-12-28",
+   "suggested": "signed-out",
+   "score": 0.85
+  },
+  {
+   "number": 2001,
+   "title": "Arabic first-time visitor cannot ask a question: free answers stopped, then an English store page and a Chrome trust warning with no explanation",
+   "date": "2026-12-28",
+   "suggested": "free-answers",
+   "score": 0.82
+  },
+  {
+   "number": 2002,
+   "title": "README's Content Security Policy section leaves out `style-src` and `img-src`, so a site that follows it shows the chat with no styles and no provider logos",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2003,
+   "title": "UX / Support Feedback - Clarifying initial response delay on desktop extension vs. iOS Safari during MCP doc lookups.",
+   "date": "2026-12-29",
+   "suggested": "iphone",
+   "score": 0.83
+  },
+  {
+   "number": 2008,
+   "title": "Modules: an approved action's line shows the tool's code name, where its card showed the tool's title",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2009,
+   "title": "The theming guide lists 19 of the 29 --aic-* tokens and says the error colour is unused",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.69
+  },
+  {
+   "number": 2011,
+   "title": "`npm run release:check` and `npm run release:smoke` stop with a TypeError on npm 12",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.63
+  },
+  {
+   "number": 2015,
+   "title": "Dictation is offered on a page whose Permissions-Policy blocks the microphone, and tells the visitor to allow it where they cannot",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.69
+  },
+  {
+   "number": 2017,
+   "title": "A short reference on a PDF page disappears from the question sent to a text-only model",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.71
+  },
+  {
+   "number": 2018,
+   "title": "The skill's issue_refund answers a call the browser sent twice with \"refused\", so the visitor confirms again and is refunded twice",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2021,
+   "title": "Tapping the last photo in a question opens the first one when their previews match",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.66
+  },
+  {
+   "number": 2023,
+   "title": "WordPress plugin: with LiteSpeed Cache's JS Minify on, every question fails with \"This site's tools are not responding\"",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2025,
+   "title": "An answer OpenRouter ends with finish_reason \"error\" reads as finished: a cut answer looks whole, and after a tool ran the visitor gets a blank one",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2028,
+   "title": "Enterprise deployments: site data flows to the visitor's personal consumer AI account with no origin policy — consider an organization-account mode",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2029,
+   "title": "Docs: Add direct links to WordPress, Shopify, and site key pages on Introduction",
+   "date": "2026-12-29",
+   "suggested": "site-key",
+   "score": 0.83
+  },
+  {
+   "number": 2030,
+   "title": "The React quickstart's Chat hides the form from a visitor who has free answers, where the README's Chat shows it",
+   "date": "2026-12-29",
+   "suggested": "free-answers",
+   "score": 0.86
+  },
+  {
+   "number": 2031,
+   "title": "Support clarity: Add a simple first-step guide for non-technical mobile users",
+   "date": "2026-12-29",
+   "suggested": "android",
+   "score": 0.87
+  },
+  {
+   "number": 2032,
+   "title": "After AI Wallet's window closes without a wallet created, the chat still says \"Its window is open\" with no way to reopen it",
+   "date": "2026-12-29",
+   "suggested": "signed-out",
+   "score": 0.89
+  },
+  {
+   "number": 2033,
+   "title": "Support idea: a short troubleshooting FAQ for site owners and visitors",
+   "date": "2026-12-29",
+   "suggested": "start-here",
+   "score": 0.83
+  },
+  {
+   "number": 2034,
+   "title": "Modules: the typing caret stays on while an approval card waits for the visitor",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.71
+  },
+  {
+   "number": 2037,
+   "title": "WordPress plugin: the chat gives the day an event's page was published as the date of the event",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.64
+  },
+  {
+   "number": 2039,
+   "title": "Ask TensorPass promises free answers with no sign in, then says free answers are not available on the first question",
+   "date": "2026-12-29",
+   "suggested": "free-answers",
+   "score": 0.91
+  },
+  {
+   "number": 2040,
+   "title": "WordPress plugin: search_posts and get_post turn a price written with superscript cents into a price 100 times too high",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.63
+  },
+  {
+   "number": 2041,
+   "title": "Modules: star ratings and footnote asterisks, as in 3*, 4* and 5* hotels, disappear and the words between them turn italic",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.6
+  },
+  {
+   "number": 2042,
+   "title": "After Back from a web sign in that used the page itself, the chat stays on \"Continue in the OpenRouter window\"",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.74
+  },
+  {
+   "number": 2045,
+   "title": "pentest.mjs --mcp reads maxLength from an enum field before the string field sampleArguments fills, so a valid maxLength > 4000 tool fails oversized check",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.68
+  },
+  {
+   "number": 2047,
+   "title": "Docs: Add a Quickstart Troubleshooting & Onboarding FAQ for site owners and end users",
+   "date": "2026-12-29",
+   "suggested": "start-here",
+   "score": 0.86
+  },
+  {
+   "number": 2048,
+   "title": "Connect box: add an \"Is this safe?\" link, since I stopped there on my own site",
+   "date": "2026-12-29",
+   "suggested": "remove-account",
+   "score": 0.87
+  },
+  {
+   "number": 2050,
+   "title": "Improve mobile browser usability and add a quick-start guide for non-technical users",
+   "date": "2026-12-29",
+   "suggested": "android",
+   "score": 0.82
+  },
+  {
+   "number": 2052,
+   "title": "Docs: Shopify quickstart points to integrations/shopify, but the folder is not in the repository",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2054,
+   "title": "site-key tells stores on myshopify.com they can get listed in Explore",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2056,
+   "title": "AI Wallet still says \"Go to the ChatGPT window\" after the ChatGPT sign-in is canceled",
+   "date": "2026-12-29",
+   "suggested": "chatgpt-code",
+   "score": 0.9
+  },
+  {
+   "number": 2057,
+   "title": "Quick model unexpectedly returns a Vietnamese response to an English question (intermittent)",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2058,
+   "title": "Follow-up suggestions after each answer",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.75
+  },
+  {
+   "number": 2059,
+   "title": "Approval card: tell the visitor they can disconnect this site anytime, and that \"Not now\" keeps their question",
+   "date": "2026-12-29",
+   "suggested": "remove-account",
+   "score": 0.85
+  },
+  {
+   "number": 2060,
+   "title": "Clicking \"Continue with AI Wallet\" does nothing when no AI account is connected in the wallet",
+   "date": "2026-12-29",
+   "suggested": "signed-out",
+   "score": 0.91
+  },
+  {
+   "number": 2061,
+   "title": "Connect journey: name each allowance and the next step before the tap (design proposal)",
+   "date": "2026-12-29",
+   "suggested": "free-answers",
+   "score": 0.83
+  },
+  {
+   "number": 2063,
+   "title": "Add a sixty second creator explainer for first time visitors",
+   "date": "2026-12-29",
+   "suggested": "start-here",
+   "score": 0.86
+  },
+  {
+   "number": 2064,
+   "title": "Docs: clarify Android/browser fallback and free-answer wording for support triage",
+   "date": "2026-12-29",
+   "suggested": "android",
+   "score": 0.82
+  },
+  {
+   "number": 2065,
+   "title": "Full page chat: Tab leaves the chat when the footer's last control can't take the focus",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2066,
+   "title": "The bookshop demo scrolls sideways between 641 px and 859 px wide",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.56
+  },
+  {
+   "number": 2068,
+   "title": "FAQ for people without a ChatGPT/Claude account",
+   "date": "2026-12-29",
+   "suggested": "which-plan",
+   "score": 0.9
+  },
+  {
+   "number": 2069,
+   "title": "Creator onboarding: add a short-form video / UGC example to the docs",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2070,
+   "title": "Bring Your Own Brain: a creator demo kit and savings receipt for AI Connect",
+   "date": "2026-12-29",
+   "suggested": "start-here",
+   "score": 0.79
+  },
+  {
+   "number": 2071,
+   "title": "Add visitor facing status message templates for provider outages",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2072,
+   "title": "Model access refusal shows generic \"could not answer\" instead of \"model not available\"",
+   "date": "2026-12-29",
+   "suggested": "not-answering",
+   "score": 0.8
+  },
+  {
+   "number": 2074,
+   "title": "UX: First-time visitor may not understand why they must connect their own AI account",
+   "date": "2026-12-29",
+   "suggested": "keys-safe",
+   "score": 0.91
+  },
+  {
+   "number": 2075,
+   "title": "Documentation suggestion: Add a simple \"How it works\" guide for non-technical site owners",
+   "date": "2026-12-29",
+   "suggested": "start-here",
+   "score": 0.94
+  },
+  {
+   "number": 2078,
+   "title": "README - one sentence on who can read a web account's credential is hard to follow",
+   "date": "2026-12-29",
+   "suggested": "direct-sign-in",
+   "score": 0.85
+  },
+  {
+   "number": 2079,
+   "title": "Docs/support: example system prompts for common use cases (support, commerce, docs)",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2080,
+   "title": "Web Components quickstart feedback from PHP/Laravel builder in Juba (Android, low data)",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.71
+  },
+  {
+   "number": 2081,
+   "title": "AiConnect.fetch replaces wallet failure codes with generic error types after a Responses stream starts",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2082,
+   "title": "Top-layer animation test fails when child animation events bubble to the layer",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.62
+  },
+  {
+   "number": 2083,
+   "title": "Root npm test does not run examples/vue/src/useChat.test.ts",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.68
+  },
+  {
+   "number": 2084,
+   "title": "Arabic and Hebrew answers: inline code that starts with a symbol is drawn out of order, `@tensorpass/aiconnect-elements` shows as `tensorpass/aiconnect-elements@`",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 2087,
+   "title": "The site-key command ignores unknown flags and extra domains and starts a sign-in, where it should print usage and exit 2",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2088,
+   "title": "The rag-chatbot index drops every page that answers 429 or 5xx while it is built, and the build still succeeds",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2092,
+   "title": "No free answer for a suggested question pressed with a screen reader in Firefox, nor for the click that opens a site's chat, since the SDK sees neither click",
+   "date": "2026-12-29",
+   "suggested": "free-answers",
+   "score": 0.86
+  },
+  {
+   "number": 2094,
+   "title": "README: add a short plain-language intro and clearer names for AI Wallet and the TensorPass app",
+   "date": "2026-12-29",
+   "suggested": "start-here",
+   "score": 0.88
+  },
+  {
+   "number": 2097,
+   "title": "WordPress search: a long page's passage can miss the section that answers, since passage_start() reads only the first place each word appears",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.68
+  },
+  {
+   "number": 2099,
+   "title": "A password-locked PDF is accepted, then its question fails with \"Something went wrong\" and no mention of the file",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.75
+  },
+  {
+   "number": 2100,
+   "title": "Docs: Clarify WordPress/Shopify plugin availability and update path",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2101,
+   "title": "Title: First question fails with \"TensorPass does not offer the model this site uses\"",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2102,
+   "title": "Title: First question fails with \"TensorPass does not offer the model this site uses\"",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2103,
+   "title": "The Vercel AI SDK's `anthropic()` gets a 400 from AI Wallet on every question when the site sets no `maxOutputTokens`",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.75
+  },
+  {
+   "number": 2104,
+   "title": "A JSON answer asked for with Google's `responseSchema` is refused on ChatGPT and Claude accounts, since its schema has no `additionalProperties: false`",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2105,
+   "title": "One MCP tool Claude does not accept, such as one with a field named `page[size]`, leaves every question without an answer on a Claude account",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2106,
+   "title": "The data processing agreement says TensorPass receives none of a visitor's conversation, but by default a free question goes through its server",
+   "date": "2026-12-29",
+   "suggested": "free-privacy",
+   "score": 0.88
+  },
+  {
+   "number": 2107,
+   "title": "Design: AI Wallet site-approval flow — 5 frames with annotations",
+   "date": "2026-12-29",
+   "suggested": "keys-safe",
+   "score": 0.81
+  },
+  {
+   "number": 2109,
+   "title": "Osaka shop-owner first run: make who installs / who pays / privacy clear in 1 minute",
+   "date": "2026-12-29",
+   "suggested": "keys-safe",
+   "score": 0.88
+  },
+  {
+   "number": 2110,
+   "title": "Product design proposal: clearer onboarding and dashboard hierarchy",
+   "date": "2026-12-29",
+   "suggested": "start-here",
+   "score": 0.81
+  },
+  {
+   "number": 2111,
+   "title": "A conversation longer than SAVED_CONVERSATION_LIMIT comes back part-way through, with nothing telling the visitor the earlier turns are gone",
+   "date": "2026-12-29",
+   "suggested": "chat-lost",
+   "score": 0.87
+  },
+  {
+   "number": 2112,
+   "title": "Web Components: chat opens in English on an Arabic page that declares lang=\"ar\", unless locale is repeated on every element",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.74
+  },
+  {
+   "number": 2113,
+   "title": "\"More providers\" reveals the providers above the button, so keyboard focus is hidden and Tab skips them",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.74
   }
  ]
 }

@@ -11,9 +11,9 @@ An answer nobody needs is one more thing to look after. So first we look at thre
 This page is about the first one. The other two have [their own page](bugs/README.md), with a list to check and a list of what was found.
 
 <!-- BEGIN numbers -->
-953 messages from 695 people were collected. 61 of them are new and still to be sorted. 20 questions came out of the rest. The Help page answers 1, answers a part of 11 and says nothing about 8.
+1043 messages from 765 people were collected. 151 of them are new and still to be sorted. 20 questions came out of the rest. The Help page answers 1, answers a part of 11 and says nothing about 8.
 
-Data up to message [#1972](https://github.com/tensorpass/aiconnect/issues/1972) of 2026-12-28, and the [Help page](https://tensorpass.app/help) as updated on 17 December 2026. Claude Opus 5.6 sorted the messages, and each one is linked so that anyone can check it. Daniel Martín designed the score and approved the entries on 2026-12-28.
+Data up to message [#2113](https://github.com/tensorpass/aiconnect/issues/2113) of 2026-12-29, and the [Help page](https://tensorpass.app/help) as updated on 17 December 2026. Claude Opus 5.6 sorted the messages, and each one is linked so that anyone can check it. Daniel Martín designed the score and approved the entries on 2026-12-28.
 <!-- END numbers -->
 
 ## All the way in
