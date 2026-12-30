@@ -35,9 +35,9 @@ python update.py --fetch    antes trae los mensajes nuevos y la página de ayuda
 - Si la página de ayuda empieza a contestar una pregunta, o quita una frase citada aquí, sale en esta lista:
 
 <!-- BEGIN state -->
-Datos hasta el mensaje [#2113](https://github.com/tensorpass/aiconnect/issues/2113), del 2026-12-29. Claude Opus 5.6 clasificó los mensajes, y cada uno está enlazado para que cualquiera lo compruebe. Daniel Martín diseñó la nota y aprobó las respuestas el 2026-12-28.
+Datos hasta el mensaje [#2275](https://github.com/tensorpass/aiconnect/issues/2275), del 2026-12-30. Claude Opus 5.6 clasificó los mensajes, y cada uno está enlazado para que cualquiera lo compruebe. Daniel Martín diseñó la nota y aprobó las respuestas el 2026-12-28.
 
-- Mensajes nuevos por revisar: 151.
+- Mensajes nuevos por revisar: 228.
 - Cambios de la página de ayuda por comprobar: 0.
 - Preguntas elegidas que aún no tienen respuesta: 0.
 <!-- END state -->

@@ -1027,7 +1027,7 @@
    "title": "Osaka shop-owner first run: make who installs / who pays / privacy clear in 1 minute",
    "date": "2026-12-29",
    "suggested": "keys-safe",
-   "score": 0.88
+   "score": 0.89
   },
   {
    "number": 2110,
@@ -1056,6 +1056,545 @@
    "date": "2026-12-29",
    "suggested": null,
    "score": 0.74
+  },
+  {
+   "number": 2114,
+   "title": "The chat opens in English and left to right on an Arabic or Hebrew page unless the site adds locale",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.71
+  },
+  {
+   "number": 2115,
+   "title": "Docs: state the WordPress 6.5 and PHP 8.1 minimums before the plugin upload step",
+   "date": "2026-12-29",
+   "suggested": "wordpress",
+   "score": 0.81
+  },
+  {
+   "number": 2120,
+   "title": "WordPress plugin deletion leaves the saved site key and developer ID in the database",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.69
+  },
+  {
+   "number": 2122,
+   "title": "WordPress sign in return page is completely blank when its script cannot load",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.66
+  },
+  {
+   "number": 2126,
+   "title": "دليل بدء سريع بالعربية (README.ar.md) للمطوّرين الناطقين بالعربية",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2128,
+   "title": "elements: <aiconnect-search site-key> is silently dropped when <aiconnect-chat> is also on the page (defer upgrade order + pageClient singleton)",
+   "date": "2026-12-29",
+   "suggested": "site-key",
+   "score": 0.82
+  },
+  {
+   "number": 2129,
+   "title": "The chat gets no answer from Claude or ChatGPT once a tool's text was cut inside an emoji, as upstash/context7's README is on a live site",
+   "date": "2026-12-29",
+   "suggested": "question-refused",
+   "score": 0.82
+  },
+  {
+   "number": 2130,
+   "title": "The quickstarts for Vue, Next.js and plain JavaScript don't link to their finished examples",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.68
+  },
+  {
+   "number": 2134,
+   "title": "Refine the shadow of the floating Ask TensorPass button",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.68
+  },
+  {
+   "number": 2135,
+   "title": "The WordPress search finds nothing for a question that opens with \"İstanbul\", where \"istanbul\" finds the page",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.65
+  },
+  {
+   "number": 2136,
+   "title": "Modules: a slash command in an answer, such as `/remind`, is replaced by a \"this page\" link",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2140,
+   "title": "Support FAQ example for non-technical teams",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.75
+  },
+  {
+   "number": 2142,
+   "title": "A bare address in an answer takes the wide bracket, curly quote or apostrophe after it into the link, so the link opens a page the site does not have",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2144,
+   "title": "Improve AI Wallet + Bookshop demo onboarding (iframe link, provider filters & tier labels)",
+   "date": "2026-12-29",
+   "suggested": "nothing-to-install",
+   "score": 0.83
+  },
+  {
+   "number": 2145,
+   "title": "Enterprise adoption: partner-ready use cases, integrations and proof points",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.7
+  },
+  {
+   "number": 2146,
+   "title": "A link in an answer to the site's own page opens a new tab, where the chat starts empty, when the link is written in full (https://...)",
+   "date": "2026-12-29",
+   "suggested": "chat-lost",
+   "score": 0.85
+  },
+  {
+   "number": 2150,
+   "title": "Docs: Add short video walkthroughs for common setup & FAQ steps",
+   "date": "2026-12-29",
+   "suggested": "start-here",
+   "score": 0.79
+  },
+  {
+   "number": 2151,
+   "title": "Add a NestJS example for serving MCP tools from a separate API",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.79
+  },
+  {
+   "number": 2152,
+   "title": "A visitor who signs in with OpenRouter and chats on a Claude model pays full price for the whole conversation on every call",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2155,
+   "title": "Arabic/RTL support experience: testing error messages and onboarding for Arabic visitors",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.71
+  },
+  {
+   "number": 2156,
+   "title": "AiConnect.fetch answers an Anthropic request that sets `fallbacks` with a 400, so a site that sets Anthropic's server-side fallback gets no answer",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.72
+  },
+  {
+   "number": 2158,
+   "title": "A chat restored on a phone opens at the first message and hides the latest reply",
+   "date": "2026-12-29",
+   "suggested": "chat-lost",
+   "score": 0.85
+  },
+  {
+   "number": 2161,
+   "title": "AI Wallet reports no cached tokens on a Claude API key account, so a longer chat pays full price for the same text",
+   "date": "2026-12-29",
+   "suggested": "signed-out",
+   "score": 0.8
+  },
+  {
+   "number": 2163,
+   "title": "A chat on the Vercel AI SDK 5 stops with a 400 right after its tool ran, since AiConnect.fetch does not know the call it answered",
+   "date": "2026-12-29",
+   "suggested": "question-refused",
+   "score": 0.8
+  },
+  {
+   "number": 2164,
+   "title": "JavaScript quickstart clears the visitor’s question when the first request fails",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 2165,
+   "title": "Chat empty state: state the 3 free answers in 24 hours and what happens next",
+   "date": "2026-12-29",
+   "suggested": "free-answers",
+   "score": 0.83
+  },
+  {
+   "number": 2169,
+   "title": "Please tell me if I need to add my file again after moving to another page",
+   "date": "2026-12-29",
+   "suggested": "chat-lost",
+   "score": 0.81
+  },
+  {
+   "number": 2170,
+   "title": "The account picked under \"Keep the conversation going\" deletes the conversation when it connects on a new page load: after adding the extension and reloading, or a sign in that replaces the page",
+   "date": "2026-12-29",
+   "suggested": "chat-lost",
+   "score": 0.84
+  },
+  {
+   "number": 2171,
+   "title": "Ask TensorPass loses an unanswered question after navigating away or reloading, while keeping \"Keep the conversation going\" on the empty state",
+   "date": "2026-12-29",
+   "suggested": "question-lost",
+   "score": 0.87
+  },
+  {
+   "number": 2172,
+   "title": "First-time user notes: mobile layout & a few questions from testing the app",
+   "date": "2026-12-29",
+   "suggested": "android",
+   "score": 0.88
+  },
+  {
+   "number": 2176,
+   "title": "Ask TensorPass can't answer a question in Spanish that it answers fine in English",
+   "date": "2026-12-29",
+   "suggested": "remove-account",
+   "score": 0.84
+  },
+  {
+   "number": 2177,
+   "title": "Modules: interactive controls fall below 44px touch targets on 360px mobile screens",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.65
+  },
+  {
+   "number": 2178,
+   "title": "Inline and Popup: empty-state suggested prompts sit below the inner scroll fold",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.7
+  },
+  {
+   "number": 2179,
+   "title": "Set the language alongside the direction on module roots",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.6
+  },
+  {
+   "number": 2180,
+   "title": "First answer first, account later. Let the value earn the connect step",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2181,
+   "title": "Proposal: Add minimal Android Compose WebView example (examples/android-webview)",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 2183,
+   "title": "WordPress plugin: in a shop with a discount plugin, the chat gives the crossed-out price as the price and says there is no discount",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.71
+  },
+  {
+   "number": 2184,
+   "title": "On a Next.js site with the provider in its root layout, a web sign in without a popup ends on a blank page",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.72
+  },
+  {
+   "number": 2185,
+   "title": "On Android, Back from the sign in page leaves the chat on \"Continue in the TensorPass window\", though that window is closed",
+   "date": "2026-12-29",
+   "suggested": "android",
+   "score": 0.84
+  },
+  {
+   "number": 2186,
+   "title": "A site built from the JavaScript, Vue, Svelte or Next.js quickstart gives a new visitor no place to ask, though its site key turns on free answers",
+   "date": "2026-12-29",
+   "suggested": "free-answers",
+   "score": 0.83
+  },
+  {
+   "number": 2187,
+   "title": "A site's own `messages` for the connect step no longer show since 0.1.28, while the docs still teach them",
+   "date": "2026-12-29",
+   "suggested": "signed-out",
+   "score": 0.79
+  },
+  {
+   "number": 2189,
+   "title": "The docs introduction says the SDK contains no sign in or key handling, where web accounts sign in on the page and store the credential in the site's localStorage",
+   "date": "2026-12-29",
+   "suggested": "nothing-to-install",
+   "score": 0.83
+  },
+  {
+   "number": 2196,
+   "title": "On Android, the chat does not connect to the TensorPass app after Continue with Claude until Chrome goes to the background and comes back",
+   "date": "2026-12-29",
+   "suggested": "android",
+   "score": 0.89
+  },
+  {
+   "number": 2200,
+   "title": "UI and User flow",
+   "date": "2026-12-29",
+   "suggested": null,
+   "score": 0.63
+  },
+  {
+   "number": 2201,
+   "title": "The site-key command's --no-browser and --gateway flags appear in the CLI usage but nowhere in the README",
+   "date": "2026-12-29",
+   "suggested": "site-key",
+   "score": 0.79
+  },
+  {
+   "number": 2221,
+   "title": "If a slow reply makes you close the chat and keep browsing, you'll miss the order or action waiting for your approval",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 2222,
+   "title": "WordPress plugin: with script minifying on in WP-Optimize, every question fails, and in SiteGround's Speed Optimizer or W3 Total Cache no chat appears",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2224,
+   "title": "Add a clear starting-point guide to the AI Connect README",
+   "date": "2026-12-30",
+   "suggested": "start-here",
+   "score": 0.86
+  },
+  {
+   "number": 2226,
+   "title": "Help calls 429 a wallet error code, but five different errors share that status",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2227,
+   "title": "The sign in invitation and the site's cards stay out of view under a longer answer",
+   "date": "2026-12-30",
+   "suggested": "question-refused",
+   "score": 0.79
+  },
+  {
+   "number": 2228,
+   "title": "The approval token of a confirmed refund is refused when the tool's schema fills in a default, so the refund never runs",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.69
+  },
+  {
+   "number": 2232,
+   "title": "Homepage crashes when scrolling with Chrome page translation enabled",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.68
+  },
+  {
+   "number": 2233,
+   "title": "Web Components quickstart returns \"TensorPass does not offer the model this site uses\" on Free Answers",
+   "date": "2026-12-30",
+   "suggested": "free-answers",
+   "score": 0.89
+  },
+  {
+   "number": 2234,
+   "title": "Free-answer visitor in Nigeria gets 'TensorPass could not be reached' with no guidance when TensorPass domains are unreachable on mobile network",
+   "date": "2026-12-30",
+   "suggested": "not-answering",
+   "score": 0.83
+  },
+  {
+   "number": 2235,
+   "title": "Docs suggestion: Simplify README.md structure and group scattered links for non-technical users",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.72
+  },
+  {
+   "number": 2236,
+   "title": "[UX] First-run chat promises free answers with no sign in, then gates the very first question",
+   "date": "2026-12-30",
+   "suggested": "free-answers",
+   "score": 0.92
+  },
+  {
+   "number": 2237,
+   "title": "On an iPhone, Bing's and Snapchat's in-app browsers get Safari's install page, though the app link opens TensorPass there",
+   "date": "2026-12-30",
+   "suggested": "iphone",
+   "score": 0.87
+  },
+  {
+   "number": 2239,
+   "title": "A chat closed with the site's own button opens again on the next page, and one opened with it is closed there",
+   "date": "2026-12-30",
+   "suggested": "chat-lost",
+   "score": 0.86
+  },
+  {
+   "number": 2241,
+   "title": "Docs: Missing Android / Google Play link in README header and minor Safari button wording mismatch",
+   "date": "2026-12-30",
+   "suggested": "iphone",
+   "score": 0.81
+  },
+  {
+   "number": 2243,
+   "title": "Design: show an approval receipt after a visitor connects AI Wallet",
+   "date": "2026-12-30",
+   "suggested": "keys-safe",
+   "score": 0.85
+  },
+  {
+   "number": 2244,
+   "title": "An HTML closing tag in an answer, such as `</p>`, turns into a \"this page\" link",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.69
+  },
+  {
+   "number": 2245,
+   "title": "Docs: a setup page for agencies that add AI Connect to a client's site",
+   "date": "2026-12-30",
+   "suggested": "site-key",
+   "score": 0.83
+  },
+  {
+   "number": 2247,
+   "title": "On a Rails site with Turbo, Back after a link in the chat gives a dead page: no button or link answers until a reload (main, not in 0.1.30)",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2249,
+   "title": "Modules: a link in an answer carries another page's name when a tool result gives a category or an image address before the item's own `url`",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.72
+  },
+  {
+   "number": 2250,
+   "title": "Web Components: one unknown field in the guards attribute turns off the site's whole policy, so an answer shows a name denyPatterns blocks",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2251,
+   "title": "With the loader, an app in Vue, React or Svelte has no chat at all, and a site with Astro's router, Turbo or htmx has it on the first page only",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 2253,
+   "title": "Design Feedback: 5 UX issues in the Android App",
+   "date": "2026-12-30",
+   "suggested": "android",
+   "score": 0.8
+  },
+  {
+   "number": 2255,
+   "title": "Partner directory / co-marketing kit for sites embedding AI Connect",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2257,
+   "title": "Content idea: a 30-second video for shop owners",
+   "date": "2026-12-30",
+   "suggested": "keys-safe",
+   "score": 0.8
+  },
+  {
+   "number": 2258,
+   "title": "Activating the WordPress plugin renders no chat, and nothing tells a site owner an AI Connect Chat block or the shortcode is required",
+   "date": "2026-12-30",
+   "suggested": "wordpress",
+   "score": 0.79
+  },
+  {
+   "number": 2261,
+   "title": "The AI Connect Chat block collapses the page layout on an Astra starter template",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2262,
+   "title": "The site key shown on plan.tensorpass.app/sites copies with extra text around it and the plugin field will not take it until trimmed",
+   "date": "2026-12-30",
+   "suggested": "site-key",
+   "score": 0.81
+  },
+  {
+   "number": 2263,
+   "title": "In Auto, a call the check blocked counts as made, so the visitor's next clear request is blocked too, and \"Allow anyway\" can run a call twice or unseen",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2264,
+   "title": "SDK mode does not preserve conversation history across user turns",
+   "date": "2026-12-30",
+   "suggested": "chat-lost",
+   "score": 0.8
+  },
+  {
+   "number": 2265,
+   "title": "On an Android phone that freezes background apps, a connected chat ends with \"TensorPass stopped answering on this phone\"",
+   "date": "2026-12-30",
+   "suggested": "android",
+   "score": 0.84
+  },
+  {
+   "number": 2270,
+   "title": "After a click on Send, the next words a visitor types are lost and the page behind the chat scrolls, as on tensorpass.app",
+   "date": "2026-12-30",
+   "suggested": "chat-lost",
+   "score": 0.85
+  },
+  {
+   "number": 2275,
+   "title": "Chat on a page opened as file:// says \"Check your internet connection\", but the cause is the page's address",
+   "date": "2026-12-30",
+   "suggested": "not-answering",
+   "score": 0.83
   }
  ]
 }

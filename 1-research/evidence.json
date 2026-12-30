@@ -1,12 +1,12 @@
 {
  "latest": {
-  "number": 2113,
-  "date": "2026-12-29"
+  "number": 2275,
+  "date": "2026-12-30"
  },
- "messages": 1043,
- "people": 765,
- "applicants": 48,
- "marks": "00000001100000010100000000000000000000000000001010100001000001000000000100111001111110001000000010011011000100000000000000010000000010000000000000000000100000100000000000001000000000000011001000000001010000001110001000000001100000111001000110000010100100111111001010000100000100000000000000101000000100000101000000110100000000000000010011000000110000001000000010001100010100000000001100101000000000000001000100100000000000000000000000000010001100000010000000000001010100001100010101001011000000000000000000000000100100000010000000000001001010101000001110111001100001000000001000100000000000100000100000001110000110100100100101100000000011000000100100000000000110000010000011100001111000010100001010011000000010100000110010100010011000001000100000110100011011011001000010100101000000000000000000001100000000000000001010001101000001000001001110010010011000001100100000011000001010000000011000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+ "messages": 1120,
+ "people": 818,
+ "applicants": 50,
+ "marks": "0000000110000001010000000000000000000000000000101010000100000100000000010011100111111000100000001001101100010000000000000001000000001000000000000000000010000010000000000000100000000000001100100000000101000000111000100000000110000011100100011000001010010011111100101000010000010000000000000010100000010000010100000011010000000000000001001100000011000000100000001000110001010000000000110010100000000000000100010010000000000000000000000000001000110000001000000000000101010000110001010100101100000000000000000000000010010000001000000000000100101010100000111011100110000100000000100010000000000010000010000000111000011010010010010110000000001100000010010000000000011000001000001110000111100001010000101001100000001010000011001010001001100000100010000011010001101101100100001010010100000000000000000000110000000000000000101000110100000100000100111001001001100000110010000001100000101000000001100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
  "questions": {
   "free-answers": {
    "people": 26,
@@ -29,7 +29,7 @@
      "number": 984,
      "title": "WordPress chat promises free answers with no sign in, then says \"Free answers are not available here\" on the first question",
      "date": "2026-12-22",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 990,
@@ -59,13 +59,13 @@
      "number": 1167,
      "title": "Homepage: highlight 3 free no-install answers and WordPress/Shopify in the \"Try it\" flow",
      "date": "2026-12-23",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1258,
      "title": "AI Wallet first run: suggested questions, the screen after connecting, and the account list",
      "date": "2026-12-24",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1292,
@@ -77,7 +77,7 @@
      "number": 1300,
      "title": "Search bar: free answers that end after a tool ran show only the refusal, with no way to sign in and a Try again that sends nothing",
      "date": "2026-12-24",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1322,
@@ -89,37 +89,37 @@
      "number": 1395,
      "title": "Free chat does not disclose provider/training use before first question",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1413,
      "title": "Let a site show its own contact link when free answers end or an answer fails",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1428,
      "title": "Free answers: one consistent model and message across every surface (collects 9 related issues)",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1493,
      "title": "Search bar: no count of the free answers left, and a used up week reads \"Your TensorPass account has no plan yet\"",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1518,
      "title": "README: some sections don't mention free answers",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1536,
      "title": "Homepage \"Try it\" section and install FAQ don't mention the free answers — visitors reading before opening the chat may think install comes first",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1608,
@@ -131,43 +131,43 @@
      "number": 1643,
      "title": "Add a plain language visitor recovery guide for AI Connect connection failures",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1660,
      "title": "Feature request: \"Before you tap\", a story-led cost and privacy card",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1674,
      "title": "Support: one Help/FAQ page with draft macros for common visitor questions",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1739,
      "title": "Docs: Mention the 3 free answers option in \"Try it in one minute\"",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1744,
      "title": "The sign-in card reads as 5 free answers per site, but the 5 are shared across all sites",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1752,
      "title": "A count of free answers left that a page keeps has no end, so a visitor back after the 24 hours reads the count of an earlier day",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1872,
      "title": "Chat held back a valid docs question after reading both docs pages, and still used one of the 2 free answers",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -192,13 +192,13 @@
      "number": 1395,
      "title": "Free chat does not disclose provider/training use before first question",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1518,
      "title": "README: some sections don't mention free answers",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -259,25 +259,25 @@
      "number": 1167,
      "title": "Homepage: highlight 3 free no-install answers and WordPress/Shopify in the \"Try it\" flow",
      "date": "2026-12-23",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1536,
      "title": "Homepage \"Try it\" section and install FAQ don't mention the free answers — visitors reading before opening the chat may think install comes first",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1595,
      "title": "Docs: Quickstart for non-developers is confusing",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1643,
      "title": "Add a plain language visitor recovery guide for AI Connect connection failures",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1647,
@@ -289,19 +289,19 @@
      "number": 1648,
      "title": "README — Clarify when a visitor needs AI Wallet to try the React example",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1676,
      "title": "Add a plain visitor explanation for non-technical owners and creators",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1739,
      "title": "Docs: Mention the 3 free answers option in \"Try it in one minute\"",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -362,31 +362,31 @@
      "number": 1634,
      "title": "First connect: answer cost and privacy before the approval window",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1666,
      "title": "Visitor FAQ in English, French and Arabic: connect, approve, disconnect, limits",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1669,
      "title": "Docs: Add a plain language money and trust explainer for visitors asked to connect their AI",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1676,
      "title": "Add a plain visitor explanation for non-technical owners and creators",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1827,
      "title": "PM feedback: first-time visitor may not understand why they need to connect their own AI account",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -478,7 +478,7 @@
      "number": 802,
      "title": "On an iPhone, Instagram's in-app browser gets Open in Safari and Open in AI Wallet, which do nothing there, instead of the wallet page",
      "date": "2026-12-18",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 819,
@@ -514,13 +514,13 @@
      "number": 1519,
      "title": "README: mention the iOS version requirement in \"Try it in one minute\"",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1846,
      "title": "iPhone Safari: the free answers card offers \"Get the TensorPass app\" to a visitor who has the app, without the \"Already added?\" line",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1857,
@@ -587,31 +587,31 @@
      "number": 1514,
      "title": "Android Chrome onboarding: mention installing the TensorPass app first and allowing device app access",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1537,
      "title": "Android install FAQ does not mention Firefox for Android",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1543,
      "title": "On Android, the invitation after the free answers drops the \"tap Allow\" line, and after Block it offers no way back to the TensorPass app",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1545,
      "title": "Support diagnostics for Android visitors who block local access or do not install the app",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1564,
      "title": "docs: Add a quickstart note for mobile-only builders testing AI Connect on Android",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -678,25 +678,25 @@
      "number": 1390,
      "title": "Show a contextual status instead of \"Thinking\" while AI Wallet is locked",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1506,
      "title": "Chat module: show the wallet's pending approval instead of \"Connect your AI\"",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1535,
      "title": "Suggestion: a short troubleshooting checklist for visitors when the connect window does not open",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1644,
      "title": "A beginner-friendly troubleshooting guide for AI connect visitors",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -745,13 +745,13 @@
      "number": 1347,
      "title": "Free chat returns HTTP 503 (plan_unavailable) despite having 3 free answers remaining",
      "date": "2026-12-24",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1394,
      "title": "TensorPass seems to not be working at all times",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1591,
@@ -775,13 +775,13 @@
      "number": 1617,
      "title": "An OpenRouter visitor reads that their account reached its usage limit, where the model is only busy at its provider",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1636,
      "title": "Respect the Retry-After header when displaying the Try again button after an HTTP 503 response",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1656,
@@ -836,13 +836,13 @@
      "number": 1450,
      "title": "Reloading the page during AI Wallet approval loses the question the visitor already sent",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1552,
      "title": "UX: Show account connection guidance when question submission is unavailable",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -897,25 +897,25 @@
      "number": 1410,
      "title": "On a phone, nothing shows that the chat is still there after the visitor taps a link in an answer",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1411,
      "title": "A question the visitor is still typing is lost when the page changes, though the conversation around it is kept",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1425,
      "title": "In Safari, leaving the page while an answer is being written loses the visitor's question, where Chrome keeps it",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1576,
      "title": "Export the conversation as a Markdown file, downloaded locally by the visitor",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1766,
@@ -927,7 +927,7 @@
      "number": 1871,
      "title": "Conversation is gone after reload once free answers are used up",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -988,25 +988,25 @@
      "number": 1451,
      "title": "Hebrew localization QA: normal support question refused in English, no Hebrew UI, bidi layout issues in chat",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1468,
      "title": "A shop whose Python MCP tool finds two products gets its answer held back, where the same search with one product is answered",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1747,
      "title": "A held back answer gives the site owner no reason, so a missing entry in allowedLinkHosts is hard to find",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1778,
      "title": "An answer that gives the site's phone number as a tel: link is held back, so the visitor who asks for the number gets no answer",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1783,
@@ -1024,13 +1024,13 @@
      "number": 1814,
      "title": "WordPress plugin: the chat holds back an answer that gives the email address of the site's contact page",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1872,
      "title": "Chat held back a valid docs question after reading both docs pages, and still used one of the 2 free answers",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -1097,31 +1097,31 @@
      "number": 1624,
      "title": "Help page: \"stop a site\" steps only mention the side panel, phone users get no steps",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1634,
      "title": "First connect: answer cost and privacy before the approval window",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1655,
      "title": "Help page: Can a site still use my AI after I remove the account it used?",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1666,
      "title": "Visitor FAQ in English, French and Arabic: connect, approve, disconnect, limits",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1669,
      "title": "Docs: Add a plain language money and trust explainer for visitors asked to connect their AI",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -1146,13 +1146,13 @@
      "number": 1563,
      "title": "AI Wallet: a user who forgets the password and never saved the recovery words reaches a dead end with no explanation",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1860,
      "title": "Help page doesn't explain why restoring a wallet can leave it empty",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -1207,43 +1207,43 @@
      "number": 1634,
      "title": "First connect: answer cost and privacy before the approval window",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1643,
      "title": "Add a plain language visitor recovery guide for AI Connect connection failures",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1666,
      "title": "Visitor FAQ in English, French and Arabic: connect, approve, disconnect, limits",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1669,
      "title": "Docs: Add a plain language money and trust explainer for visitors asked to connect their AI",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1676,
      "title": "Add a plain visitor explanation for non-technical owners and creators",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1801,
      "title": "[Feature]: Clear first step for visitors and site owners",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1827,
      "title": "PM feedback: first-time visitor may not understand why they need to connect their own AI account",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -1365,67 +1365,67 @@
      "number": 1417,
      "title": "[UX / Question] Improving AI Wallet & homepage clarity for non-technical users",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1421,
      "title": "Improve beginner-friendly documentation for the AI Connect visitor experience",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1558,
      "title": "Improving the onboarding experience for first-time visitors",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1574,
      "title": "Homepage diagram is hard to understand for non-developers",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1595,
      "title": "Docs: Quickstart for non-developers is confusing",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1597,
      "title": "Docs/content: Add a 60-second 'what your visitors see' onboarding guide for non-developer site owners",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1676,
      "title": "Add a plain visitor explanation for non-technical owners and creators",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1712,
      "title": "‎Add a beginner FAQ and troubleshooting section for non-developer users",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1793,
      "title": "Beginner onboarding: explain AI Connect in 3 simple steps",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1801,
      "title": "[Feature]: Clear first step for visitors and site owners",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1845,
      "title": "Simplifying The README Text For Non-Technical Users To Understand",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -1462,25 +1462,25 @@
      "number": 1533,
      "title": "docs: JavaScript quickstart omits required siteKey setup (v0.1.25+)",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1588,
      "title": "Docs: clarify site-key verification for GitHub Pages project sites",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1713,
      "title": "Docs: Clarify troubleshooting steps for Waiting for the domain, missing siteKey, and MCP errors",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1737,
      "title": "Docs: the READMEs do not say Explore leaves out shared hosts such as vercel.app and github.io",
      "date": "2026-12-27",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1787,
@@ -1498,13 +1498,13 @@
      "number": 1826,
      "title": "Docs: clarify whether a site key is required or optional, and what is lost without it",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1832,
      "title": "Docs: put the site-key step before the HTML snippet on the Without code page",
      "date": "2026-12-28",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -1529,7 +1529,7 @@
      "number": 825,
      "title": "WordPress plugin: \"Without code\" page says \"Get the plugin's file, aiconnect.zip\", but there is no download",
      "date": "2026-12-19",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 967,
@@ -1553,13 +1553,13 @@
      "number": 1496,
      "title": "WordPress: non-technical creator feedback — install path and visitor explanation",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1632,
      "title": "WordPress quickstart: non-developer site owners cannot install the plugin — no ready-to-upload zip linked",
      "date": "2026-12-26",
-     "state": "open"
+     "state": "closed"
     }
    ]
   },
@@ -1608,13 +1608,13 @@
      "number": 1130,
      "title": "Web Components package README: default chat example fails on static websites without an MCP server",
      "date": "2026-12-23",
-     "state": "open"
+     "state": "closed"
     },
     {
      "number": 1474,
      "title": "Docs: plain-HTML example for the tools property on the Web Components page",
      "date": "2026-12-25",
-     "state": "open"
+     "state": "closed"
     }
    ]
   }
