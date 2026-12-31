@@ -1595,6 +1595,265 @@
    "date": "2026-12-30",
    "suggested": "not-answering",
    "score": 0.83
+  },
+  {
+   "number": 2276,
+   "title": "[Bug] Mobile docs sidebar opens as a blank white panel — navigation links invisible",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.62
+  },
+  {
+   "number": 2280,
+   "title": "Bookshop search_books: let the agent search by title or author, not only mood and page count",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.67
+  },
+  {
+   "number": 2283,
+   "title": "Persian and Urdu digits (۰-۹, U+06F0–U+06F9) are not read as digits, so a phone number or an amount in them is drawn out of order",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.64
+  },
+  {
+   "number": 2287,
+   "title": "Optional creator attribution / media-kit metadata support for AI Connect demos",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2289,
+   "title": "A refused MCP tool call sends the server's whole error page to the model",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2291,
+   "title": "Improve the AI Connect setup guide for first time users.",
+   "date": "2026-12-30",
+   "suggested": "start-here",
+   "score": 0.84
+  },
+  {
+   "number": 2292,
+   "title": "Tool approval: let visitors remove a detail before they approve",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.69
+  },
+  {
+   "number": 2293,
+   "title": "While an answer streams, a gentle scroll up is pulled back to the end, so a visitor cannot re-read until the answer is done",
+   "date": "2026-12-30",
+   "suggested": "chat-lost",
+   "score": 0.82
+  },
+  {
+   "number": 2295,
+   "title": "AiConnect.fetch answers a 400 to an Anthropic document given as content blocks, as LangChain's ChatAnthropic sends an attached photo",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.68
+  },
+  {
+   "number": 2297,
+   "title": "iPhone app: after switching AI account mid-chat, the new answer or error stays below the screen",
+   "date": "2026-12-30",
+   "suggested": "not-answering",
+   "score": 0.81
+  },
+  {
+   "number": 2298,
+   "title": "On the README's StackBlitz example, \"Continue with OpenRouter\" makes the whole bookshop disappear from the preview",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2299,
+   "title": "iPhone app: when an AI account runs out of credit mid-chat, offer a way to continue, including the TensorPass plan",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.79
+  },
+  {
+   "number": 2301,
+   "title": "Product proposal: say what you want, and TensorPass builds the right team of AIs and delivers one result",
+   "date": "2026-12-30",
+   "suggested": "which-plan",
+   "score": 0.81
+  },
+  {
+   "number": 2302,
+   "title": "Docs: README has inconsistent Safari button label and unclear domain verification note",
+   "date": "2026-12-30",
+   "suggested": "iphone",
+   "score": 0.82
+  },
+  {
+   "number": 2304,
+   "title": "Bookshop demo runs a tool and sends a second chat request after switching from SDK mode to Chat hook",
+   "date": "2026-12-30",
+   "suggested": "chat-lost",
+   "score": 0.81
+  },
+  {
+   "number": 2305,
+   "title": "Text typed on a PDF form in Preview never reaches a model that does not read PDFs, so forms filled in with 1250 and 9800 read the same",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.65
+  },
+  {
+   "number": 2306,
+   "title": "A site's own `header` style reaches the chat's title bar in the React modules, and the title can't be read or leaves the chat",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2307,
+   "title": "With approval on, Claude Haiku 5.5 can tell the visitor that a correctly labelled write tool \"is labelled read only\"",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2309,
+   "title": "Modules: a link to a page such as /product.php?id=15 carries another product's name, since page titles are kept without the address's query",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.75
+  },
+  {
+   "number": 2310,
+   "title": "Free answers can stall before retrying a 401 from the challenge or pass endpoint",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 2313,
+   "title": "Web Components: a page that redraws its HTML while the chat answers loses the visitor's question, where a reload keeps it",
+   "date": "2026-12-30",
+   "suggested": "chat-lost",
+   "score": 0.86
+  },
+  {
+   "number": 2315,
+   "title": "AiChatPanel introduces a duplicate banner landmark",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.7
+  },
+  {
+   "number": 2318,
+   "title": "WordPress plugin: the \"Button label\" never shows on the popup's button, and a screen reader hears it on the button that closes the chat",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2319,
+   "title": "The red line of a failed dictation stays after the visitor types and sends the question, until the next dictation or a reload",
+   "date": "2026-12-30",
+   "suggested": null,
+   "score": 0.76
+  },
+  {
+   "number": 2323,
+   "title": "Help page: what to do when AI Wallet stops before connecting a site",
+   "date": "2026-12-31",
+   "suggested": "signed-out",
+   "score": 0.9
+  },
+  {
+   "number": 2324,
+   "title": "Help page: add what visitors without AI Wallet can do",
+   "date": "2026-12-31",
+   "suggested": "nothing-to-install",
+   "score": 0.89
+  },
+  {
+   "number": 2325,
+   "title": "The site-key command tells an Astro project to paste a script tag, where an Astro site reads its key from a PUBLIC_ environment variable",
+   "date": "2026-12-31",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2328,
+   "title": "Support perspective: clearer onboarding guidance for first time users",
+   "date": "2026-12-31",
+   "suggested": "start-here",
+   "score": 0.81
+  },
+  {
+   "number": 2330,
+   "title": "Monthly usage and cost ledger for site owners",
+   "date": "2026-12-31",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2331,
+   "title": "Creator demo path: 60-second AI Connect demo kit for social proof",
+   "date": "2026-12-31",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2332,
+   "title": "Creator sites: a one-page demo for non-technical site owners?",
+   "date": "2026-12-31",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 2334,
+   "title": "Ask TensorPass on tensorpass.app counts an answer that stopped before the end as a used free answer",
+   "date": "2026-12-31",
+   "suggested": "free-answers",
+   "score": 0.88
+  },
+  {
+   "number": 2336,
+   "title": "Homepage: with Ask TensorPass open on a 1280px screen, the side panel covers the Copy button of the hero prompt",
+   "date": "2026-12-31",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2337,
+   "title": "Add troubleshooting guidance for missing TensorPass account verification emails",
+   "date": "2026-12-31",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 2340,
+   "title": "design(approval-card): lock semantic risk tiers against host --aic-* brand overrides & short-viewport button-first scroll",
+   "date": "2026-12-31",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2341,
+   "title": "After a visitor picks ChatGPT, adds the extension and reloads, the list forgets ChatGPT and leads with \"Continue with AI Wallet\"",
+   "date": "2026-12-31",
+   "suggested": "signed-out",
+   "score": 0.88
+  },
+  {
+   "number": 2343,
+   "title": "Popup: the button label never shows on the button, though the WordPress docs say it appears there",
+   "date": "2026-12-31",
+   "suggested": null,
+   "score": 0.66
   }
  ]
 }
