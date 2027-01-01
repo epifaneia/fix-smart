@@ -1545,21 +1545,21 @@
    "title": "Activating the WordPress plugin renders no chat, and nothing tells a site owner an AI Connect Chat block or the shortcode is required",
    "date": "2026-12-30",
    "suggested": "wordpress",
-   "score": 0.79
+   "score": 0.8
   },
   {
    "number": 2261,
    "title": "The AI Connect Chat block collapses the page layout on an Astra starter template",
    "date": "2026-12-30",
    "suggested": null,
-   "score": 0.73
+   "score": 0.71
   },
   {
    "number": 2262,
    "title": "The site key shown on plan.tensorpass.app/sites copies with extra text around it and the plugin field will not take it until trimmed",
    "date": "2026-12-30",
    "suggested": "site-key",
-   "score": 0.81
+   "score": 0.8
   },
   {
    "number": 2263,
@@ -1854,6 +1854,90 @@
    "date": "2026-12-31",
    "suggested": null,
    "score": 0.66
+  },
+  {
+   "number": 2344,
+   "title": "Docs: an iPhone app that shows an AI Connect site in a WKWebView has to hand \"Open in TensorPass\" to iOS, or the link never reaches the TensorPass app",
+   "date": "2026-12-31",
+   "suggested": "iphone",
+   "score": 0.85
+  },
+  {
+   "number": 2347,
+   "title": "Web Components: a click that writes the page's HTML again, such as Add to cart, empties the chat, and the questions asked after it are not kept",
+   "date": "2026-12-31",
+   "suggested": "chat-lost",
+   "score": 0.86
+  },
+  {
+   "number": 2351,
+   "title": "Pressing Stop makes the answer disappear when the AI searched the site first",
+   "date": "2026-12-31",
+   "suggested": null,
+   "score": 0.78
+  },
+  {
+   "number": 2356,
+   "title": "Docs: add site-key verification checklist and clarify MCP endpoints",
+   "date": "2026-12-31",
+   "suggested": "site-key",
+   "score": 0.86
+  },
+  {
+   "number": 2361,
+   "title": "Docs: explain free answers privacy in the FAQ and visitor help page",
+   "date": "2026-12-31",
+   "suggested": "free-privacy",
+   "score": 0.93
+  },
+  {
+   "number": 2362,
+   "title": "StackBlitz preview shows \"Check your internet connection\" when the site key is for an older preview address",
+   "date": "2027-01-01",
+   "suggested": "android",
+   "score": 0.8
+  },
+  {
+   "number": 2364,
+   "title": "After #2209, Deny on OpenRouter's page still leaves the sign in window blank when a Cross-Origin-Opener-Policy has cut it from its opener",
+   "date": "2027-01-01",
+   "suggested": null,
+   "score": 0.72
+  },
+  {
+   "number": 2367,
+   "title": "Search bar: TensorPass free weekly limit (free_week_used) shows the no-plan offer instead of the weekly limit message",
+   "date": "2027-01-01",
+   "suggested": "free-answers",
+   "score": 0.83
+  },
+  {
+   "number": 2369,
+   "title": "In Auto, the reason on a blocked call comes in German, Spanish or Portuguese to a visitor who writes English, and some calls get no verdict",
+   "date": "2027-01-01",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 2372,
+   "title": "After a visitor signs in on the page, the chat keeps the earlier login's MCP session, and its tools fail until a reload",
+   "date": "2027-01-01",
+   "suggested": null,
+   "score": 0.77
+  },
+  {
+   "number": 2374,
+   "title": "When a visitor's OpenRouter key expires, their next question vanishes with the chat, and nothing says why",
+   "date": "2027-01-01",
+   "suggested": "not-answering",
+   "score": 0.8
+  },
+  {
+   "number": 2377,
+   "title": "“Copied” feedback becomes misleading when a code block continues streaming",
+   "date": "2027-01-01",
+   "suggested": null,
+   "score": 0.68
   }
  ]
 }
