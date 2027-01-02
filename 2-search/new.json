@@ -1938,6 +1938,48 @@
    "date": "2027-01-01",
    "suggested": null,
    "score": 0.68
+  },
+  {
+   "number": 2378,
+   "title": "AiConnect.fetch drops the failure code in Gemini's format, so a site on Google's Gen AI SDK cannot tell a spent account from a busy one",
+   "date": "2027-01-01",
+   "suggested": "not-answering",
+   "score": 0.79
+  },
+  {
+   "number": 2380,
+   "title": "checkToolResult doesn't run automatically in runConversation — a plausible false claim in a tool result can still mislead the model",
+   "date": "2027-01-01",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2384,
+   "title": "Ops/Finance: a cost-avoidance model sites can use to justify AI Connect (plus onboarding funnel metrics worth instrumenting)",
+   "date": "2027-01-01",
+   "suggested": "which-plan",
+   "score": 0.79
+  },
+  {
+   "number": 2386,
+   "title": "On a phone, a tap on an answer's link to a section of the same page does nothing",
+   "date": "2027-01-01",
+   "suggested": null,
+   "score": 0.75
+  },
+  {
+   "number": 2390,
+   "title": "Modules: Try again after an answer failed mid-sentence keeps the half answer and asks the question a second time",
+   "date": "2027-01-02",
+   "suggested": null,
+   "score": 0.73
+  },
+  {
+   "number": 2392,
+   "title": "Design note: make the connect and approval flow explain itself in one glance",
+   "date": "2027-01-02",
+   "suggested": "keys-safe",
+   "score": 0.9
   }
  ]
 }
